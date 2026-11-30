@@ -1,0 +1,919 @@
+{
+  "id": "2026-W49",
+  "weekLabel": "Week 49 — November 30, 2026",
+  "weekStart": "2026-11-30",
+  "weekEnd": "2026-11-30",
+  "generatedAt": "2026-11-30T20:26:47.541Z",
+  "meta": {
+    "articlesAnalyzed": 60,
+    "model": "claude-haiku-4-5"
+  },
+  "leadStory": {
+    "headline": "Accelerating inverse materials design using generative diffusion models with rei",
+    "standfirst": "Nature Machine Intelligence reports on what may be the most significant AI development this week in the pharma and regulatory space.",
+    "body": "Nature Machine Intelligence, Published online: 26 November 2026; doi:10.1038/s42256-026-01334-5 Chen et al. present MatInvent, a reinforcement learning workflow that fine-tunes diffusion models to design crystals meeting single or multiple property targets, with far fewer property calculations than previous methods.",
+    "sourceIndices": [
+      0
+    ],
+    "sources": [
+      {
+        "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
+        "source": "Nature Machine Intelligence",
+        "url": "https://www.nature.com/articles/s42256-026-01334-5",
+        "date": "2026-11-26",
+        "type": "ainews"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "frontier",
+      "title": "Frontier AI & LLMs",
+      "icon": "🤖",
+      "items": [
+        {
+          "headline": "Accelerating inverse materials design using generative diffusion models with r…",
+          "body": "Nature Machine Intelligence, Published online: 26 November 2026; doi:10.1038/s42256-026-01334-5 Chen et al. present MatInvent, a reinforcement learning workflow that fine-tunes diffusion models to design crystals meeting single or multiple property…",
+          "sourceIndices": [
+            0
+          ],
+          "sources": [
+            {
+              "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
+              "source": "Nature Machine Intelligence",
+              "url": "https://www.nature.com/articles/s42256-026-01334-5",
+              "date": "2026-11-26",
+              "type": "ainews"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regulatory",
+      "title": "Regulatory Science",
+      "icon": "🏛️",
+      "items": [
+        {
+          "headline": "Meeting summary - Medicine Shortages SPOC Working Party meeting 13-14 October …",
+          "body": "Meeting summary - Medicine Shortages SPOC Working Party meeting 13-14 October 2026",
+          "sourceIndices": [
+            1
+          ],
+          "sources": [
+            {
+              "title": "Meeting summary - Medicine Shortages SPOC Working Party meeting 13-14 October 2026",
+              "source": "EMA – agendas & minutes",
+              "url": "https://www.ema.europa.eu/en/documents/minutes/meeting-summary-medicine-shortages-spoc-working-party-meeting-13-14-october-2026_en.pdf",
+              "date": "2026-11-30",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC)…",
+          "body": "At its monthly meeting, EMA’s safety committee (PRAC) carried out its broad range of responsibilities to manage the safety of medicines, including the assessment of&nbsp;safety…, Agenda Agenda of PRAC meeting 23-26 November 2026Draft Reference…",
+          "sourceIndices": [
+            2
+          ],
+          "sources": [
+            {
+              "title": "Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 23-26 November 2026",
+              "source": "EMA",
+              "url": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-23-26-november-2026",
+              "date": "2026-11-27",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "Use of GLP-1 medicines shifts towards obesity treatment in Europe, new study s…",
+          "body": "A large European real-world evidence study has shown that the use of GLP-1 medicines has changed substantially over the past decade. Originally authorised for type 2 diabetes,…",
+          "sourceIndices": [
+            3
+          ],
+          "sources": [
+            {
+              "title": "Use of GLP-1 medicines shifts towards obesity treatment in Europe, new study shows",
+              "source": "EMA",
+              "url": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows",
+              "date": "2026-11-27",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "Agenda - EU clinical research readiness for medical countermeasures during pub…",
+          "body": "Agenda - EU clinical research readiness for medical countermeasures during public health emergencies",
+          "sourceIndices": [
+            4
+          ],
+          "sources": [
+            {
+              "title": "Agenda - EU clinical research readiness for medical countermeasures during public health emergencies",
+              "source": "EMA – agendas & minutes",
+              "url": "https://www.ema.europa.eu/en/documents/agenda/agenda-eu-clinical-research-readiness-medical-countermeasures-during-public-health-emergencies_en.pdf",
+              "date": "2026-11-24",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "Minutes - HMA-EMA joint Network Data Steering Group meeting - 15 October 2026",
+          "body": "Minutes - HMA-EMA joint Network Data Steering Group meeting - 15 October 2026",
+          "sourceIndices": [
+            5
+          ],
+          "sources": [
+            {
+              "title": "Minutes - HMA-EMA joint Network Data Steering Group meeting - 15 October 2026",
+              "source": "EMA – agendas & minutes",
+              "url": "https://www.ema.europa.eu/en/documents/minutes/minutes-hma-ema-joint-network-data-steering-group-meeting-15-october-2026_en.pdf",
+              "date": "2026-11-24",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+          "body": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
+          "sourceIndices": [
+            6
+          ],
+          "sources": [
+            {
+              "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+              "source": "FDA",
+              "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+              "date": "2026-11-23",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More T…",
+          "body": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.",
+          "sourceIndices": [
+            7
+          ],
+          "sources": [
+            {
+              "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+              "source": "FDA",
+              "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+              "date": "2026-11-23",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+          "body": "FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).",
+          "sourceIndices": [
+            8
+          ],
+          "sources": [
+            {
+              "title": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+              "source": "FDA",
+              "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+              "date": "2026-11-18",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "FDA Launches the Global Reliance Disclosure Program to Expand Patient Access t…",
+          "body": "FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.",
+          "sourceIndices": [
+            9
+          ],
+          "sources": [
+            {
+              "title": "FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide",
+              "source": "FDA",
+              "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide",
+              "date": "2026-11-17",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pi…",
+          "body": "FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.",
+          "sourceIndices": [
+            10
+          ],
+          "sources": [
+            {
+              "title": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
+              "source": "FDA",
+              "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
+              "date": "2026-11-17",
+              "type": "news"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drug-discovery",
+      "title": "AI in Drug Discovery",
+      "icon": "🧬",
+      "items": [
+        {
+          "headline": "Antibody-Drug Conjugates in Lung Cancer: Integrating Tumor Biology, Construct …",
+          "body": "This review examines the application of antibody-drug conjugates (ADCs) in lung cancer treatment, integrating considerations of tumor biology, therapeutic construct design, and clinical implementation strategies. The article synthesizes current…",
+          "sourceIndices": [
+            12
+          ],
+          "sources": [
+            {
+              "title": "Antibody-Drug Conjugates in Lung Cancer: Integrating Tumor Biology, Construct Design, and Clinical Implementation",
+              "source": "Clin Cancer Res",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43111323/",
+              "date": "2026-11-30",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Stimuli-responsive nanomedicine for hematologic malignancies: rational design,…",
+          "body": "This review examines stimuli-responsive nanomedicine approaches designed for treating hematologic malignancies, covering rational design principles, functional integration strategies, clinical applications, and associated challenges in the field.",
+          "sourceIndices": [
+            13
+          ],
+          "sources": [
+            {
+              "title": "Stimuli-responsive nanomedicine for hematologic malignancies: rational design, functional integration, applications, and challenges",
+              "source": "J Mater Chem B",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43111312/",
+              "date": "2026-11-30",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Advanced Microneedle Platforms for the Enhanced Delivery of Curcumin: A Compre…",
+          "body": "This comprehensive review examines advanced microneedle platforms designed to enhance curcumin delivery, covering formulation strategies, therapeutic applications, and the role of computational and AI-assisted approaches in platform design. The…",
+          "sourceIndices": [
+            14
+          ],
+          "sources": [
+            {
+              "title": "Advanced Microneedle Platforms for the Enhanced Delivery of Curcumin: A Comprehensive Review of Formulation Strategies, Therapeutic Applications, and Computational and AI-Assisted Design",
+              "source": "Nanotechnol Sci Appl",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43107432/",
+              "date": "2026-11-29",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Fragment-Based Discovery of Mycobacterial Thioredoxin Reductase Inhibitors Gui…",
+          "body": "Researchers used fragment-based drug discovery combined with virtual chemical space exploration to identify inhibitors of mycobacterial thioredoxin reductase, an enzyme target relevant to tuberculosis treatment. The approach systematically screened…",
+          "sourceIndices": [
+            15
+          ],
+          "sources": [
+            {
+              "title": "Fragment-Based Discovery of Mycobacterial Thioredoxin Reductase Inhibitors Guided by Virtual Chemical Space Exploration",
+              "source": "Drug Des Devel Ther",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43107393/",
+              "date": "2026-11-29",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Beyond the substance: A systematic review of psychological treatment framework…",
+          "body": "This systematic review examines the psychological treatment frameworks used in psychedelic-assisted therapy, moving beyond the pharmacological effects of the substance itself. The analysis synthesizes evidence on therapeutic approaches and…",
+          "sourceIndices": [
+            16
+          ],
+          "sources": [
+            {
+              "title": "Beyond the substance: A systematic review of psychological treatment frameworks in psychedelic-assisted therapy",
+              "source": "Ther Adv Psychopharmacol",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43107230/",
+              "date": "2026-11-29",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Therapeutic drug monitoring of aminoglycosides: Is achieving PK/PD targets ass…",
+          "body": "This review examines whether therapeutic drug monitoring of aminoglycosides and achievement of pharmacokinetic/pharmacodynamic (PK/PD) targets are associated with improved clinical outcomes in cystic fibrosis patients.",
+          "sourceIndices": [
+            17
+          ],
+          "sources": [
+            {
+              "title": "Therapeutic drug monitoring of aminoglycosides: Is achieving PK/PD targets associated with better clinical outcomes in patients with cystic fibrosis?",
+              "source": "Ther Adv Infect Dis",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43107228/",
+              "date": "2026-11-29",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Artificial intelligence and high-quality development in pharmaceutical manufac…",
+          "body": "This study examines how artificial intelligence implementation impacts high-quality development in pharmaceutical manufacturing, using data from Chinese listed firms. The research addresses pharmaceutical manufacturing as a strategic sector critical…",
+          "sourceIndices": [
+            18
+          ],
+          "sources": [
+            {
+              "title": "Artificial intelligence and high-quality development in pharmaceutical manufacturing: evidence and mechanisms from Chinese listed firms",
+              "source": "Front Public Health",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43104887/",
+              "date": "2026-11-28",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Artificial Intelligence and Machine Learning in Protein Research: Transforming…",
+          "body": "Artificial intelligence and machine learning technologies are being applied across protein research to advance structural biology, drug discovery, and precision medicine applications. These computational approaches are transforming how researchers…",
+          "sourceIndices": [
+            19
+          ],
+          "sources": [
+            {
+              "title": "Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine",
+              "source": "Protein J",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43106262/",
+              "date": "2026-11-28",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Medication optimization during glucagon-like peptide-1-based therapy and cardi…",
+          "body": "This structured review examines how glucagon-like peptide-1 (GLP-1) receptor agonists and dual GIP/GLP-1 receptor agonists alter the therapeutic needs for concurrent medications by affecting weight, glycemia, blood pressure, and food intake. The…",
+          "sourceIndices": [
+            20
+          ],
+          "sources": [
+            {
+              "title": "Medication optimization during glucagon-like peptide-1-based therapy and cardiometabolic improvement: A structured review and clinical framework",
+              "source": "Br J Clin Pharmacol",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43100165/",
+              "date": "2026-11-27",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Cationic Gemini Surfactants with Cleavable Spacer and Tails as Multifunctional…",
+          "body": "Cationic Gemini surfactants with cleavable spacers and tails were investigated as multifunctional bioactive platforms, with studies examining their self-assembly behavior, DNA binding capacity, gene transfection efficiency, and antibacterial…",
+          "sourceIndices": [
+            24
+          ],
+          "sources": [
+            {
+              "title": "Cationic Gemini Surfactants with Cleavable Spacer and Tails as Multifunctional Bioactive Platforms: Self-Assembly, DNA Binding, Gene Transfection, and Antibacterial Activity Studies",
+              "source": "J Phys Chem B",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43096822/",
+              "date": "2026-11-26",
+              "type": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-ai",
+      "title": "Clinical AI",
+      "icon": "🔬",
+      "items": [
+        {
+          "headline": "MedDx, a training-free AI phenotyping model, identifies alcohol use disorder i…",
+          "body": "Alcohol use disorder (AUD) is often under-documented in patients with cirrhosis, which delays treatment. Expert chart review of clinical notes can identify under-documented AUD, but is not scalable. We propose MedDx, an open-weight, training-free,…",
+          "sourceIndices": [
+            23
+          ],
+          "sources": [
+            {
+              "title": "MedDx, a training-free AI phenotyping model, identifies alcohol use disorder in cirrhosis with hepatologist-level agreement",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368618v1?rss=1",
+              "date": "2026-11-27",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "An Explainable Analytics Framework for Identifying Process Deviations in Emerg…",
+          "body": "Patients with Multiple Long-Term Conditions (MLTCs), also known as multimorbidity, often present clinical and operational challenges in emergency departments (EDs), yet how their care pathways deviate from expected workflows remains underexplored.…",
+          "sourceIndices": [
+            28
+          ],
+          "sources": [
+            {
+              "title": "An Explainable Analytics Framework for Identifying Process Deviations in Emergency Care for Patients with Multiple Long-Term Conditions",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368861v1?rss=1",
+              "date": "2026-11-25",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Tabular Foundation AI Models in Healthcare: A WHO-Inspired Benchmark for Respo…",
+          "body": "Tabular foundation models (TFMs) are increasingly used for structured prediction, yet their suitability for healthcare applications remains uncertain because predictive performance alone does not establish fairness, probabilistic reliability, or…",
+          "sourceIndices": [
+            34
+          ],
+          "sources": [
+            {
+              "title": "Tabular Foundation AI Models in Healthcare: A WHO-Inspired Benchmark for Responsible AI and Trustworthiness",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368797v1?rss=1",
+              "date": "2026-11-24",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Leveraging HCUP Data to Predict Preventable Admissions in Patients with Chroni…",
+          "body": "Objectives: This study developed machine learning (ML) to predict 90-day preventable admissions in CKD patients while evaluating racial disparities in model performance. Materials and Methods: Study population included CKD patients (above 18 years)…",
+          "sourceIndices": [
+            35
+          ],
+          "sources": [
+            {
+              "title": "Leveraging HCUP Data to Predict Preventable Admissions in Patients with Chronic Kidney Diseases",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368662v1?rss=1",
+              "date": "2026-11-24",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Evaluating Prominent Machine Translation Models for Kinyarwanda to English for…",
+          "body": "Background Linguistic barriers between patients and providers cause diagnostic error, poor adherence, and adverse events, and disproportionately affect speakers of low-resource languages. Kinyarwanda, spoken by more than 20 million people, has a…",
+          "sourceIndices": [
+            36
+          ],
+          "sources": [
+            {
+              "title": "Evaluating Prominent Machine Translation Models for Kinyarwanda to English for Patient-Provider Conversations",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368798v1?rss=1",
+              "date": "2026-11-24",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Optimizing Sepsis Treatment via Latent Protocol Inference",
+          "body": "Sepsis is a life-threatening medical emergency characterized by high mortality and variable treatment practices. Optimizing treatment from retrospective data is challenging due to sparse, delayed outcomes and complex physiological dynamics. We…",
+          "sourceIndices": [
+            37
+          ],
+          "sources": [
+            {
+              "title": "Optimizing Sepsis Treatment via Latent Protocol Inference",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368780v1?rss=1",
+              "date": "2026-11-24",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Concerns over spillover, exclusions, and hospital unit differences in an AI ea…",
+          "body": "Rossetti et al. report that hospitalized patients whose care was informed by an AI-based clinical deterioration early warning system (EWS) were 36% less likely to die during a pragmatic cluster-randomized trial when compared to patients on usual…",
+          "sourceIndices": [
+            38
+          ],
+          "sources": [
+            {
+              "title": "Concerns over spillover, exclusions, and hospital unit differences in an AI early warning system trial (CONCERN-EWS)",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368768v1?rss=1",
+              "date": "2026-11-24",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Effect of a feedback loop on clinical prediction model performance",
+          "body": "Clinical prediction models (CPMs) that guide treatment-initiation, and therefore affect patient outcomes, may create feedback loops when updated using data from patients whose care they influenced. Treatment can alter predictor-outcome relationships…",
+          "sourceIndices": [
+            39
+          ],
+          "sources": [
+            {
+              "title": "Effect of a feedback loop on clinical prediction model performance",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368745v1?rss=1",
+              "date": "2026-11-24",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "What Does an Agent-Run Clinic Cost? Protocol for a Prospective Observational S…",
+          "body": "Background: Decisions about deploying large language model (LLM) agents in health care require the cost of completed work in production. Published evidence reports benchmark accuracy, benchmark-level cost, and time or financial outcomes for ambient…",
+          "sourceIndices": [
+            43
+          ],
+          "sources": [
+            {
+              "title": "What Does an Agent-Run Clinic Cost? Protocol for a Prospective Observational Study of the Compute Cost of Completed Work in a Clinical Agent Fleet",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26368538v1?rss=1",
+              "date": "2026-11-23",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Interpretable competing-risk prediction of hepatocellular carcinoma in cirrhos…",
+          "body": "Background. Short-term prediction of hepatocellular carcinoma (HCC) in cirrhosis is complicated by the competing risk of death from liver disease. We aimed to develop an interpretable model on region-wide routine data that predicts HCC while…",
+          "sourceIndices": [
+            44
+          ],
+          "sources": [
+            {
+              "title": "Interpretable competing-risk prediction of hepatocellular carcinoma in cirrhosis from region-wide routine health data",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26368516v1?rss=1",
+              "date": "2026-11-23",
+              "type": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-governance",
+      "title": "Data & Governance",
+      "icon": "📊",
+      "items": [
+        {
+          "headline": "Genome-wide association analyses of suicidality identify 77 loci and implicate…",
+          "body": "Multi-ancestry genome-wide association meta-analyses of suicidal ideation and behaviors identify 77 risk loci, including 59 previously unreported for these phenotypes. Prioritized genes implicate synaptic pathways and neuronal populations in…",
+          "sourceIndices": [
+            21
+          ],
+          "sources": [
+            {
+              "title": "Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways",
+              "source": "Nature.com",
+              "url": "https://www.nature.com/articles/s41588-026-02789-3",
+              "date": "2026-11-27",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "The role of circadian clock dysfunction in alzheimer disease pathogenesis",
+          "body": "Disruption of daily rhythms and circadian function has been linked to Alzheimer disease (AD). Sharma and Musiek explore this relationship, outlining the evidence for altered circadian clock function in AD and AD models and discussing the mechanisms…",
+          "sourceIndices": [
+            22
+          ],
+          "sources": [
+            {
+              "title": "The role of circadian clock dysfunction in alzheimer disease pathogenesis",
+              "source": "Nature.com",
+              "url": "https://www.nature.com/articles/s41583-026-01104-7",
+              "date": "2026-11-27",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "Development and clinical validation of a multimodal AI framework to predict pe…",
+          "body": "Pucher et al. show that multimodal AI can predict whether fever will persist in hospitalized cancer patients 48 hours after starting antibiotics, potentially supporting risk stratification and targeted clinical decisions at this reassessment point.",
+          "sourceIndices": [
+            25
+          ],
+          "sources": [
+            {
+              "title": "Development and clinical validation of a multimodal AI framework to predict persistent fever during antibiotic therapy in hospitalized patients with cancer",
+              "source": "Nature.com",
+              "url": "https://www.nature.com/articles/s41467-026-79499-1.pdf",
+              "date": "2026-11-26",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "Heterogeneity co-evolves with architecture to determine colon cancer outcome",
+          "body": "Architectural interfaces in colorectal cancer drive cell state diversification through mechanochemical reprogramming of stem cell identities.",
+          "sourceIndices": [
+            27
+          ],
+          "sources": [
+            {
+              "title": "Heterogeneity co-evolves with architecture to determine colon cancer outcome",
+              "source": "Nature.com",
+              "url": "https://www.nature.com/articles/s41586-026-11301-0",
+              "date": "2026-11-25",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "Scientists discover that leukemia can begin developing 50 years before diagnosis",
+          "body": "A groundbreaking study reveals that acute myeloid leukemia (AML), an aggressive blood cancer, can begin developing more than 50 years before diagnosis, with the first cancer-driving mutation appearing before age 20 in two-thirds of cases. Scientists…",
+          "sourceIndices": [
+            45
+          ],
+          "sources": [
+            {
+              "title": "Scientists discover that leukemia can begin developing 50 years before diagnosis",
+              "source": "Science Daily",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261121221122.htm",
+              "date": "2026-11-23",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "A draft mouse pangenome graph reference",
+          "body": "Three base-level graph-based mouse pangenomes built on the C57BL/6J mouse telomere-to-telomere backbone provide resources for improved alignment, reduced reference bias, more accurate variant calling and downstream functional genomics.",
+          "sourceIndices": [
+            46
+          ],
+          "sources": [
+            {
+              "title": "A draft mouse pangenome graph reference",
+              "source": "Nature.com",
+              "url": "https://www.nature.com/articles/s41588-026-02842-1",
+              "date": "2026-11-23",
+              "type": "news"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "editorNote": "60 sources analysed this week across regulatory, drug discovery, clinical AI, and data governance channels. Pipeline-generated summary — no AI editorial layer.",
+  "allSources": [
+    {
+      "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
+      "source": "Nature Machine Intelligence",
+      "url": "https://www.nature.com/articles/s42256-026-01334-5",
+      "date": "2026-11-26",
+      "type": "ainews"
+    },
+    {
+      "title": "Meeting summary - Medicine Shortages SPOC Working Party meeting 13-14 October 2026",
+      "source": "EMA – agendas & minutes",
+      "url": "https://www.ema.europa.eu/en/documents/minutes/meeting-summary-medicine-shortages-spoc-working-party-meeting-13-14-october-2026_en.pdf",
+      "date": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "title": "Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 23-26 November 2026",
+      "source": "EMA",
+      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-23-26-november-2026",
+      "date": "2026-11-27",
+      "type": "news"
+    },
+    {
+      "title": "Use of GLP-1 medicines shifts towards obesity treatment in Europe, new study shows",
+      "source": "EMA",
+      "url": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows",
+      "date": "2026-11-27",
+      "type": "news"
+    },
+    {
+      "title": "Agenda - EU clinical research readiness for medical countermeasures during public health emergencies",
+      "source": "EMA – agendas & minutes",
+      "url": "https://www.ema.europa.eu/en/documents/agenda/agenda-eu-clinical-research-readiness-medical-countermeasures-during-public-health-emergencies_en.pdf",
+      "date": "2026-11-24",
+      "type": "news"
+    },
+    {
+      "title": "Minutes - HMA-EMA joint Network Data Steering Group meeting - 15 October 2026",
+      "source": "EMA – agendas & minutes",
+      "url": "https://www.ema.europa.eu/en/documents/minutes/minutes-hma-ema-joint-network-data-steering-group-meeting-15-october-2026_en.pdf",
+      "date": "2026-11-24",
+      "type": "news"
+    },
+    {
+      "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+      "source": "FDA",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "date": "2026-11-23",
+      "type": "news"
+    },
+    {
+      "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+      "source": "FDA",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "date": "2026-11-23",
+      "type": "news"
+    },
+    {
+      "title": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+      "source": "FDA",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+      "date": "2026-11-18",
+      "type": "news"
+    },
+    {
+      "title": "FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide",
+      "source": "FDA",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide",
+      "date": "2026-11-17",
+      "type": "news"
+    },
+    {
+      "title": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
+      "source": "FDA",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
+      "date": "2026-11-17",
+      "type": "news"
+    },
+    {
+      "title": "Antibody-Drug Conjugates in Lung Cancer: Integrating Tumor Biology, Construct Design, and Clinical Implementation",
+      "source": "Clin Cancer Res",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111323/",
+      "date": "2026-11-30",
+      "type": "paper"
+    },
+    {
+      "title": "Stimuli-responsive nanomedicine for hematologic malignancies: rational design, functional integration, applications, and challenges",
+      "source": "J Mater Chem B",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111312/",
+      "date": "2026-11-30",
+      "type": "paper"
+    },
+    {
+      "title": "Advanced Microneedle Platforms for the Enhanced Delivery of Curcumin: A Comprehensive Review of Formulation Strategies, Therapeutic Applications, and Computational and AI-Assisted Design",
+      "source": "Nanotechnol Sci Appl",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107432/",
+      "date": "2026-11-29",
+      "type": "paper"
+    },
+    {
+      "title": "Fragment-Based Discovery of Mycobacterial Thioredoxin Reductase Inhibitors Guided by Virtual Chemical Space Exploration",
+      "source": "Drug Des Devel Ther",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107393/",
+      "date": "2026-11-29",
+      "type": "paper"
+    },
+    {
+      "title": "Beyond the substance: A systematic review of psychological treatment frameworks in psychedelic-assisted therapy",
+      "source": "Ther Adv Psychopharmacol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107230/",
+      "date": "2026-11-29",
+      "type": "paper"
+    },
+    {
+      "title": "Therapeutic drug monitoring of aminoglycosides: Is achieving PK/PD targets associated with better clinical outcomes in patients with cystic fibrosis?",
+      "source": "Ther Adv Infect Dis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107228/",
+      "date": "2026-11-29",
+      "type": "paper"
+    },
+    {
+      "title": "Artificial intelligence and high-quality development in pharmaceutical manufacturing: evidence and mechanisms from Chinese listed firms",
+      "source": "Front Public Health",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104887/",
+      "date": "2026-11-28",
+      "type": "paper"
+    },
+    {
+      "title": "Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine",
+      "source": "Protein J",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106262/",
+      "date": "2026-11-28",
+      "type": "paper"
+    },
+    {
+      "title": "Medication optimization during glucagon-like peptide-1-based therapy and cardiometabolic improvement: A structured review and clinical framework",
+      "source": "Br J Clin Pharmacol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100165/",
+      "date": "2026-11-27",
+      "type": "paper"
+    },
+    {
+      "title": "Cationic Gemini Surfactants with Cleavable Spacer and Tails as Multifunctional Bioactive Platforms: Self-Assembly, DNA Binding, Gene Transfection, and Antibacterial Activity Studies",
+      "source": "J Phys Chem B",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43096822/",
+      "date": "2026-11-26",
+      "type": "paper"
+    },
+    {
+      "title": "MedDx, a training-free AI phenotyping model, identifies alcohol use disorder in cirrhosis with hepatologist-level agreement",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368618v1?rss=1",
+      "date": "2026-11-27",
+      "type": "paper"
+    },
+    {
+      "title": "An Explainable Analytics Framework for Identifying Process Deviations in Emergency Care for Patients with Multiple Long-Term Conditions",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368861v1?rss=1",
+      "date": "2026-11-25",
+      "type": "paper"
+    },
+    {
+      "title": "Tabular Foundation AI Models in Healthcare: A WHO-Inspired Benchmark for Responsible AI and Trustworthiness",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368797v1?rss=1",
+      "date": "2026-11-24",
+      "type": "paper"
+    },
+    {
+      "title": "Leveraging HCUP Data to Predict Preventable Admissions in Patients with Chronic Kidney Diseases",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368662v1?rss=1",
+      "date": "2026-11-24",
+      "type": "paper"
+    },
+    {
+      "title": "Evaluating Prominent Machine Translation Models for Kinyarwanda to English for Patient-Provider Conversations",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368798v1?rss=1",
+      "date": "2026-11-24",
+      "type": "paper"
+    },
+    {
+      "title": "Optimizing Sepsis Treatment via Latent Protocol Inference",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368780v1?rss=1",
+      "date": "2026-11-24",
+      "type": "paper"
+    },
+    {
+      "title": "Concerns over spillover, exclusions, and hospital unit differences in an AI early warning system trial (CONCERN-EWS)",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368768v1?rss=1",
+      "date": "2026-11-24",
+      "type": "paper"
+    },
+    {
+      "title": "Effect of a feedback loop on clinical prediction model performance",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368745v1?rss=1",
+      "date": "2026-11-24",
+      "type": "paper"
+    },
+    {
+      "title": "What Does an Agent-Run Clinic Cost? Protocol for a Prospective Observational Study of the Compute Cost of Completed Work in a Clinical Agent Fleet",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26368538v1?rss=1",
+      "date": "2026-11-23",
+      "type": "paper"
+    },
+    {
+      "title": "Interpretable competing-risk prediction of hepatocellular carcinoma in cirrhosis from region-wide routine health data",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26368516v1?rss=1",
+      "date": "2026-11-23",
+      "type": "paper"
+    },
+    {
+      "title": "Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41588-026-02789-3",
+      "date": "2026-11-27",
+      "type": "news"
+    },
+    {
+      "title": "The role of circadian clock dysfunction in alzheimer disease pathogenesis",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41583-026-01104-7",
+      "date": "2026-11-27",
+      "type": "news"
+    },
+    {
+      "title": "Development and clinical validation of a multimodal AI framework to predict persistent fever during antibiotic therapy in hospitalized patients with cancer",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41467-026-79499-1.pdf",
+      "date": "2026-11-26",
+      "type": "news"
+    },
+    {
+      "title": "Heterogeneity co-evolves with architecture to determine colon cancer outcome",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41586-026-11301-0",
+      "date": "2026-11-25",
+      "type": "news"
+    },
+    {
+      "title": "Scientists discover that leukemia can begin developing 50 years before diagnosis",
+      "source": "Science Daily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261121221122.htm",
+      "date": "2026-11-23",
+      "type": "news"
+    },
+    {
+      "title": "A draft mouse pangenome graph reference",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41588-026-02842-1",
+      "date": "2026-11-23",
+      "type": "news"
+    }
+  ]
+}
