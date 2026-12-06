@@ -1,5 +1,62 @@
 [
   {
+    "id": "auto-3cf27bbb36e4",
+    "type": "paper",
+    "title": "Biologics and Apremilast Drug Survival in Adults with Chronic Plaque Psoriasis: Real-World Data from a Large Health Maintenance Organization",
+    "excerpt": "This real-world study from a large health maintenance organization evaluates drug survival rates for biologic therapies and apremilast in adult patients with chronic plaque psoriasis. The analysis provides clinical effectiveness data on treatment persistence and discontinuation patterns for these systemic psoriasis therapies in routine practice settings.",
+    "source": "Psoriasis (Auckl)",
+    "date": "2026-12-06",
+    "tags": [
+      "Psoriasis",
+      "Biologics",
+      "Drug Survival",
+      "Real-World Evidence"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144383/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-d0bb49978698",
+    "type": "paper",
+    "title": "Mucoadhesive Nanoparticles for Mucosal Drug Delivery: Characterization and Evaluation Strategies",
+    "excerpt": "Mucoadhesive nanoparticles represent a promising non-invasive delivery platform for localized and systemic therapy via mucosal routes. Clinical translation of these systems is significantly limited by inconsistent evaluation protocols and fragmented characterization approaches. This review addresses standardized characterization and evaluation strategies necessary to advance mucoadhesive nanoparticles toward clinical development.",
+    "source": "Int J Nanomedicine",
+    "date": "2026-12-06",
+    "tags": [
+      "Drug Delivery",
+      "Nanoparticles",
+      "Mucosal Route",
+      "Characterization"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144328/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-cb5119d40e6d",
+    "type": "paper",
+    "title": "Treatment outcomes in drug-resistant tuberculosis with different resistance patterns: A systematic review of the association with body mass index",
+    "excerpt": "This systematic review examines the relationship between body mass index and treatment outcomes in patients with drug-resistant tuberculosis across different resistance patterns. The analysis synthesizes evidence on how patient nutritional status may influence clinical responses to drug-resistant tuberculosis therapy depending on the specific antimicrobial resistance profile.",
+    "source": "New Microbes New Infect",
+    "date": "2026-12-06",
+    "tags": [
+      "Drug-resistant tuberculosis",
+      "Treatment outcomes",
+      "Body mass index",
+      "Systematic review"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143925/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
     "id": "auto-1b320d98916a",
     "type": "paper",
     "title": "Rethinking interfacial protection in prefilled syringe drug products: protein liabilities and surfactant trade-offs",
@@ -17,6 +74,136 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43139777/",
     "badge": "PubMed",
     "topic": "drug-discovery"
+  },
+  {
+    "id": "nws-c496588a3e7b",
+    "type": "news",
+    "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+    "excerpt": "The current artificial intelligence (AI) assisted breast cancer (BCa) diagnosis lack adequate validation for practical clinical implementation. In here, the authors show that BCa Computer-aided Diagnosis (BCaCAD) System could improve diagnostic performance an…",
+    "source": "Nature.com",
+    "date": "2026-12-05",
+    "tags": [
+      "EMA"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.nature.com/articles/s41467-026-79748-3.pdf",
+    "badge": "Clinical AI",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "nws-84099a80f39a",
+    "type": "ainews",
+    "title": "How to train your robot, with odyssey CEO oliver cameron",
+    "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real …",
+    "source": "The Verge",
+    "date": "2026-12-05",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-dde2fffd59d4",
+    "type": "ainews",
+    "title": "Openai's annualized revenue reportedly hovers at $50b | techcrunch",
+    "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "source": "TechCrunch",
+    "date": "2026-12-05",
+    "tags": [
+      "OpenAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "auto-33a6508698b3",
+    "type": "paper",
+    "title": "A Federated Question Answering System for Harnessing Distributed Telehealth Case Data",
+    "excerpt": "Objective: Case data used in telehealth mentoring programs exist in silos, preventing data-driven knowledge discovery across a large cohort of patients. To enable data integration across heterogeneous clinical sources, schema mapping to a standardized common data model (CDM) is the first step. Using federated learning, a question answering (QA) system can be trained in a privacy-preserving manner. This work investigates how schema mapping can be performed for data harmonization followed by federated learning to answer clinical questions across distributed telehealth case data. Methods: We deve",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-05",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369460v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-36ff5e636575",
+    "type": "paper",
+    "title": "Automating Gastric Cancer Registry Construction Using a Structured Large Language Model Pipeline: A Study of Korean-English Code-Mixed Pathology Reports",
+    "excerpt": "Background. Manual abstraction of code-mixed Korean-English pathology reports creates substantial workload and potential coding inconsistency. Structured extraction should account for report-section hierarchy and multi-label registry fields. Methods. We developed a pipeline incorporating deterministic Micro-first processing and a dedicated Group runner. Development involved 100 patients, 39 registry fields, and three LLMs. EXAONE was subsequently evaluated in a patient-disjoint, 500-patient internal test using four configurations. Fixed predictions from both cohorts were re-evaluated before an",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-05",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369629v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-d484d0a4b3fe",
+    "type": "paper",
+    "title": "Augmented Clinical Reasoning with a Graph-Based Systems Model of Health",
+    "excerpt": "Background. Large language models (LLMs) struggle with the complexity of real-world end-to-end diagnostic reasoning despite performing well on curated medical licensing examinations. We evaluate a novel graph architecture designed for explainable inference in clinical decision support across diagnostic and evidence synthesis benchmarks. Methods. A knowledge graph-based differential-diagnosis algorithm was compared with general-purpose and healthcare-specific frontier models on Top-1 accuracy using the Medical Information Mart for Intensive Care IV Diagnostic Reasoning Dataset for Clinical Note",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-05",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369578v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-03ab832ce195",
+    "type": "ainews",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-05",
+    "tags": [
+      "AI",
+      "Government & Policy",
+      "Security",
+      "Anthropic"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "badge": "Tech"
+  },
+  {
+    "id": "auto-aa094c677227",
+    "type": "ainews",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "excerpt": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+    "source": "The Verge",
+    "date": "2026-12-05",
+    "tags": [
+      "AI",
+      "Anthropic",
+      "News",
+      "OpenAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "badge": "Tech"
   },
   {
     "id": "auto-22af571c8757",
@@ -377,6 +564,99 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43140271/",
     "badge": "PubMed",
     "topic": "drug-discovery"
+  },
+  {
+    "id": "nws-307f1a9df9aa",
+    "type": "news",
+    "title": "How to deploy a healthcare fax API without exposing legacy lines",
+    "excerpt": "Learn how to deploy a healthcare fax API without exposing legacy fax lines, from securing EHR connections and callbacks to planning a gradual cutover.",
+    "source": "HackRead",
+    "date": "2026-12-04",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://hackread.com/deploy-healthcare-fax-api-without-expose-legacy-lines/",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-27bc59060d62",
+    "type": "news",
+    "title": "Insiders: FDA rejected moderna’s vaccine application, then investor group called white house",
+    "excerpt": "Blackstone says no contact was made, 'and any claim to the contrary would be categorically false'",
+    "source": "Wnd.com",
+    "date": "2026-12-04",
+    "tags": [
+      "FDA"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.wnd.com/2026/12/insiders-fda-rejected-modernas-vaccine-application-then-investor/",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-26c3a3a9f615",
+    "type": "news",
+    "title": "Health innovation north west coast - new research provides important point-of-care testing considerations",
+    "excerpt": "Just been reading about Health Innovation North West Coast - New research provides important point-of-care testing considerations from the Health Innovation North West Coast at https://www.healthinnovationnwc.nhs.uk/news/New-research-provides-important-point-…",
+    "source": "Healthinnovationnwc.nhs.uk",
+    "date": "2026-12-04",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.healthinnovationnwc.nhs.uk/news/New-research-provides-important-point-of-care-testing-considerations",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-a37aed59ac67",
+    "type": "ainews",
+    "title": "Openai is restricting its independent evaluators, apollo research exec says | techcrunch",
+    "excerpt": "OpenAI is restricting its independent evaluators, Apollo Research exec says | TechCrunchtechcrunch.com",
+    "source": "TechCrunch",
+    "date": "2026-12-04",
+    "tags": [
+      "OpenAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-512d7cc20f37",
+    "type": "ainews",
+    "title": "Researchers try and pin down exactly how fickle AI is with its changing answers",
+    "excerpt": "Embedding benchmark suggests self-hosting alone is no guarantee of reproducibility",
+    "source": "Theregister.com",
+    "date": "2026-12-04",
+    "tags": [
+      "AI benchmark"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-a73a77afc390",
+    "type": "ainews",
+    "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
+    "excerpt": "Model gets it right 36% of the time from individual 10-second recordings",
+    "source": "Theregister.com",
+    "date": "2026-12-04",
+    "tags": [
+      "LLM"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
+    "badge": "AI Tech"
   },
   {
     "id": "nws-4ad7d92bf0eb",
@@ -4681,282 +4961,5 @@
     "readTime": "1 min",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
     "badge": "Tech"
-  },
-  {
-    "id": "nws-92effb5a3302",
-    "type": "ainews",
-    "title": "Submit your questions: will anyone keep you safe from AI?",
-    "excerpt": "Experts agree that AI, in one way or another, poses real danger. Will the industry do anything about it? Join our livestream on December 2 to hear your questions answered.",
-    "source": "Wired",
-    "date": "2026-11-23",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.wired.com/story/livestream-will-anyone-keep-us-safe-from-ai/",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "nws-106e5d1cffec",
-    "type": "ainews",
-    "title": "Meta muse can now do your black friday shopping at walmart",
-    "excerpt": "Walmart will now let Meta's Muse shop on its website on your behalf, allowing the AI agent to find and purchase Black Friday deals. The retail giant is rolling out a live implementation of the Agent Gateway it announced last month, which helps AI agents find …",
-    "source": "The Verge",
-    "date": "2026-11-23",
-    "tags": [
-      "AI agent"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "auto-a6e38489ff82",
-    "type": "paper",
-    "title": "Large-Scale and Systematic Prediction of ADMET Properties through Heterogeneous Network and Kernel-Based Deep Learning",
-    "excerpt": "Researchers developed a computational approach combining heterogeneous network analysis and kernel-based deep learning to systematically predict absorption, distribution, metabolism, excretion, and toxicity (ADMET) properties of chemical compounds at large scale. This method enables accurate forecasting of ADMET characteristics, which are critical parameters for drug development and candidate molecule screening.",
-    "source": "J Chem Inf Model",
-    "date": "2026-11-23",
-    "tags": [
-      "ADMET prediction",
-      "Deep learning",
-      "Drug discovery",
-      "Computational modeling"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43070964/",
-    "badge": "PubMed",
-    "topic": "drug-discovery"
-  },
-  {
-    "id": "auto-fb666164e8ac",
-    "type": "news",
-    "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
-    "excerpt": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
-    "source": "FDA",
-    "date": "2026-11-23",
-    "tags": [
-      "FDA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-7e91772bad71",
-    "type": "news",
-    "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
-    "excerpt": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.",
-    "source": "FDA",
-    "date": "2026-11-23",
-    "tags": [
-      "FDA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-43cd198ad533",
-    "type": "paper",
-    "title": "Continually pretrained open-weight language models can outperform traditional machine learning in EHR-based clinical prediction",
-    "excerpt": "Large language models (LLMs) prompted with electronic health record (EHR) data have predicted clinical outcomes less accurately than locally trained machine-learning models. We developed VEX-EHR by extending the vocabulary of a 12-billion-parameter open-weight LLM (weights publicly available) with 17,601 clinical and audit-log codes from 170,483 patients' records at one academic medical center, continuing its pretraining on those 2019-2024 records (4.7 billion tokens) and fine-tuning it per task. AUROCs were 0.917 for next-24-hour discharge, 0.715 for 30-day readmission and 0.847 for intensive",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-11-23",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.11.20.26368580v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-c2f6d4496531",
-    "type": "paper",
-    "title": "Co-occurrence Is Not Evidence: Separating Protein-Disease Findings from Incidental Mentions in HFpEF Literature",
-    "excerpt": "Literature-mining pipelines such as CaseOLAP rank proteins by how often they appear next to a disease term. Appearing next to a disease is not the same as being implicated in it: in our 300-sentence held-out set of PubMed sentences that mention a protein and heart failure with preserved ejection fraction (HFpEF), only 115 assert a biological association. The rest report a negative finding or mention the protein in passing, for example as a drug the patients were taking. We train a sentence-level filter that sorts each protein mention into associated, not_associated or incidental. It is a fine-",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-11-23",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.11.21.26368635v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-66c69fdc823d",
-    "type": "paper",
-    "title": "rendehR: a cohort-first, provenance-aware, agentic-ready pipeline for harmonizing multi-source electronic health records",
-    "excerpt": "Objective: Public electronic health record (EHR) databases differ in schema, identifiers, coding systems, units, and event structure, making disease-specific studies across multiple sources difficult to construct and audit. We developed rendehR, a computational pipeline and R package for cohort-centered extraction and harmonization of multi-source EHR data. Materials and Methods: rendehR treats cohort definition as an explicit executable component of dataset construction. Cohorts can be defined using diagnosis codes, identifiers, R callbacks, or source-specific SQL. After cohort selection, lin",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-11-23",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26367722v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-dab2167c2025",
-    "type": "paper",
-    "title": "The unedited acceptance rate: a review-fidelity metric for human-in-the-loop clinical AI",
-    "excerpt": "Objective. Guidance for large language model (LLM) drafting in clinical care relies on human review, yet review is rarely measured as a control. We aimed to define computable measures of review fidelity, establish which a deployed system can compute, and pre-specify their first analysis. Materials and Methods. For a multi-agent clinical system in routine use at one private London outpatient clinic, we defined acceptance coverage, attribution completeness, the unedited acceptance rate (UAR), a bounded normalized edit distance, availability latency and an unedited fast-approval rate (UFA). We ch",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-11-23",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26368546v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-f7e2b03d6239",
-    "type": "paper",
-    "title": "Task-specific fine-tuning versus frontier large language models for RoB 2 risk of bias assessment: development and external benchmark evaluation of RoB-BERT",
-    "excerpt": "Background: Researchers increasingly use large language models (LLMs) to assess risk of bias in randomized trials, but how task-specific fine-tuned models compare with frontier models remains uncertain. Objective: To develop RoB-BERT, a fine-tuned RoB 2 assessment system, and to compare its agreement with human assessments against that of three frontier LLMs. Methods: RoB 2 rates five bias domains and the trial overall as low risk, some concerns or high risk, based on answers to 22 signalling questions. RoB-BERT answers each question, quotes the supporting sentences from the trial report, and ",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-11-23",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26368519v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-e99bbe066e95",
-    "type": "paper",
-    "title": "Asking Conversational Artificial Intelligence about Health and Subsequent Actions among Adults in Japan: A Cross-sectional Web Survey",
-    "excerpt": "Introduction: People increasingly ask conversational artificial intelligence (AI) about health; however, how this relates to care seeking in Japan, where universal health coverage renders care accessible, remains unknown. This study described how many adults ask AI about health, why and when, what they do afterward, and how much they trust AI compared with other sources. Methods: This two-stage cross-sectional survey employed a commercial web panel (October-November 2026). A screening survey of adults aged [&ge;]20 years (10,000 responses; 8,209 analyzed) estimated prevalence. A main survey of",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-11-23",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.11.20.26368620v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-27065c561fbc",
-    "type": "ainews",
-    "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-    "excerpt": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23",
-    "tags": [
-      "AI",
-      "Anthropic",
-      "Claude",
-      "code"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-7601f68fa236",
-    "type": "ainews",
-    "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-    "excerpt": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23",
-    "tags": [
-      "AI",
-      "Apps",
-      "Google"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-    "badge": "Tech"
-  },
-  {
-    "id": "nws-3adc590c29e5",
-    "type": "news",
-    "title": "Information on immunomodulatory drugs (imids)",
-    "excerpt": "Information on Immunomodulatory Drugs (IMiDs)",
-    "source": "FDA.gov",
-    "date": "2026-11-23",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.fda.gov/drugs/risk-evaluation-and-mitigation-strategies-rems/information-immunomodulatory-drugs-imids",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-02839082ff9f",
-    "type": "ainews",
-    "title": "A legendary philosopher isn’t buying anthropic’s consciousness argument",
-    "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor fo…",
-    "source": "MIT Technology Review",
-    "date": "2026-11-23",
-    "tags": [
-      "Anthropic"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-10648d7dbbc8",
-    "type": "ainews",
-    "title": "Amazon scoops up AI accelerator tech to keep chips busy at all times",
-    "excerpt": "Not the whole startup - just its tech and the brains behind it",
-    "source": "Theregister.com",
-    "date": "2026-11-23",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/23/amazon-scoops-up-ai-accelerator-tech-to-keep-chips-busy-at-all-times/5311754",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "auto-57ddd13d9e23",
-    "type": "paper",
-    "title": "Artificial Intelligence-Guided Precision Nanomedicine: Bridging Delivery Barriers, Controlled Release, and Clinical Translation",
-    "excerpt": "This review examines how artificial intelligence is being applied to advance precision nanomedicine, particularly in addressing drug delivery barriers, enabling controlled release mechanisms, and facilitating the transition from laboratory development to clinical application.",
-    "source": "Int J Nanomedicine",
-    "date": "2026-11-22",
-    "tags": [
-      "Artificial Intelligence",
-      "Nanomedicine",
-      "Drug Delivery",
-      "Clinical Translation"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43068073/",
-    "badge": "PubMed",
-    "topic": "drug-discovery"
   }
 ]
