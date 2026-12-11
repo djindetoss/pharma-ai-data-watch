@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-12cf9bc92a31",
+    "type": "paper",
+    "title": "Structural modification and computational insights of brazilin derivatives as potential inhibitors of human androgen receptor",
+    "excerpt": "This study examined structural modifications of brazilin derivatives and used computational methods to evaluate their potential as inhibitors of human androgen receptor. The research combined synthetic chemistry approaches with computational analysis to identify lead compounds with androgen receptor inhibitory activity. These findings may inform the development of novel therapeutic agents targeting androgen receptor-related conditions.",
+    "source": "Artif Cells Nanomed Biotechnol",
+    "date": "2026-12-11",
+    "tags": [
+      "Androgen Receptor Inhibition",
+      "Natural Product Derivatives",
+      "Computational Chemistry",
+      "Drug Discovery"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165787/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-5341a2437fc3",
+    "type": "ainews",
+    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+    "excerpt": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+    "source": "Wired AI",
+    "date": "2026-12-11",
+    "tags": [
+      "Business",
+      "Business / Artificial Intelligence",
+      "Model Behavior",
+      "artificial intelligence"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+    "badge": "Tech"
+  },
+  {
     "id": "auto-4dee48eb1d31",
     "type": "paper",
     "title": "Precision immuno-ablation for hepatocellular carcinoma: a mechanism-based framework integrating modality-dependent immunogenic cell death, immune microenvironment remodeling, and synergistic immunotherapy",
@@ -271,6 +308,143 @@
     "url": "https://www.ema.europa.eu/en/events/seventeenth-industry-stakeholder-platform-research-development-support",
     "badge": "Event",
     "topic": "regulatory"
+  },
+  {
+    "id": "nws-cd42c470f970",
+    "type": "news",
+    "title": "AI uncovers hidden ozempic side effects in 400,000 reddit posts",
+    "excerpt": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills,…",
+    "source": "Science Daily",
+    "date": "2026-12-10",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-5c8a73bfee7a",
+    "type": "news",
+    "title": "Keytruda given only after surgery did not significantly cut triple-negative breast cancer recurrence in 1,108-patient trial",
+    "excerpt": "In the SWOG S1418 trial, one year of Keytruda after surgery did not significantly improve five-year invasive disease-free survival for patients with residual triple-negative breast cancer.",
+    "source": "Medical Daily",
+    "date": "2026-12-10",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medicaldaily.com/keytruda-after-surgery-triple-negative-breast-cancer-trial-482209",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-9eb140b9c8e5",
+    "type": "news",
+    "title": "Ancestry bias in variant effect predictors",
+    "excerpt": "This study finds that many missense variant effect predictors used in clinical genetics show ancestry bias. Those not trained on human clinical variants perform much more consistently across ancestry groups.",
+    "source": "Nature.com",
+    "date": "2026-12-10",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.nature.com/articles/s41588-026-02873-8",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-d9fec55d1daf",
+    "type": "news",
+    "title": "Genome-wide analyses identify 147 loci associated with obstructive sleep apnea",
+    "excerpt": "Genome-wide analyses in populations of European ancestry identify 147 independent loci associated with obstructive sleep apnea and implicate pathways related to synaptic function and corticothalamic feedback loops.",
+    "source": "Nature.com",
+    "date": "2026-12-10",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.nature.com/articles/s41588-026-02881-8",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-ea114bfbd6a6",
+    "type": "news",
+    "title": "Il-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 can-prevent-lung trial interim results",
+    "excerpt": "In an interim analysis of the phase 2 Can-Prevent-Lung trial, the IL-1β-neutralizing antibody canakinumab was well tolerated and altered lung nodule trajectories in 10 of 15 patients with persistent or progressive lung nodules.",
+    "source": "Nature.com",
+    "date": "2026-12-10",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.nature.com/articles/s41591-026-04780-1",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "auto-0f7c7e4c7ba9",
+    "type": "paper",
+    "title": "Discovery of Benzoxazolone Derivatives as Novel PqsR Inhibitors with Potent Antibiofilm Properties against Pseudomonas aeruginosa",
+    "excerpt": "Researchers have identified benzoxazolone derivatives that function as novel inhibitors of PqsR, a quorum-sensing regulator in Pseudomonas aeruginosa, demonstrating potent antibiofilm activity against this pathogenic bacterium. These compounds represent a new chemical class with potential therapeutic applications for treating P. aeruginosa infections that form resistant biofilms. The findings were published in the Journal of Medicinal Chemistry by researchers at Shandong University's Department of Medicinal Chemistry.",
+    "source": "J Med Chem",
+    "date": "2026-12-10",
+    "tags": [
+      "Antibacterial agents",
+      "Quorum sensing inhibition",
+      "Biofilm inhibition",
+      "Drug discovery"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165458/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-41f33e7c56ba",
+    "type": "paper",
+    "title": "Accelerating Translational Research for Orphan Diseases: Alport Syndrome",
+    "excerpt": "This article examines strategies for accelerating translational research in Alport syndrome, a rare orphan kidney disease. The work brings together international nephrology experts and therapeutic developers to address challenges in moving laboratory findings toward clinical applications for this genetic disorder affecting the kidneys.",
+    "source": "J Am Soc Nephrol",
+    "date": "2026-12-10",
+    "tags": [
+      "Alport Syndrome",
+      "Orphan Diseases",
+      "Translational Research",
+      "Nephrology"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165244/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-338272dc80cd",
+    "type": "paper",
+    "title": "Systematic Review of Population Pharmacokinetic Models of Etoposide: Covariates, Model Quality, and Clinical Implications",
+    "excerpt": "This systematic review examines population pharmacokinetic models of etoposide, evaluating the covariates incorporated in these models, their overall quality, and the clinical implications for drug dosing and therapy optimization.",
+    "source": "Clin Pharmacokinet",
+    "date": "2026-12-10",
+    "tags": [
+      "Pharmacokinetics",
+      "Etoposide",
+      "Population Modeling",
+      "Systematic Review"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165128/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
   },
   {
     "id": "auto-547434f64b94",
@@ -4824,164 +4998,5 @@
     "readTime": "1 min",
     "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
     "badge": "AI Lab"
-  },
-  {
-    "id": "nws-bce8acca81d3",
-    "type": "ainews",
-    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-    "excerpt": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, whi…",
-    "source": "The Verge",
-    "date": "2026-11-30",
-    "tags": [
-      "Anthropic"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-5f7e63feb792",
-    "type": "ainews",
-    "title": "Apple strikes deals with news publishers to make siri AI more useful",
-    "excerpt": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-    "source": "TechCrunch",
-    "date": "2026-11-30",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-d65e012765b4",
-    "type": "ainews",
-    "title": "Amazon launches ai-native docs, sheets and slides to challenge microsoft and google | techcrunch",
-    "excerpt": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace,",
-    "source": "TechCrunch",
-    "date": "2026-11-30",
-    "tags": [
-      "AI agent"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-b497ed89e6c3",
-    "type": "ainews",
-    "title": "Amazon launches AI office apps to challenge microsoft and google",
-    "excerpt": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on M…",
-    "source": "The Verge",
-    "date": "2026-11-30",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "nws-2d58b8967152",
-    "type": "ainews",
-    "title": "AI teams need to prove their privacy protections still work as models and permissions change",
-    "excerpt": "Checklists describe what a product promises. Failure-path evaluations show whether the deployed system still keeps that promise when its data, model, tools, and permissions interact.",
-    "source": "VentureBeat",
-    "date": "2026-11-30",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "auto-770356c47b4e",
-    "type": "paper",
-    "title": "Real questions, real answers: expert evaluation of a retrieval-augmented medical AI agent on randomly sampled general practice questions in France (ASIMOV-Pilot)",
-    "excerpt": "Objectives: Most evaluations of generative artificial intelligence (AI) decision support used by healthcare professionals are based on questions or clinical scenarios in English. To our knowledge, no study has assessed such tools on the questions that French healthcare professionals actually ask. We assessed the quality of the answers of MedGPT, a retrieval-augmented medical AI agent, to real general practice questions asked by its users. Study Design and Setting: We included anonymised questions posted on MedGPT by healthcare professionals from January to May 2026. MedGPT's answers are based ",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-11-30",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369044v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-a42acdb90d29",
-    "type": "paper",
-    "title": "LUMEN: Longitudinal Unified Multimodal Foundation Learning with Explainable Integration across Imaging, Wearables, and Genomics",
-    "excerpt": "Multimodal biomedical data provide complementary information about human health and development, but longitudinal integration remains challenging when modalities differ in structure, are acquired at irregular visits, and are incompletely observed. We introduce LUMEN, a longitudinal unified multimodal foundation learning framework that integrates imaging, wearable, and genomic data. Modality-specific encoders are first pretrained for structural MRI, resting-state functional connectivity, BOLD time series, wearable measurements, and genome-wide variation, enabling each modality to retain its nat",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-11-30",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26368093v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-1163742decc2",
-    "type": "paper",
-    "title": "Can a Large Language Model Replace Human Reviewers in Grading Online Patient Education? A Validation Study Using GI Procedure Webpages",
-    "excerpt": "Background. Patients increasingly learn about gastrointestinal (GI) procedures online, but much of that material is difficult to read and of uneven quality. Grading it with validated instruments such as DISCERN and the CDC Clear Communication Index (CCI) takes trained reviewers many hours and varies between reviewers, which limits large-scale or repeated audits. We tested whether a large language model (LLM) applying these instruments can match human reviewers. Methods. We reanalyzed a published cross-sectional cohort of 213 patient-facing webpages on six GI procedures (colonoscopy, flexible s",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-11-30",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369159v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-2ba6e89eb1d1",
-    "type": "ainews",
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "excerpt": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30",
-    "tags": [
-      "AI",
-      "ai safety",
-      "greg brockman",
-      "OpenAI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-374dcb223cd1",
-    "type": "ainews",
-    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-    "excerpt": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [&#8230;]",
-    "source": "The Verge",
-    "date": "2026-11-30",
-    "tags": [
-      "AI",
-      "Apple",
-      "Law",
-      "News"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-    "badge": "Tech"
   }
 ]
