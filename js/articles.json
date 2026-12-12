@@ -234,6 +234,22 @@
     "badge": "Tech"
   },
   {
+    "id": "auto-d76871ba6be4",
+    "type": "paper",
+    "title": "Predicting Complex Hospital Admissions: A Comparative Analysis of Machine Learning Models Using ICD-10-CM versus ICD-10-CM Plus SNOMED CT",
+    "excerpt": "Background: ICD-10-CM is widely used for predicting hospital outcomes but lacks granularity to capture early clinical manifestations. SNOMED CT offers a richer representation of patient history through detailed encoding of health problems from signs and symptoms to diagnostics. Objective: To assess whether incorporating SNOMED CT medical history improves the prediction of complex hospital admissions compared to ICD-10-CM-based models alone. Methods: A retrospective study was conducted on 4,369 adult hospital episodes from Hospital Clinic de Barcelona. Complexity was defined as hospital stay >=",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-11",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370055v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
     "id": "auto-4dee48eb1d31",
     "type": "paper",
     "title": "Precision immuno-ablation for hepatocellular carcinoma: a mechanism-based framework integrating modality-dependent immunogenic cell death, immune microenvironment remodeling, and synergistic immunotherapy",
@@ -976,6 +992,21 @@
     "topic": "clinical-ai"
   },
   {
+    "id": "nws-54204154201b",
+    "type": "ainews",
+    "title": "Elizabeth warren is sharpening her knives for AI industry",
+    "excerpt": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountabili…",
+    "source": "The Verge",
+    "date": "2026-12-10",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "badge": "AI Lab"
+  },
+  {
     "id": "auto-547434f64b94",
     "type": "paper",
     "title": "New Aromatic Furanone Derivatives Interfere With Quorum Sensing Systems and Iron Metabolism as Anti-Virulence and Anti-Biofilm Agents",
@@ -1462,6 +1493,22 @@
     "readTime": "1 min",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
     "badge": "Tech"
+  },
+  {
+    "id": "nws-950960376221",
+    "type": "ainews",
+    "title": "World mechanics launches with $30 million to peer inside the AI that powers robots | techcrunch",
+    "excerpt": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "source": "TechCrunch",
+    "date": "2026-12-09",
+    "tags": [
+      "Deep learning",
+      "Generative AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "badge": "AI Tech"
   },
   {
     "id": "auto-c282bc674994",
@@ -4948,55 +4995,5 @@
     "readTime": "1 min",
     "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
     "badge": "AI Tech"
-  },
-  {
-    "id": "nws-c1c99eba9bea",
-    "type": "ainews",
-    "title": "US judge admonishes lawyer who 'almost entirely depended' on real-time AI use in court | techcrunch",
-    "excerpt": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-    "source": "TechCrunch",
-    "date": "2026-12-01",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "nws-bebb008f859a",
-    "type": "news",
-    "title": "Introducing medgemma 2: our most advanced open model for healthcare",
-    "excerpt": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
-    "source": "Blog.google",
-    "date": "2026-12-01",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "auto-eeb3e669dfa7",
-    "type": "paper",
-    "title": "Antibody-Drug Conjugates in Lung Cancer: Integrating Tumor Biology, Construct Design, and Clinical Implementation",
-    "excerpt": "This review examines the application of antibody-drug conjugates (ADCs) in lung cancer treatment, integrating considerations of tumor biology, therapeutic construct design, and clinical implementation strategies. The article synthesizes current evidence on how ADC development and deployment can be optimized for lung cancer patients across different disease settings and molecular subtypes.",
-    "source": "Clin Cancer Res",
-    "date": "2026-11-30",
-    "tags": [
-      "Antibody-Drug Conjugates",
-      "Lung Cancer",
-      "Oncology",
-      "Clinical Implementation"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43111323/",
-    "badge": "PubMed",
-    "topic": "drug-discovery"
   }
 ]
