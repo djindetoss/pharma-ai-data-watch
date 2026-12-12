@@ -5,7 +5,7 @@
     <link>https://djindetoss.github.io/pharma-ai-data-watch/</link>
     <description>Curated AI, pharma, and regulatory science intelligence — updated weekly.</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:11:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:09:02 GMT</lastBuildDate>
     <atom:link href="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://djindetoss.github.io/pharma-ai-data-watch/og-image.png</url>
@@ -148,6 +148,15 @@
     <category>AI</category>
     <category>News</category>
     <category>OpenAI</category>
+  </item>
+  <item>
+    <title>Predicting Complex Hospital Admissions: A Comparative Analysis of Machine Learning Models Using ICD-10-CM versus ICD-10-CM Plus SNOMED CT</title>
+    <link>https://www.medrxiv.org/content/10.64898/2026.12.09.26370055v1?rss=1</link>
+    <guid isPermaLink="true">https://www.medrxiv.org/content/10.64898/2026.12.09.26370055v1?rss=1</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
+    <description>Background: ICD-10-CM is widely used for predicting hospital outcomes but lacks granularity to capture early clinical manifestations. SNOMED CT offers a richer representation of patient history through detailed encoding of health problems from signs and symptoms to diagnostics. Objective: To assess </description>
+    <category>medRxiv – Health Informatics</category>
   </item>
   <item>
     <title>Precision immuno-ablation for hepatocellular carcinoma: a mechanism-based framework integrating modality-dependent immunogenic cell death, immune microenvironment remodeling, and synergistic immunotherapy</title>
@@ -503,15 +512,6 @@
     <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
     <description>Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owne…</description>
     <category>Anthropic</category>
-  </item>
-  <item>
-    <title>I wore google’s trendy new AI glasses for a week</title>
-    <link>https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bit…</description>
-    <category>LLM</category>
   </item>
   </channel>
 </rss>
