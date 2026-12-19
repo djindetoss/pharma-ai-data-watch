@@ -1,5 +1,24 @@
 [
   {
+    "id": "auto-d4ac06b26aa0",
+    "type": "paper",
+    "title": "Abstract Supplement: Drug Development",
+    "excerpt": "This abstract supplement presents drug development research from Muna Therapeutics focused on microglia, which are central nervous system resident immune cells that maintain brain health and are implicated in Alzheimer's disease pathology. The research appears to explore the role of microglial function in Alzheimer's disease progression, with potential implications for therapeutic intervention strategies.",
+    "source": "Alzheimers Dement",
+    "date": "2026-12-19",
+    "tags": [
+      "Alzheimer's disease",
+      "Microglia",
+      "CNS immunology",
+      "Drug development"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213226/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
     "id": "auto-576579a2216c",
     "type": "paper",
     "title": "Nanotherapeutics for Diabetic Foot Ulcers: Nanocarrier Design, Biological Rationale, and Translational Challenges",
@@ -103,6 +122,340 @@
     "readTime": "1 min",
     "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
     "badge": "Research"
+  },
+  {
+    "id": "nws-c3cdadf83070",
+    "type": "ainews",
+    "title": "What to watch: the 20 best movies about technology, AI, and surveillance",
+    "excerpt": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it. Here are our favorites.",
+    "source": "Wired",
+    "date": "2026-12-18",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-845684610ebe",
+    "type": "ainews",
+    "title": "Mistral 5 surprises with nano and flash models that outperform its prior flagship at 1/11 to 2/5 the size — and nano runs on a single gpu",
+    "excerpt": "Although considerably smaller than their predecessor, both models remain too large in total parameter count—and therefore in digital memory requirements—to run natively on standard consumer or corporate-issued desktop computers or laptops.",
+    "source": "VentureBeat",
+    "date": "2026-12-18",
+    "tags": [
+      "EMA"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-1fd9096066a5",
+    "type": "ainews",
+    "title": "Thinking machines launches its real-time AI model in limited preview, about seven months after first showing it | techcrunch",
+    "excerpt": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it | TechCrunchtechcrunch.com",
+    "source": "TechCrunch",
+    "date": "2026-12-18",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-8a2ce2cad2a3",
+    "type": "ainews",
+    "title": "From AI compute to AI factory: what it takes to put asus AI pod with nvidia vera rubin nvl72 into production",
+    "excerpt": "SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.",
+    "source": "Theregister.com",
+    "date": "2026-12-18",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
+    "badge": "AI Tech"
+  },
+  {
+    "id": "nws-8fc324294cac",
+    "type": "ainews",
+    "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+    "excerpt": "SPONSORED EXPLAINER: More threats, unified protection",
+    "source": "Theregister.com",
+    "date": "2026-12-18",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+    "badge": "AI Policy"
+  },
+  {
+    "id": "auto-8122341a9ad8",
+    "type": "news",
+    "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
+    "excerpt": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.",
+    "source": "FDA",
+    "date": "2026-12-18",
+    "tags": [
+      "FDA"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+    "badge": "Regulatory",
+    "topic": "regulatory"
+  },
+  {
+    "id": "auto-3aba32cb3f1c",
+    "type": "news",
+    "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+    "excerpt": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen",
+    "source": "FDA",
+    "date": "2026-12-18",
+    "tags": [
+      "FDA"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+    "badge": "Regulatory",
+    "topic": "regulatory"
+  },
+  {
+    "id": "auto-9dd49ce6d140",
+    "type": "news",
+    "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
+    "excerpt": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
+    "source": "FDA",
+    "date": "2026-12-18",
+    "tags": [
+      "FDA"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+    "badge": "Regulatory",
+    "topic": "regulatory"
+  },
+  {
+    "id": "auto-1a7bb4273d29",
+    "type": "news",
+    "title": "Agenda - Executive Steering Group on Shortages and Safety of Medicinal Products (MSSG) 18 December 2026",
+    "excerpt": "Agenda - Executive Steering Group on Shortages and Safety of Medicinal Products (MSSG) 18 December 2026",
+    "source": "EMA – agendas & minutes",
+    "date": "2026-12-18",
+    "tags": [
+      "EMA – agendas & minutes"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.ema.europa.eu/en/documents/agenda/agenda-executive-steering-group-shortages-safety-medicinal-products-mssg-18-december-2026_en.pdf",
+    "badge": "Regulatory",
+    "topic": "regulatory"
+  },
+  {
+    "id": "auto-b5452b99fd1b",
+    "type": "news",
+    "title": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks",
+    "excerpt": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks",
+    "source": "European Commission – Health",
+    "date": "2026-12-18",
+    "tags": [
+      "Health Emergency Preparedness and Response Authority",
+      "Health Emergency Preparedness and Response (HERA)",
+      "News announcement",
+      "preparedness"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://health.ec.europa.eu/latest-updates/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-2026-12-18_en",
+    "badge": "Policy",
+    "topic": "regulatory"
+  },
+  {
+    "id": "auto-af3d5dc2d0db",
+    "type": "paper",
+    "title": "Individualized skeletal metabolic heterogeneity on preoperative 18F-FDG PET/CT and survival after resection of non-small-cell lung cancer",
+    "excerpt": "Background: Prognostic assessment after resection of non-small cell lung cancer (NSCLC) remains largely tumor centered and may not capture systemic metabolic alterations. We developed and externally validated an individualized skeletal metabolic network derived from pretreatment 18-FDG PET/CT and evaluated whether the resulting marker provided prognostic information complementary to established clinical-pathological factors. Methods: This retrospective multicenter study included a development cohort and an independent external validation cohort. Fourteen skeletal regions were segmented on CT, ",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-18",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370696v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-48a976c31507",
+    "type": "paper",
+    "title": "Synthetic Longitudinal Cohorts From Aggregate PACIFIC Data: Nonidentifiability and Conditional Uncertainty",
+    "excerpt": "Background: Published oncology summaries describe marginal outcomes but usually do not identify their joint patient histories. We studied which synthetic longitudinal cohorts can reproduce aggregate PACIFIC reference outcomes and which associations remain dependent on assumptions. Methods: We specified a survival accounting model and a response generator based on duration of response (DOR) using published durvalumab-arm summaries, with documented-response counts expressed per 476 randomized patients. Cohorts contained exactly 443 measurable-disease labels eligible for represented documented re",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-18",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370659v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-e614f7ad2503",
+    "type": "paper",
+    "title": "CueCut: Non-Generative Event-Based Retrieval for Efficient Clinical Information Extraction from Longitudinal Health Records",
+    "excerpt": "Background. Extracting information from longitudinal electronic health records (EHRs) remains challenging. Conventional retrieval relies on fixed-size text chunks, while large language models (LLMs) repeatedly reprocess extensive documentation at substantial cost. We developed CueCut, a non-generative retriever that converts clinical narratives into structured, dated events for repeated retrieval without generative inference. Objective. To evaluate the accuracy, reliability, and computational efficiency of event-based retrieval against LLM-based approaches. Methods. We compared CueCut with fou",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-18",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26369860v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-cfc1a0d8a022",
+    "type": "news",
+    "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+    "excerpt": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
+    "source": "STAT News",
+    "date": "2026-12-18",
+    "tags": [
+      "Biotech",
+      "Pharma",
+      "biotechnology",
+      "drug development"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "auto-0e05bf1abfb3",
+    "type": "news",
+    "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+    "excerpt": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
+    "source": "STAT News",
+    "date": "2026-12-18",
+    "tags": [
+      "Biotech",
+      "Business",
+      "Pharma",
+      "The Readout"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "auto-d62a01499d2c",
+    "type": "ainews",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18",
+    "tags": [
+      "AI",
+      "ai safety",
+      "Anthropic",
+      "dario amodei"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "badge": "Tech"
+  },
+  {
+    "id": "auto-2eef5e54d0f9",
+    "type": "ainews",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "excerpt": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18",
+    "tags": [
+      "AI",
+      "ChatGPT",
+      "gemini",
+      "OpenAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "badge": "Tech"
+  },
+  {
+    "id": "auto-2fe628f83eba",
+    "type": "ainews",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
+    "source": "The Verge",
+    "date": "2026-12-18",
+    "tags": [
+      "AI",
+      "News",
+      "OpenAI",
+      "Tech"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "badge": "Tech"
+  },
+  {
+    "id": "auto-2d01740fb775",
+    "type": "ainews",
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "excerpt": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
+    "source": "The Verge",
+    "date": "2026-12-18",
+    "tags": [
+      "AI",
+      "Anthropic",
+      "News",
+      "Science"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "badge": "Tech"
+  },
+  {
+    "id": "auto-4d8bcf20ed7b",
+    "type": "ainews",
+    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+    "excerpt": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+    "source": "Ars Technica AI",
+    "date": "2026-12-18",
+    "tags": [
+      "AI",
+      "Science",
+      "Anthropic Claude",
+      "Biology"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "badge": "Tech"
   },
   {
     "id": "auto-fe487fc3034a",
@@ -433,6 +786,215 @@
     "readTime": "1 min",
     "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
     "badge": "Tech"
+  },
+  {
+    "id": "nws-e05cf750f0f7",
+    "type": "news",
+    "title": "New medicines could reach patients faster as Prime minister puts AI to work on drug discovery",
+    "excerpt": "New package brings together the UK's world-class strengths in life sciences and AI to help speed up drug discovery",
+    "source": "Www.gov.uk",
+    "date": "2026-12-17",
+    "tags": [
+      "Drug discovery"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+    "badge": "Pharma AI",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "nws-76e2f9d693b0",
+    "type": "news",
+    "title": "Beyond prediction: toward explainable protein function annotation with esm-2 and gradient-based saliency mapping",
+    "excerpt": "Predicting protein function from sequence is a central problem in computational biology. Although deep learning has advanced predictive accuracy, most models remain difficult to interpret, offering little insight into which residues drive a given functional p…",
+    "source": "Plos.org",
+    "date": "2026-12-17",
+    "tags": [
+      "EMA",
+      "Deep learning"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364263",
+    "badge": "Pharma AI",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "nws-b8bbde4a5e00",
+    "type": "ainews",
+    "title": "From data to intelligence: how hpe AI factory with nvidia turns AI ambition into business advantage",
+    "excerpt": "SPONSORED FEATURE: Most organizations aren't short of AI ambition. The challenge is to get AI out of the lab and into the business.",
+    "source": "Theregister.com",
+    "date": "2026-12-17",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
+    "badge": "AI Tech"
+  },
+  {
+    "id": "nws-4050fe067d2b",
+    "type": "news",
+    "title": "Regulatory and information exchange with strategic international partners",
+    "excerpt": "FDA’s Office of International Programs (OIP) coordinates and facilitates the Agency’s Capacity Building Program which includes technical cooperation and assistance efforts. CBER partners with OIP in many of those activities, but also leads the effort in regul…",
+    "source": "FDA.gov",
+    "date": "2026-12-17",
+    "tags": [
+      "FDA",
+      "Regulatory"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.fda.gov/vaccines-blood-biologics/international-activities/regulatory-and-information-exchange-strategic-international-partners",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-1ce38cc0f0ca",
+    "type": "news",
+    "title": "Effect of the drug–drug interaction between cefmetazole and warfarin on pt-inr elevation: a retrospective observational study",
+    "excerpt": "Cefmetazole (CMZ) contains an N-methylthiotetrazole group and inhibits vitamin K epoxide reductase complex subunit 1 (VKORC1), the same target as warfarin (WF). Concomitant use may increase bleeding risk because of an elevated prothrombin time–international n…",
+    "source": "Plos.org",
+    "date": "2026-12-17",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364615",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-3f0721258284",
+    "type": "news",
+    "title": "Ai-based calorie and macronutrient estimation for lebanese dishes using single-view images",
+    "excerpt": "Accurate dietary assessment is essential for understanding nutrition-related health risks, yet existing methods remain costly, intrusive, and difficult to scale. This work investigates whether deep learning applied to food images can support automated estimat…",
+    "source": "Plos.org",
+    "date": "2026-12-17",
+    "tags": [
+      "EMA",
+      "Deep learning"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364138",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-b4f4ad594194",
+    "type": "news",
+    "title": "Waist circumference and waist-height ratio versus body mass index and the risks of 78 diseases and multimorbidity: a cohort study with replication",
+    "excerpt": "Frederick Ho and colleagues, in a cohort study using UK Biobank data and independent validation, find that three different adiposity measures show only modest differences in their associations with obesity-related, multiple long-term conditions, supporting th…",
+    "source": "Plos.org",
+    "date": "2026-12-17",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005322",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-7e162bc130f5",
+    "type": "ainews",
+    "title": "Why do feds care about AI researchers’ sex lives?",
+    "excerpt": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+    "source": "Wired",
+    "date": "2026-12-17",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-cf5b9fac024d",
+    "type": "ainews",
+    "title": "Openai's gpt-6.3 astra guesses iphone pins from videos of thumb movements",
+    "excerpt": "Thumb movements spill secrets while shredded Epstein documents pieced back together",
+    "source": "Theregister.com",
+    "date": "2026-12-17",
+    "tags": [
+      "LLM",
+      "OpenAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-f3c2a67acbaa",
+    "type": "ainews",
+    "title": "China can have our AI chip hand-me-downs when we've outgrown them, says uncle sam's bean counter",
+    "excerpt": "Let them eat CUDA",
+    "source": "Theregister.com",
+    "date": "2026-12-17",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
+    "badge": "AI Tech"
+  },
+  {
+    "id": "nws-20d7738e2d90",
+    "type": "ainews",
+    "title": "Nvidia's board told to testify publicly about chip smuggling next year | techcrunch",
+    "excerpt": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+    "source": "TechCrunch",
+    "date": "2026-12-17",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+    "badge": "AI Tech"
+  },
+  {
+    "id": "nws-df60d944f6c0",
+    "type": "ainews",
+    "title": "US justice department caught up in ai-powered nemesiis hacking spree",
+    "excerpt": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+    "source": "Theregister.com",
+    "date": "2026-12-17",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+    "badge": "AI Tech"
+  },
+  {
+    "id": "auto-c4d0c21ff4a9",
+    "type": "paper",
+    "title": "Clinical usefulness and limitations of implementing measurements of oral anticoagulant drugs in cardiovascular diseases. A clinical consensus statement of the ESC Working Group on Cardiovascular Pharmacotherapy and the ESC Working Group on Thrombosis",
+    "excerpt": "The European Society of Cardiology Working Groups on Cardiovascular Pharmacotherapy and Thrombosis have developed a clinical consensus statement examining the clinical utility and limitations of measuring oral anticoagulant drug levels in patients with cardiovascular disease. This statement provides guidance on the appropriate implementation and interpretation of oral anticoagulant measurements to support clinical decision-making in cardiovascular care.",
+    "source": "Eur Heart J Cardiovasc Pharmacother",
+    "date": "2026-12-17",
+    "tags": [
+      "Oral Anticoagulants",
+      "Cardiovascular Disease",
+      "Therapeutic Drug Monitoring",
+      "Clinical Consensus"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213304/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
   },
   {
     "id": "auto-fa10f6a428f7",
@@ -4429,567 +4991,5 @@
     "url": "https://ascpt.onlinelibrary.wiley.com/doi/10.1002/psp4.70381?af=R",
     "badge": "Research",
     "topic": "drug-discovery"
-  },
-  {
-    "id": "auto-ec8b3cc9d965",
-    "type": "ainews",
-    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-    "excerpt": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
-    "source": "The Verge",
-    "date": "2026-12-09",
-    "tags": [
-      "AI",
-      "News",
-      "OpenAI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-    "badge": "Tech"
-  },
-  {
-    "id": "nws-950960376221",
-    "type": "ainews",
-    "title": "World mechanics launches with $30 million to peer inside the AI that powers robots | techcrunch",
-    "excerpt": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-    "source": "TechCrunch",
-    "date": "2026-12-09",
-    "tags": [
-      "Deep learning",
-      "Generative AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "auto-c282bc674994",
-    "type": "paper",
-    "title": "AI/ML-Enabled Human Pharmacokinetic Prediction for Small Molecules: Evidence Landscape and Hybrid PBPK Integration",
-    "excerpt": "This study evaluates artificial intelligence and machine learning approaches for predicting human pharmacokinetics of small molecule drugs and explores their integration with hybrid physiologically-based pharmacokinetic (PBPK) modeling. The research provides an evidence landscape of AI/ML-enabled methods to support drug development and regulatory decision-making in pharmacokinetic prediction.",
-    "source": "CPT Pharmacometrics Syst Pharmacol",
-    "date": "2026-12-08",
-    "tags": [
-      "Artificial Intelligence",
-      "Machine Learning",
-      "Pharmacokinetics",
-      "PBPK Modeling"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43152195/",
-    "badge": "PubMed",
-    "topic": "drug-discovery"
-  },
-  {
-    "id": "auto-89bc72ac0a44",
-    "type": "news",
-    "title": "Call for Evidence to support the evaluation of the EU Health Technology Assessment Regulation launched",
-    "excerpt": "Call for Evidence to support the evaluation of the EU Health Technology Assessment Regulation launched",
-    "source": "European Commission – Health",
-    "date": "2026-12-08",
-    "tags": [
-      "Directorate-General for Health and Food Safety",
-      "Health technology assessment",
-      "Home page",
-      "News announcement"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://ec.europa.eu/newsroom/sante/newsletter-archives/82435",
-    "badge": "Policy",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-272b24f97dd1",
-    "type": "news",
-    "title": "New MHRA guideline on use of real world data external control arms in clinical trials",
-    "excerpt": "MHRA has published a new guideline on the use of real-world data to form external control arms in clinical trials to support regulatory decisions.",
-    "source": "MHRA",
-    "date": "2026-12-08",
-    "tags": [
-      "MHRA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-779c350a8866",
-    "type": "news",
-    "title": "Guidance: MHRA Real-World Evidence: knowledge and guidance",
-    "excerpt": "Supporting guidance, publications and resources on the use of real-world data (RWD) and real-world evidence (RWE) in regulatory decision-making for medicines and medical devices in the UK.",
-    "source": "MHRA",
-    "date": "2026-12-08",
-    "tags": [
-      "Guidance"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.gov.uk/government/publications/mhra-real-world-evidence-knowledge-and-guidance",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-ef3f20f8852e",
-    "type": "news",
-    "title": "Doing more for cell therapy patients",
-    "excerpt": "1 in 13: why the odds are against European patients needing access to the next generation of cell therapies.",
-    "source": "POLITICO Europe – Health Care",
-    "date": "2026-12-08",
-    "tags": [
-      "Advanced therapies",
-      "Cars",
-      "Clinical trials",
-      "Data"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.politico.eu/sponsored-content/doing-more-for-cell-therapy-patients/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "badge": "Policy",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-7e42523f8f6e",
-    "type": "news",
-    "title": "STAT+: Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research",
-    "excerpt": "In this edition of STAT's Health Tech: How Hawai’i becoming a hotspot for telehealth, big AI labs funding behavioral science research, and more.",
-    "source": "STAT News",
-    "date": "2026-12-08",
-    "tags": [
-      "Health tech",
-      "Health Tech Newsletter",
-      "health tech",
-      "STAT+"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "auto-735d35294e09",
-    "type": "ainews",
-    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-    "excerpt": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08",
-    "tags": [
-      "AI",
-      "Grok",
-      "new york times"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-40fed6cb80fa",
-    "type": "ainews",
-    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-    "excerpt": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08",
-    "tags": [
-      "Startups",
-      "AI",
-      "Apps",
-      "Commerce"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-df4b719913bf",
-    "type": "ainews",
-    "title": "LLMs are driving Lisp OS experimentation",
-    "excerpt": "Claude and kin lend a hand to computing's more unconventional projects",
-    "source": "The Register AI",
-    "date": "2026-12-08",
-    "tags": [
-      "software"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-06265fb3f46a",
-    "type": "seminar",
-    "title": "First EMA - Industry Alliance for Microphysiological Systems (IAMPS) bilateral meeting, Online, European Medicines Agency, Amsterdam, the Netherlands, from 22 January 2027, 10:00 (CET) to 22 January 2027, 12:00 (CET)",
-    "excerpt": "First EMA - Industry Alliance for Microphysiological Systems (IAMPS) bilateral meeting, Online, European Medicines Agency, Amsterdam, the Netherlands, from 22 January 2027, 10:00 (CET) to 22 January 2027, 12:00 (CET)",
-    "source": "EMA – events",
-    "date": "2026-12-08",
-    "tags": [
-      "EMA – events"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.ema.europa.eu/en/events/first-ema-industry-alliance-microphysiological-systems-iamps-bilateral-meeting",
-    "badge": "Event",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-28b25e63f2f7",
-    "type": "seminar",
-    "title": "Cancer Medicines Forum: September 2026, Online, European Medicines Agency, Amsterdam, the Netherlands, from 3 September 2026, 14:00 (CEST) to 3 September 2026, 17:00 (CEST)",
-    "excerpt": "Cancer Medicines Forum: September 2026, Online, European Medicines Agency, Amsterdam, the Netherlands, from 3 September 2026, 14:00 (CEST) to 3 September 2026, 17:00 (CEST)",
-    "source": "EMA – events",
-    "date": "2026-12-08",
-    "tags": [
-      "EMA – events"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.ema.europa.eu/en/events/cancer-medicines-forum-september-2026",
-    "badge": "Event",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-edde5f35ae46",
-    "type": "seminar",
-    "title": "2026 annual open meeting of the European Network of Paediatric Research at EMA (EnprEMA), Online, European Medicines Agency, Amsterdam, the Netherlands, from 5 November 2026, 09:00 (CET) to 5 November 2026, 16:30 (CET)",
-    "excerpt": "2026 annual open meeting of the European Network of Paediatric Research at EMA (EnprEMA), Online, European Medicines Agency, Amsterdam, the Netherlands, from 5 November 2026, 09:00 (CET) to 5 November 2026, 16:30 (CET)",
-    "source": "EMA – events",
-    "date": "2026-12-08",
-    "tags": [
-      "EMA – events"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.ema.europa.eu/en/events/2026-annual-open-meeting-european-network-paediatric-research-ema-enprema",
-    "badge": "Event",
-    "topic": "regulatory"
-  },
-  {
-    "id": "nws-ad16f38099e9",
-    "type": "ainews",
-    "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
-    "excerpt": "Academic researchers say the prevalence of benchmark gag clauses has surged",
-    "source": "Theregister.com",
-    "date": "2026-12-08",
-    "tags": [
-      "AI benchmark"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-6d10eaaa5bf0",
-    "type": "news",
-    "title": "Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences",
-    "excerpt": "This paper examines dual-use research of concern (DURC) in the context of rapidly advancing biological artificial intelligence (AI), with a focus on genomics, proteomics, and adjacent fields. We argue that biological-sequence models, design tools, and large l…",
-    "source": "Plos.org",
-    "date": "2026-12-08",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015001",
-    "badge": "Pharma AI",
-    "topic": "drug-discovery"
-  },
-  {
-    "id": "nws-46587faaacff",
-    "type": "news",
-    "title": "Deep tms gains FDA clearance for adults with depression and ptsd symptoms after antidepressants fall short",
-    "excerpt": "The FDA cleared BrainsWay's Deep TMS for adults with major depression and co-occurring PTSD symptoms after inadequate antidepressant response, based on retrospective data from 661 patients.",
-    "source": "Medical Daily",
-    "date": "2026-12-08",
-    "tags": [
-      "FDA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medicaldaily.com/fda-clears-brainsway-deep-tms-depression-ptsd-482154",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-8d01f8c90f5a",
-    "type": "news",
-    "title": "Hiv persistence and antiretroviral therapy are associated with distinct immune aging trajectories",
-    "excerpt": "Even with effective treatment, people with HIV can show premature immune aging. This study shows that immune aging is linked to immunosenescence and persistent viral reservoirs, while antiretroviral exposures show distinct associations, with lamivudine opposi…",
-    "source": "Plos.org",
-    "date": "2026-12-08",
-    "tags": [
-      "EMA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004143",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-ce394e1a871e",
-    "type": "news",
-    "title": "A rare convergence: why the time is now for fda’s new rare disease framework",
-    "excerpt": "FDA's bold new initiative — the Rare Disease Framework Initiative — to transform the agency’s approach to reviewing rare disease therapies and, ultimately, provide quicker access to more treatments.",
-    "source": "FDA.gov",
-    "date": "2026-12-08",
-    "tags": [
-      "FDA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-272b24f97dd1",
-    "type": "news",
-    "title": "New mhra guideline on use of real world data external control arms in clinical trials",
-    "excerpt": "MHRA has published a new guideline on the use of real-world data to form external control arms in clinical trials to support regulatory decisions.",
-    "source": "Www.gov.uk",
-    "date": "2026-12-08",
-    "tags": [
-      "Clinical trials",
-      "Regulatory",
-      "RWD"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-0109543f532c",
-    "type": "news",
-    "title": "Mhra guideline on the use of external control arms based on real-world data to support regulatory decisions",
-    "excerpt": "We invite feedback on the clarity and wording of our new draft guideline on the use of external control arms based on real-world data to support regulatory decisions.",
-    "source": "Www.gov.uk",
-    "date": "2026-12-08",
-    "tags": [
-      "Regulatory",
-      "RWD"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.gov.uk/government/consultations/mhra-guideline-on-the-use-of-external-control-arms-based-on-real-world-data-to-support-regulatory-decisions",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-4cb1f65f3598",
-    "type": "news",
-    "title": "Sialic acid augments therapeutic t cell fitness through cellular stress response",
-    "excerpt": "Hyperosmolarity is a hallmark of the tumor microenvironment, but how osmotic stress influences immune cell function is not fully resolved. Now systematic osmolyte screening identifies N-acetylneuraminic acid (Neu5Ac) as a unique osmotic regulator that preserv…",
-    "source": "Nature.com",
-    "date": "2026-12-08",
-    "tags": [
-      "EMA",
-      "LLM"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.nature.com/articles/s41589-026-02396-7",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-0c74f7b722d8",
-    "type": "ainews",
-    "title": "Anthropic bans use of claude to research vulnerabilities in widely used encryption | techcrunch",
-    "excerpt": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-    "source": "TechCrunch",
-    "date": "2026-12-08",
-    "tags": [
-      "LLM",
-      "Anthropic"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-157a272d44b6",
-    "type": "ainews",
-    "title": "Google wants AI art to grow up—and hired an ex-apple designer to lead the effort",
-    "excerpt": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-    "source": "Wired",
-    "date": "2026-12-08",
-    "tags": [
-      "DeepMind"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-91d61ebd8bbd",
-    "type": "ainews",
-    "title": "Meta is launching a new version of its efficient AI model.",
-    "excerpt": "Muse Ember 1.1, which follows the Muse Ember model announced in November, is “smarter across agents, coding, and multimodal work, at about half the cost per task,” Meta says. It’s available starting today in Muse Code and the Meta Model API.\n[Link: Muse Ember…",
-    "source": "The Verge",
-    "date": "2026-12-08",
-    "tags": [
-      "Multimodal AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/tech/1051965/meta-is-launching-a-new-version-of-its-efficient-ai-model",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-4b27d7573cfc",
-    "type": "ainews",
-    "title": "The download: the retro tech revival and ai’s communication problem",
-    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would…",
-    "source": "MIT Technology Review",
-    "date": "2026-12-08",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-0d67eb0e556c",
-    "type": "ainews",
-    "title": "An ex-anthropic researcher wants to fix ai’s broken safety testing",
-    "excerpt": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
-    "source": "Wired",
-    "date": "2026-12-08",
-    "tags": [
-      "Anthropic"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-e76e2cccc9cd",
-    "type": "ainews",
-    "title": "Canva’s new AI agent can design across its entire platform",
-    "excerpt": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs…",
-    "source": "The Verge",
-    "date": "2026-12-08",
-    "tags": [
-      "AI agent"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "auto-86b0dbbc4dc6",
-    "type": "paper",
-    "title": "Physiologically Based Pharmacokinetic Modeling to Optimize Caffeine Dosing in the Treatment of Apnea of Prematurity",
-    "excerpt": "CPT: Pharmacometrics &amp;Systems Pharmacology, Volume 15, Issue 12, December 2026.",
-    "source": "CPT: Pharmacometrics & Systems Pharmacology",
-    "date": "2026-12-08",
-    "tags": [
-      "ARTICLE"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://ascpt.onlinelibrary.wiley.com/doi/10.1002/psp4.70384?af=R",
-    "badge": "Research",
-    "topic": "drug-discovery"
-  },
-  {
-    "id": "auto-5696028e8f3a",
-    "type": "paper",
-    "title": "AI/ML‐Enabled Human Pharmacokinetic Prediction for Small Molecules: Evidence Landscape and Hybrid PBPK Integration",
-    "excerpt": "CPT: Pharmacometrics &amp;Systems Pharmacology, Volume 15, Issue 12, December 2026.",
-    "source": "CPT: Pharmacometrics & Systems Pharmacology",
-    "date": "2026-12-08",
-    "tags": [
-      "REVIEW"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://ascpt.onlinelibrary.wiley.com/doi/10.1002/psp4.70386?af=R",
-    "badge": "Research",
-    "topic": "drug-discovery"
-  },
-  {
-    "id": "auto-2ed7080590d1",
-    "type": "paper",
-    "title": "From the computer lab to the clinic: a packaging approach for lifecycle management of AI clinical decision support tools",
-    "excerpt": "Objectives Despite their potential to address many challenges facing healthcare, a limited number of algorithmic and artificial intelligence-based clinical decision support tools (AI-CDS) have been deployed in clinical practice. Technical reasons for this extend beyond model development, across evaluation, integration, deployment and post-deployment monitoring. This study explores how a software-driven 'packaging' approach could reduce technical barriers to implementation. Methods A prototype software tool was developed to demonstrate and evaluate the packaging approach, incorporating a tiered",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-12-08",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369834v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-0b705ae3df6d",
-    "type": "paper",
-    "title": "A Modular Multiagent AI Explanation Framework and Causal Association Study for Risk Analysis of Alzheimer's Disease",
-    "excerpt": "Importance: Alzheimer's disease (AD) is the leading cause of dementia worldwide and represents a major public health challenge. Although machine learning (ML) models can achieve strong predictive performance, prediction alone does not distinguish clinical predictors from potentially modifiable factors. Clinical translation therefore requires transparent risk stratification, individualized explanation, and integration of complementary statistical, predictive, and causal association analyses within an interpretable framework. Objective: To develop and validate ML models for AD classification, id",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-12-08",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369743v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-89c9bef469ef",
-    "type": "news",
-    "title": "STAT+: French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
-    "excerpt": "The biotech Inventiva said data from a closely watched trial of its liver disease drug “cannot be reliably interpreted,” throwing its plans for the medicine into disarray.",
-    "source": "STAT News",
-    "date": "2026-12-08",
-    "tags": [
-      "Biotech",
-      "biotechnology",
-      "chronic disease",
-      "drug development"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/?utm_campaign=rss",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "auto-0c74f7b722d8",
-    "type": "ainews",
-    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-    "excerpt": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08",
-    "tags": [
-      "AI",
-      "Anthropic",
-      "Claude",
-      "encryption"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-    "badge": "Tech"
   }
 ]
