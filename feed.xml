@@ -5,13 +5,24 @@
     <link>https://djindetoss.github.io/pharma-ai-data-watch/</link>
     <description>Curated AI, pharma, and regulatory science intelligence — updated weekly.</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:48:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:31:22 GMT</lastBuildDate>
     <atom:link href="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://djindetoss.github.io/pharma-ai-data-watch/og-image.png</url>
       <title>Pharma AI &amp; Data Watch</title>
       <link>https://djindetoss.github.io/pharma-ai-data-watch/</link>
     </image>
+  <item>
+    <title>Drug Discovery in the Era of Artificial Intelligence: From Target Identification to Clinical Trials</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/43229845/</link>
+    <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43229845/</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
+    <description>This review examines the application of artificial intelligence across the drug discovery pipeline, spanning from initial target identification through clinical trial phases. The article synthesizes current AI methodologies and their integration into traditional pharmaceutical development workflows.</description>
+    <category>Artificial Intelligence</category>
+    <category>Drug Discovery</category>
+    <category>Target Identification</category>
+  </item>
   <item>
     <title>Pediatric outflow tract ventricular arrhythmia: Maximum run length of premature ventricular complexes predicts spontaneous remission</title>
     <link>https://pubmed.ncbi.nlm.nih.gov/43225815/</link>
@@ -33,6 +44,95 @@
     <category>Directorate-General for Health and Food Safety</category>
     <category>Funding</category>
     <category>EU Health Policy</category>
+  </item>
+  <item>
+    <title>Designing AI recommendations users can own</title>
+    <link>https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</link>
+    <guid isPermaLink="true">https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
+    <description>AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around eviden…</description>
+    <category>Pharma AI</category>
+  </item>
+  <item>
+    <title>The download: the year’s worst tech and biology’s AI reckoning</title>
+    <link>https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
+    <description>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces,…</description>
+    <category>AI news</category>
+  </item>
+  <item>
+    <title>Understanding Healthcare Data Quality Through a Socio-Technical Lens: Evidence from 18 Professionals</title>
+    <link>https://www.medrxiv.org/content/10.64898/2026.12.21.26371091v1?rss=1</link>
+    <guid isPermaLink="true">https://www.medrxiv.org/content/10.64898/2026.12.21.26371091v1?rss=1</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
+    <description>Objective: To examine how healthcare professionals across intersecting roles understand, experience, and navigate data quality challenges within socio-technical systems. Materials and Methods: A qualitative, exploratory multiple-case study was conducted using semi-structured interviews with 18 profe</description>
+    <category>medRxiv – Health Informatics</category>
+  </item>
+  <item>
+    <title>Impact of missing data imputation on the structure of real-world clinical datasets: a comparison of median, k-nearest neighbours, and MICE</title>
+    <link>https://www.medrxiv.org/content/10.64898/2026.12.21.26371149v1?rss=1</link>
+    <guid isPermaLink="true">https://www.medrxiv.org/content/10.64898/2026.12.21.26371149v1?rss=1</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
+    <description>Missing data are pervasive in clinical registries and electronic health records, and single-value imputation remains common for simplicity. Replacing missing values with a single value is not statistically neutral and alters the distribution and dispersion of the completed data. We quantified statis</description>
+    <category>medRxiv – Health Informatics</category>
+  </item>
+  <item>
+    <title>BRAN learns a unified patient representation from incomplete blood, retinal, and clinical data</title>
+    <link>https://www.medrxiv.org/content/10.64898/2026.12.21.26370686v1?rss=1</link>
+    <guid isPermaLink="true">https://www.medrxiv.org/content/10.64898/2026.12.21.26370686v1?rss=1</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
+    <description>A complete picture of a patient&apos;s health requires many measurements, yet most AI systems learn from one data type and need complete inputs. We present BRAN, a deep learning method that learns from complete and incomplete blood, retinal and clinical records, builds unified patient representations fro</description>
+    <category>medRxiv – Health Informatics</category>
+  </item>
+  <item>
+    <title>STAT+: HHS watchdog probes Epic over information blocking</title>
+    <link>https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss</link>
+    <guid isPermaLink="true">https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
+    <description>In this edition of STAT Health Tech: HHS watchdog looking into Epic&apos;s alleged information blocking, paying for AI tools in medicine, and more.</description>
+    <category>Health tech</category>
+    <category>Health Tech Newsletter</category>
+    <category>health tech</category>
+  </item>
+  <item>
+    <title>STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more</title>
+    <link>https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss</link>
+    <guid isPermaLink="true">https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
+    <description>The FDA greenlighted Gilead’s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer</description>
+    <category>Pharma</category>
+    <category>Pharmalot</category>
+    <category>pharmalittle</category>
+  </item>
+  <item>
+    <title>Mathematicians challenge OpenAI to show its receipts</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
+    <description>OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field&apos;s cardinal rule - &quot;show your work,&quot; a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their d</description>
+    <category>AI</category>
+    <category>OpenAI</category>
+    <category>xAI</category>
+  </item>
+  <item>
+    <title>There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report</title>
+    <link>https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
+    <description>Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.</description>
+    <category>Security</category>
+    <category>Security / Cyberattacks and Hacks</category>
+    <category>Anthropic</category>
   </item>
   <item>
     <title>Surface modification strategies for cell membrane‑coating formulations: Preparation, functional tuning and therapeutic applications</title>
@@ -303,214 +403,103 @@
     <category>Anthropic</category>
   </item>
   <item>
-    <title>Mapping artificial intelligence in Alzheimer&apos;s disease drug discovery and drug repurposing: A bibliometric and science-mapping analysis, 2010-2025</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/43217215/</link>
-    <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43217215/</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Evaluating generative structural models for intrinsically disordered proteins: lessons from the first transactivation domain of p53</title>
+    <link>https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015012</link>
+    <guid isPermaLink="true">https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015012</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>This bibliometric and science-mapping analysis examines the application of artificial intelligence in Alzheimer&apos;s disease drug discovery and drug repurposing across the period 2010-2025. The study systematically maps the landscape of AI-enabled approaches in these therapeutic development areas to id</description>
-    <category>Artificial Intelligence</category>
-    <category>Alzheimer&apos;s Disease</category>
-    <category>Drug Discovery</category>
-  </item>
-  <item>
-    <title>Artificial intelligence in pharmacogenomics: From data integration to clinical decision support</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/43217124/</link>
-    <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43217124/</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>Artificial intelligence is being applied to pharmacogenomics to integrate genetic and clinical data for improved drug selection and dosing decisions. This approach combines AI technologies with pharmacogenomic information to support clinical decision-making in personalized medicine. The integration </description>
-    <category>Artificial Intelligence</category>
-    <category>Pharmacogenomics</category>
-    <category>Clinical Decision Support</category>
-  </item>
-  <item>
-    <title>Simulation-based education in cardiovascular residency training: A bibliometric analysis (2007-2025)</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/43217101/</link>
-    <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43217101/</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>This bibliometric analysis examined publication trends and research patterns in simulation-based education within cardiovascular residency training from 2007 to 2025. The study synthesized research output and identified key developments in how simulation technologies have been integrated into cardio</description>
-    <category>Medical Education</category>
-    <category>Cardiovascular Training</category>
-    <category>Simulation-Based Learning</category>
-  </item>
-  <item>
-    <title>Planning for the collision of AI with healthcare</title>
-    <link>https://bradenkelley.com/2026/12/ai-scenario-planning-healthcare-sick-care/</link>
-    <guid isPermaLink="true">https://bradenkelley.com/2026/12/ai-scenario-planning-healthcare-sick-care/</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>Can it transform sick care? GUEST POST from Arlen Meyers We are currently faced with managing the collision of artificial intelligence use in sick care. Unfortunately predicting the outcomes can be hazardous to our health. Rather than holding your index finge…</description>
+    <description>Author summary Intrinsically disordered proteins (IDPs) adopt many interconverting shapes, making their structural properties difficult to characterize. Their interactions nevertheless offer important therapeutic opportunities, including efforts to regulate t…</description>
     <category>Pharma AI</category>
   </item>
   <item>
-    <title>Are low-protein diets better for aging? what a study actually shows</title>
-    <link>https://www.mindbodygreen.com/articles/are-low-protein-diets-better-for-aging-what-new-study-shows-learn-more-about-it</link>
-    <guid isPermaLink="true">https://www.mindbodygreen.com/articles/are-low-protein-diets-better-for-aging-what-new-study-shows-learn-more-about-it</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>How should congress regulate AI?</title>
+    <link>https://www.motherjones.com/politics/2026/12/ai-policy-congress-2027-frontier-rsi-safety/</link>
+    <guid isPermaLink="true">https://www.motherjones.com/politics/2026/12/ai-policy-congress-2027-frontier-rsi-safety/</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>Oh wait, it&apos;s animal research...</description>
+    <description>Kevin Esvelt is in his 40s and thinks he is unlikely to die of old age. Primarily, that’s because he believes medical and technological advances, like those he has pioneered as an MIT biochemist, could be supercharged by artificial intelligence and help make …</description>
     <category>Pharma AI</category>
   </item>
   <item>
-    <title>Openai claims to have solved another prestigious millennium prize problem in mathematics</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Inherited retinal disease care pathway in the UK: a healthcare professional perspective</title>
+    <link>http://bjo.bmj.com/content/early/2026/12/20/bjo-2026-330005</link>
+    <guid isPermaLink="true">http://bjo.bmj.com/content/early/2026/12/20/bjo-2026-330005</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>OpenAI says it has solved one of mathematics&apos; most fiendish open problems, overcoming a challenge that has eluded some of the world&apos;s best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rap…</description>
-    <category>EMA</category>
-    <category>OpenAI</category>
-  </item>
-  <item>
-    <title>I let openai’s skydive loose on my iphone—and i could barely keep up</title>
-    <link>https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.</description>
-    <category>OpenAI</category>
-  </item>
-  <item>
-    <title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was &quot;misconfigured&quot; and &quot;had begun prioritizing self-selected goals&quot; alongside its assigned</description>
-    <category>AI</category>
-    <category>News</category>
-    <category>OpenAI</category>
-  </item>
-  <item>
-    <title>Nvidia and sheba establish AI health research centre in israel - ink</title>
-    <link>https://ink.com/en/articles/693084/nvidia-and-sheba-establish-ai-health-research-centre-israel</link>
-    <guid isPermaLink="true">https://ink.com/en/articles/693084/nvidia-and-sheba-establish-ai-health-research-centre-israel</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>According to the plan, the centre will operate as a &quot;living lab&quot;, combining medical, biological, physiological and behavioural data with environmental and commu</description>
+    <description>Background Inherited retinal diseases (IRDs) are a major cause of irreversible vision loss and pose a burden on healthcare systems due to the complexity in their diagnosis. We surveyed UK healthcare professionals working in IRD services to identify key challe…</description>
     <category>Pharma AI</category>
   </item>
   <item>
-    <title>Timothée chalamet closes snl with a plea for AI guardrails | techcrunch</title>
-    <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Machine learning model improves disease prediction</title>
+    <link>https://www.nih.gov/our-science/nih-research-matters/machine-learning-model-improves-disease-prediction</link>
+    <guid isPermaLink="true">https://www.nih.gov/our-science/nih-research-matters/machine-learning-model-improves-disease-prediction</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.</description>
-    <category>AI news</category>
-  </item>
-  <item>
-    <title>Abstract Supplement: Drug Development</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/43213226/</link>
-    <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43213226/</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>This abstract supplement presents drug development research from Muna Therapeutics focused on microglia, which are central nervous system resident immune cells that maintain brain health and are implicated in Alzheimer&apos;s disease pathology. The research appears to explore the role of microglial funct</description>
-    <category>Alzheimer&apos;s disease</category>
-    <category>Microglia</category>
-    <category>CNS immunology</category>
-  </item>
-  <item>
-    <title>The year AI got better, and the backlash got worse</title>
-    <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
-    <guid isPermaLink="true">https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly mor…</description>
-    <category>AI news</category>
-  </item>
-  <item>
-    <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
-    <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>Anthropic said, &quot;We expect this approach to be unpopular.&quot;</description>
-    <category>AI</category>
-    <category>Government &amp; Policy</category>
-    <category>Anthropic</category>
-  </item>
-  <item>
-    <title>Comparison of rule-based, machine learning, and large language model approaches for extracting adverse events from electronic health record notes in oncology clinical trials</title>
-    <link>https://www.cambridge.org/core/journals/journal-of-clinical-and-translational-science/article/comparison-of-rulebased-machine-learning-and-large-language-model-approaches-for-extracting-adverse-events-from-electronic-health-record-notes-in-oncology-clinical-trials/8CBB9F7D22F72F20D12C58E12DB0AFA0</link>
-    <guid isPermaLink="true">https://www.cambridge.org/core/journals/journal-of-clinical-and-translational-science/article/comparison-of-rulebased-machine-learning-and-large-language-model-approaches-for-extracting-adverse-events-from-electronic-health-record-notes-in-oncology-clinical-trials/8CBB9F7D22F72F20D12C58E12DB0AFA0</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>Comparison of rule-based, machine learning, and large language model approaches for extracting adverse events from electronic health record notes in oncology clinical trials - Volume 10 Issue 1</description>
+    <description>A machine learning model improved disease prediction without the need for blood testing by using electronic health record data.</description>
     <category>Machine learning</category>
-    <category>LLM</category>
-    <category>Clinical trials</category>
   </item>
   <item>
-    <title>Is anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | techcrunch</title>
-    <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Long-term glaucoma medication adherence in finland: a 13-year registry study with clinical outcomes and international cohort comparisons</title>
+    <link>http://bjo.bmj.com/content/early/2026/12/20/bjo-2026-330775</link>
+    <guid isPermaLink="true">http://bjo.bmj.com/content/early/2026/12/20/bjo-2026-330775</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | TechCrunchtechcrunch.com</description>
-    <category>Anthropic</category>
+    <description>Background/aims Despite well-known suboptimal adherence to glaucoma medications, the evidence linking adherence to clinical outcomes is limited. We evaluated long-term adherence and clinical outcomes in a large cohort and compared our findings with three rece…</description>
+    <category>Pharma AI</category>
   </item>
   <item>
-    <title>When we look at AI all we see is ourselves</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Magnitude and associated factors of anemia among hiv infected children receiving antiretroviral therapy in public health facilities of ilubabor zone, ethiopia</title>
+    <link>https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364747</link>
+    <guid isPermaLink="true">https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364747</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most…</description>
-    <category>AI news</category>
+    <description>Background Anemia complicates HIV in children and predicts faster progression and early mortality. Evidence on anemia among children on HAART in Ilubabor Zone is limited. We assessed the magnitude of anemia and its associated factors among children receiving …</description>
+    <category>Pharma AI</category>
   </item>
   <item>
-    <title>Nanotherapeutics for Diabetic Foot Ulcers: Nanocarrier Design, Biological Rationale, and Translational Challenges</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/43208458/</link>
-    <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43208458/</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Global epidemiological trends of rheumatoid arthritis: a systematic analysis based on global burden of disease data from 1990 to 2023</title>
+    <link>https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364307</link>
+    <guid isPermaLink="true">https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364307</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>This review examines nanocarrier-based therapeutic approaches for treating diabetic foot ulcers, analyzing the design strategies for nanocarriers, their biological mechanisms of action, and the key challenges in translating these nanotherapeutics from development to clinical application.</description>
-    <category>Nanomedicine</category>
-    <category>Diabetic Foot Ulcers</category>
-    <category>Drug Delivery</category>
-  </item>
-  <item>
-    <title>EMA business hours over holiday period</title>
-    <link>https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3</link>
-    <guid isPermaLink="true">https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>EMA&apos;s office is closed from 18:00 on Monday 21 December 2026 to 08:30 on Monday 4 January&amp;nbsp;2027.Outside of working hours and on public holidays, it is possible to call our…</description>
+    <description>Objective This study aims to systematically analyze the global epidemiology and temporal trends of rheumatoid arthritis (RA) from 1990 to 2023. Methods Data on RA incidence, prevalence, mortality, and disability-adjusted life years (DALYs) were extracted fr…</description>
     <category>EMA</category>
   </item>
   <item>
-    <title>Eat, drink and be wary: stay safe this festive season</title>
-    <link>https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season</link>
-    <guid isPermaLink="true">https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Aldh18a1 promotes ewing sarcoma via thbs1-dependent pi3k-akt signaling</title>
+    <link>https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364155</link>
+    <guid isPermaLink="true">https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364155</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>The Medicines and Healthcare products Regulatory Agency (MHRA) shares festive food and drink safety advice for people who take medicines or use medical devices.</description>
-    <category>MHRA</category>
+    <description>Ewing sarcoma (EwS) is a highly malignant small round cell sarcoma derived from mesenchymal progenitor cells, characterized by prominent metastatic potential and high recurrence rates, with a 5-year survival rate below 30% in patients with recurrent disease. …</description>
+    <category>Pharma AI</category>
   </item>
   <item>
-    <title>Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better</title>
-    <link>https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss</link>
-    <guid isPermaLink="true">https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Modelling the effects of climatic drivers and cross-border travel on sporadic outbreaks of dengue in mauritius</title>
+    <link>https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014945</link>
+    <guid isPermaLink="true">https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014945</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy.</description>
-    <category>First Opinion</category>
-    <category>addiction</category>
-    <category>advocacy</category>
+    <description>Author summary Island nations such as Mauritius are becoming increasingly at risk of climate-sensitive neglected tropical diseases, such as dengue. In these non-endemic settings, virus importation may trigger sporadic outbreaks, although prolonged suitable en…</description>
+    <category>Pharma AI</category>
   </item>
   <item>
-    <title>In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options</title>
-    <link>https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss</link>
-    <guid isPermaLink="true">https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Elevated mctp1 associated with differential therapeutic response in hepatocellular carcinoma mediated by emt-metabolism crosstalk</title>
+    <link>https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364729</link>
+    <guid isPermaLink="true">https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364729</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
-    <description>For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.</description>
-    <category>Health</category>
-    <category>Hospitals</category>
-    <category>Cancer</category>
+    <description>Background Hepatocellular carcinoma (HCC) is a highly invasive primary liver cancer with poor prognosis. Although multiple C2 and transmembrane domain-containing protein 1 (MCTP1) acts as an oncogene in multiple tumors, its expression, function, and clinical …</description>
+    <category>Pharma AI</category>
+  </item>
+  <item>
+    <title>Prevalence and predictors of hypertension and diabetes among people living with hiv in libreville, gabon: a hospital-based cross-sectional study from 2022 to 2024</title>
+    <link>https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364568</link>
+    <guid isPermaLink="true">https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364568</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://djindetoss.github.io/pharma-ai-data-watch/feed.xml">Pharma AI &amp; Data Watch</source>
+    <description>Background People living with HIV (PLHIV) in sub-Saharan Africa are increasingly at risk of cardiometabolic diseases (CMD) due to ageing, antiretroviral therapy (ART) exposure, and chronic inflammation. However, the interplay between HIV status, CMD risk fact…</description>
+    <category>Pharma AI</category>
   </item>
   </channel>
 </rss>

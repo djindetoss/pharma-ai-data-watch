@@ -1,5 +1,24 @@
 [
   {
+    "id": "auto-c20c0098558f",
+    "type": "paper",
+    "title": "Drug Discovery in the Era of Artificial Intelligence: From Target Identification to Clinical Trials",
+    "excerpt": "This review examines the application of artificial intelligence across the drug discovery pipeline, spanning from initial target identification through clinical trial phases. The article synthesizes current AI methodologies and their integration into traditional pharmaceutical development workflows. Authors from computational biology, cancer therapeutics, and computer science institutions provide a comprehensive overview of AI's transformative role in modern drug discovery.",
+    "source": "Health Data Sci",
+    "date": "2026-12-23",
+    "tags": [
+      "Artificial Intelligence",
+      "Drug Discovery",
+      "Target Identification",
+      "Clinical Trials"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229845/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
     "id": "auto-c40ad297bb2c",
     "type": "paper",
     "title": "Pediatric outflow tract ventricular arrhythmia: Maximum run length of premature ventricular complexes predicts spontaneous remission",
@@ -36,6 +55,158 @@
     "url": "https://health.ec.europa.eu/latest-updates/registration-euhpp-live-webinar-info-session-eu4health-hera-action-grants-wp2026-18-january-2026-2026-12-22_en",
     "badge": "Policy",
     "topic": "regulatory"
+  },
+  {
+    "id": "nws-3a8bd9ea82e5",
+    "type": "news",
+    "title": "Designing AI recommendations users can own",
+    "excerpt": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around eviden…",
+    "source": "Smashingmagazine.com",
+    "date": "2026-12-22",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-7897f9fcce77",
+    "type": "ainews",
+    "title": "The download: the year’s worst tech and biology’s AI reckoning",
+    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces,…",
+    "source": "MIT Technology Review",
+    "date": "2026-12-22",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "auto-da31d6180ca8",
+    "type": "paper",
+    "title": "Understanding Healthcare Data Quality Through a Socio-Technical Lens: Evidence from 18 Professionals",
+    "excerpt": "Objective: To examine how healthcare professionals across intersecting roles understand, experience, and navigate data quality challenges within socio-technical systems. Materials and Methods: A qualitative, exploratory multiple-case study was conducted using semi-structured interviews with 18 professionals across clinical, health information, and technical roles in the United States. Transcripts were analyzed thematically in NVivo using inductive and deductive coding grounded in Socio-Technical Systems (STS) theory, with thematic saturation reached at the 18th interview. Results: Participants",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-22",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371091v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-1f9ddaa3a98e",
+    "type": "paper",
+    "title": "Impact of missing data imputation on the structure of real-world clinical datasets: a comparison of median, k-nearest neighbours, and MICE",
+    "excerpt": "Missing data are pervasive in clinical registries and electronic health records, and single-value imputation remains common for simplicity. Replacing missing values with a single value is not statistically neutral and alters the distribution and dispersion of the completed data. We quantified statistical changes associated with median imputation in two clinical cohorts, compared with k-nearest neighbours (KNN) and multiple imputation by chained equations with predictive mean matching (MICE/PMM). We analysed a lung transplantation cohort (n=408; 52 quantitative variables; 0.2 to 77.9% missingne",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-22",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371149v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-fbe8e561e8b6",
+    "type": "paper",
+    "title": "BRAN learns a unified patient representation from incomplete blood, retinal, and clinical data",
+    "excerpt": "A complete picture of a patient's health requires many measurements, yet most AI systems learn from one data type and need complete inputs. We present BRAN, a deep learning method that learns from complete and incomplete blood, retinal and clinical records, builds unified patient representations from any combination of measurements, and imputes missing ones. In 1,928 AI-READI participants, BRAN detected 26 conditions (macro AUROC 0.703) and stayed ahead of gradient boosting and imputation baselines as clinical fields were removed, and its embedding readout (0.695) outperformed four single-moda",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-22",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26370686v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-6dc7dc68e871",
+    "type": "news",
+    "title": "STAT+: HHS watchdog probes Epic over information blocking",
+    "excerpt": "In this edition of STAT Health Tech: HHS watchdog looking into Epic's alleged information blocking, paying for AI tools in medicine, and more.",
+    "source": "STAT News",
+    "date": "2026-12-22",
+    "tags": [
+      "Health tech",
+      "Health Tech Newsletter",
+      "health tech",
+      "STAT+"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "auto-b7a62436bd5f",
+    "type": "news",
+    "title": "STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
+    "excerpt": "The FDA greenlighted Gilead’s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer",
+    "source": "STAT News",
+    "date": "2026-12-22",
+    "tags": [
+      "Pharma",
+      "Pharmalot",
+      "pharmalittle",
+      "STAT+"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "auto-17308d4c212a",
+    "type": "ainews",
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "excerpt": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
+    "source": "The Verge",
+    "date": "2026-12-22",
+    "tags": [
+      "AI",
+      "OpenAI",
+      "xAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "badge": "Tech"
+  },
+  {
+    "id": "auto-670cdb9d59b9",
+    "type": "ainews",
+    "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+    "excerpt": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+    "source": "Wired AI",
+    "date": "2026-12-22",
+    "tags": [
+      "Security",
+      "Security / Cyberattacks and Hacks",
+      "Anthropic",
+      "OpenAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+    "badge": "Tech"
   },
   {
     "id": "auto-9e5cf6d65e24",
@@ -491,6 +662,333 @@
     "readTime": "1 min",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
     "badge": "Tech"
+  },
+  {
+    "id": "nws-a1e53dc9ace7",
+    "type": "news",
+    "title": "Evaluating generative structural models for intrinsically disordered proteins: lessons from the first transactivation domain of p53",
+    "excerpt": "Author summary Intrinsically disordered proteins (IDPs) adopt many interconverting shapes, making their structural properties difficult to characterize. Their interactions nevertheless offer important therapeutic opportunities, including efforts to regulate t…",
+    "source": "Plos.org",
+    "date": "2026-12-21",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015012",
+    "badge": "Pharma AI",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "nws-a06e9cd2f328",
+    "type": "news",
+    "title": "How should congress regulate AI?",
+    "excerpt": "Kevin Esvelt is in his 40s and thinks he is unlikely to die of old age. Primarily, that’s because he believes medical and technological advances, like those he has pioneered as an MIT biochemist, could be supercharged by artificial intelligence and help make …",
+    "source": "Mother Jones",
+    "date": "2026-12-21",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.motherjones.com/politics/2026/12/ai-policy-congress-2027-frontier-rsi-safety/",
+    "badge": "Regulatory",
+    "topic": "regulatory"
+  },
+  {
+    "id": "nws-4c571a7227e9",
+    "type": "news",
+    "title": "Inherited retinal disease care pathway in the UK: a healthcare professional perspective",
+    "excerpt": "Background Inherited retinal diseases (IRDs) are a major cause of irreversible vision loss and pose a burden on healthcare systems due to the complexity in their diagnosis. We surveyed UK healthcare professionals working in IRD services to identify key challe…",
+    "source": "The BMJ",
+    "date": "2026-12-21",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "http://bjo.bmj.com/content/early/2026/12/20/bjo-2026-330005",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-12bffd4232fd",
+    "type": "news",
+    "title": "Machine learning model improves disease prediction",
+    "excerpt": "A machine learning model improved disease prediction without the need for blood testing by using electronic health record data.",
+    "source": "National Institutes of Health",
+    "date": "2026-12-21",
+    "tags": [
+      "Machine learning"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.nih.gov/our-science/nih-research-matters/machine-learning-model-improves-disease-prediction",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-54fdd3533ed8",
+    "type": "news",
+    "title": "Long-term glaucoma medication adherence in finland: a 13-year registry study with clinical outcomes and international cohort comparisons",
+    "excerpt": "Background/aims Despite well-known suboptimal adherence to glaucoma medications, the evidence linking adherence to clinical outcomes is limited. We evaluated long-term adherence and clinical outcomes in a large cohort and compared our findings with three rece…",
+    "source": "The BMJ",
+    "date": "2026-12-21",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "http://bjo.bmj.com/content/early/2026/12/20/bjo-2026-330775",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-53cb90dc1bf6",
+    "type": "news",
+    "title": "Magnitude and associated factors of anemia among hiv infected children receiving antiretroviral therapy in public health facilities of ilubabor zone, ethiopia",
+    "excerpt": "Background Anemia complicates HIV in children and predicts faster progression and early mortality. Evidence on anemia among children on HAART in Ilubabor Zone is limited. We assessed the magnitude of anemia and its associated factors among children receiving …",
+    "source": "Plos.org",
+    "date": "2026-12-21",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364747",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-ea0e761e26d5",
+    "type": "news",
+    "title": "Global epidemiological trends of rheumatoid arthritis: a systematic analysis based on global burden of disease data from 1990 to 2023",
+    "excerpt": "Objective This study aims to systematically analyze the global epidemiology and temporal trends of rheumatoid arthritis (RA) from 1990 to 2023.   Methods Data on RA incidence, prevalence, mortality, and disability-adjusted life years (DALYs) were extracted fr…",
+    "source": "Plos.org",
+    "date": "2026-12-21",
+    "tags": [
+      "EMA"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364307",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-e1137bbdd935",
+    "type": "news",
+    "title": "Aldh18a1 promotes ewing sarcoma via thbs1-dependent pi3k-akt signaling",
+    "excerpt": "Ewing sarcoma (EwS) is a highly malignant small round cell sarcoma derived from mesenchymal progenitor cells, characterized by prominent metastatic potential and high recurrence rates, with a 5-year survival rate below 30% in patients with recurrent disease. …",
+    "source": "Plos.org",
+    "date": "2026-12-21",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364155",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-185c3d5e2a48",
+    "type": "news",
+    "title": "Modelling the effects of climatic drivers and cross-border travel on sporadic outbreaks of dengue in mauritius",
+    "excerpt": "Author summary Island nations such as Mauritius are becoming increasingly at risk of climate-sensitive neglected tropical diseases, such as dengue. In these non-endemic settings, virus importation may trigger sporadic outbreaks, although prolonged suitable en…",
+    "source": "Plos.org",
+    "date": "2026-12-21",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014945",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-7e69e255987b",
+    "type": "news",
+    "title": "Elevated mctp1 associated with differential therapeutic response in hepatocellular carcinoma mediated by emt-metabolism crosstalk",
+    "excerpt": "Background Hepatocellular carcinoma (HCC) is a highly invasive primary liver cancer with poor prognosis. Although multiple C2 and transmembrane domain-containing protein 1 (MCTP1) acts as an oncogene in multiple tumors, its expression, function, and clinical …",
+    "source": "Plos.org",
+    "date": "2026-12-21",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364729",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-53374301e5d1",
+    "type": "news",
+    "title": "Prevalence and predictors of hypertension and diabetes among people living with hiv in libreville, gabon: a hospital-based cross-sectional study from 2022 to 2024",
+    "excerpt": "Background People living with HIV (PLHIV) in sub-Saharan Africa are increasingly at risk of cardiometabolic diseases (CMD) due to ageing, antiretroviral therapy (ART) exposure, and chronic inflammation. However, the interplay between HIV status, CMD risk fact…",
+    "source": "Plos.org",
+    "date": "2026-12-21",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364568",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-6d7af7ff5dfe",
+    "type": "ainews",
+    "title": "Anthropic's ai-first language rattles suspicious programmers",
+    "excerpt": "Rattle aims to cut down on bugs with contracts, but haters gonna hate",
+    "source": "Theregister.com",
+    "date": "2026-12-21",
+    "tags": [
+      "Anthropic"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-70e02b673f88",
+    "type": "ainews",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it | techcrunch",
+    "excerpt": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "source": "TechCrunch",
+    "date": "2026-12-21",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-15c463d157b8",
+    "type": "ainews",
+    "title": "Congress just took the AI chip war against china into its own hands",
+    "excerpt": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "source": "Wired",
+    "date": "2026-12-21",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-3dba3987313e",
+    "type": "ainews",
+    "title": "Openai is loosening restrictions on its models for cybersecurity pros | techcrunch",
+    "excerpt": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "source": "TechCrunch",
+    "date": "2026-12-21",
+    "tags": [
+      "OpenAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-40dd48507e0b",
+    "type": "ainews",
+    "title": "Gpt-6.2 cyber is really good at make-me-root exploit chains",
+    "excerpt": "The model is the problem and the solution",
+    "source": "Theregister.com",
+    "date": "2026-12-21",
+    "tags": [
+      "LLM"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-b0e7b232a28f",
+    "type": "ainews",
+    "title": "Google blames 'editorial lapse' for deleted blog post on AI search and traffic declines | techcrunch",
+    "excerpt": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "source": "TechCrunch",
+    "date": "2026-12-21",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "badge": "AI Tech"
+  },
+  {
+    "id": "nws-26f65af84593",
+    "type": "ainews",
+    "title": "Another AI employee leaves google over frontier pacing concerns | techcrunch",
+    "excerpt": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "source": "TechCrunch",
+    "date": "2026-12-21",
+    "tags": [
+      "DeepMind"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "badge": "AI Tech"
+  },
+  {
+    "id": "nws-0709c648c56e",
+    "type": "ainews",
+    "title": "Openai wants partners for gpt-ada, a powerful unreleased AI model | techcrunch",
+    "excerpt": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model | TechCrunchtechcrunch.com",
+    "source": "TechCrunch",
+    "date": "2026-12-21",
+    "tags": [
+      "LLM",
+      "OpenAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "badge": "AI Tech"
+  },
+  {
+    "id": "nws-f4a410b83e30",
+    "type": "ainews",
+    "title": "Chip industry raking in cash ... for now, thanks to AI. but the future looks uncertain",
+    "excerpt": "AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead",
+    "source": "Theregister.com",
+    "date": "2026-12-21",
+    "tags": [
+      "EMA"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
+    "badge": "AI Tech"
+  },
+  {
+    "id": "nws-9d5c7c324c85",
+    "type": "ainews",
+    "title": "AI agent instinct now lets you browse amazon, but you'll need to use alexa to check out | techcrunch",
+    "excerpt": "AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out | TechCrunchtechcrunch.com",
+    "source": "TechCrunch",
+    "date": "2026-12-21",
+    "tags": [
+      "AI agent"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "badge": "AI Tech"
   },
   {
     "id": "auto-4d6996b58888",
@@ -4469,533 +4967,6 @@
     "featured": false,
     "readTime": "1 min",
     "url": "https://www.wisewolves.com/blog/building-connected-behavioral-health-care-with-mulesoft",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-a62b590b1d46",
-    "type": "news",
-    "title": "Insecticide-treated bed net utilization and associated factors among pregnant women attending antenatal care in public health centers in northwest ethiopia, 2025: a cross-sectional study based on the health belief model",
-    "excerpt": "Background Malaria remains a major public health concern, and pregnant women area vulnerable population experiencing disproportionately high burdensfrom malaria-associated complications. Insecticide-treated bed net useis a cornerstone strategy for malaria pre…",
-    "source": "Plos.org",
-    "date": "2026-12-11",
-    "tags": [
-      "EMA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363899",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-2dea490e5230",
-    "type": "news",
-    "title": "Hospital-based sentinel surveillance detects evidence consistent with o’nyong-nyong virus circulation in uganda",
-    "excerpt": "Author summary ONNV is a mosquito-borne virus that causes fever and joint pain but remains one of the most neglected arboviruses in Africa. It is often confused with CHIKV because the two infections present with very similar symptoms. In this study, we carrie…",
-    "source": "Plos.org",
-    "date": "2026-12-11",
-    "tags": [
-      "EMA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014932",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-f053f10cff2c",
-    "type": "news",
-    "title": "Herpes zoster vaccine is associated with a reduced risk of dementia",
-    "excerpt": "The number of people with dementia is expected to increase to over 150 million by 2050 and measures to prevent the disease are limited. Recently several, but not all, retrospective studies have reported an association of decreased dementia in persons receivin…",
-    "source": "Plos.org",
-    "date": "2026-12-11",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014843",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-5e56d6cc1033",
-    "type": "news",
-    "title": "Genetic partitioning of cardiometabolic disease",
-    "excerpt": "Author summary Type 2 diabetes and coronary artery disease often occur together, and thousands of genetic variants influence both. Most genetic studies treat each disease as a single entity, which hides the different biological routes by which risk accumulate…",
-    "source": "Plos.org",
-    "date": "2026-12-11",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012387",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-fe45f9ed3722",
-    "type": "ainews",
-    "title": "Anthropic co-founder tom brown is giving kids a piece of the AI boom | techcrunch",
-    "excerpt": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-    "source": "TechCrunch",
-    "date": "2026-12-11",
-    "tags": [
-      "Anthropic"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-79467773bcd7",
-    "type": "ainews",
-    "title": "Everything we know so far about anthropic’s powerful, internal model 7",
-    "excerpt": "Its off-trend no-CoT capability lets it silently execute reasoning equivalent to 14,000 tokens of written thought—leaving monitors with nothing to read at all.",
-    "source": "VentureBeat",
-    "date": "2026-12-11",
-    "tags": [
-      "Anthropic"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-8e85cdb4d4c7",
-    "type": "ainews",
-    "title": "AI models often skew searches by guessing, then finding online sources that match their guesses",
-    "excerpt": "Anthropic, Google, and OpenAI models all caught 'search smuggling'",
-    "source": "Theregister.com",
-    "date": "2026-12-11",
-    "tags": [
-      "OpenAI",
-      "Anthropic"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-63f70c8cec8d",
-    "type": "ainews",
-    "title": "AI agent instinct rolls out its own app ahead of whatsapp removal | techcrunch",
-    "excerpt": "AI agent Instinct rolls out its own app ahead of WhatsApp removal | TechCrunchtechcrunch.com",
-    "source": "TechCrunch",
-    "date": "2026-12-11",
-    "tags": [
-      "AI agent"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-0e4c4a3090a6",
-    "type": "ainews",
-    "title": "Twenty times faster in just six months: inside an ai-native agentic software development lifecycle",
-    "excerpt": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
-    "source": "Theregister.com",
-    "date": "2026-12-11",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "auto-9b32fcad8788",
-    "type": "news",
-    "title": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
-    "excerpt": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.",
-    "source": "FDA",
-    "date": "2026-12-11",
-    "tags": [
-      "FDA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "nws-1c8aad50fffc",
-    "type": "ainews",
-    "title": "Google’s synthid detector is checking for c2pa metadata now",
-    "excerpt": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was mad…",
-    "source": "The Verge",
-    "date": "2026-12-11",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "auto-0743e7f408cc",
-    "type": "news",
-    "title": "EU drugs agency chief candidate wants to shake up the regulator",
-    "excerpt": "Thomas Müller says it’s time the European Medicines Agency went beyond the science and considered Europe’s “health sovereignty.”",
-    "source": "POLITICO Europe – Health Care",
-    "date": "2026-12-11",
-    "tags": [
-      "Drug pricing",
-      "Drug shortages",
-      "Medicines",
-      "patient access"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.politico.eu/article/eu-drugs-agency-candidate-wants-to-shake-up-the-regulator/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "badge": "Policy",
-    "topic": "regulatory"
-  },
-  {
-    "id": "nws-b981da76d36a",
-    "type": "ainews",
-    "title": "Openai says gpt-6.3 astra now natively understands video and audio",
-    "excerpt": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first…",
-    "source": "The Verge",
-    "date": "2026-12-11",
-    "tags": [
-      "LLM",
-      "OpenAI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "auto-4dee48eb1d31",
-    "type": "paper",
-    "title": "Precision immuno-ablation for hepatocellular carcinoma: a mechanism-based framework integrating modality-dependent immunogenic cell death, immune microenvironment remodeling, and synergistic immunotherapy",
-    "excerpt": "This framework integrates modality-dependent immunogenic cell death, immune microenvironment remodeling, and synergistic immunotherapy approaches for precision treatment of hepatocellular carcinoma. The mechanism-based strategy combines multiple therapeutic modalities to enhance anti-tumor immune responses through controlled tumor cell death and modification of the local immune landscape. This integrated approach aims to optimize immunotherapy efficacy in hepatocellular carcinoma management.",
-    "source": "Immunotherapy",
-    "date": "2026-12-10",
-    "tags": [
-      "Hepatocellular carcinoma",
-      "Immunotherapy",
-      "Immunogenic cell death",
-      "Combination therapy"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43164846/",
-    "badge": "PubMed",
-    "topic": "drug-discovery"
-  },
-  {
-    "id": "auto-f704ae4f9280",
-    "type": "paper",
-    "title": "Pharmacophore Scaffold-Forming Three-Fragment Double-Click Assembly Enables Target-Directed In Situ Synthesis of PHD2 Inhibitors",
-    "excerpt": "Researchers developed a three-fragment double-click assembly method that enables target-directed in situ synthesis of PHD2 inhibitors by forming a pharmacophore scaffold. This approach combines multiple molecular fragments directly on the target protein to generate inhibitor candidates with improved binding properties.",
-    "source": "Angew Chem Int Ed Engl",
-    "date": "2026-12-10",
-    "tags": [
-      "PHD2 inhibitors",
-      "In situ synthesis",
-      "Fragment assembly",
-      "Click chemistry"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43164774/",
-    "badge": "PubMed",
-    "topic": "drug-discovery"
-  },
-  {
-    "id": "auto-51ec3207b2c3",
-    "type": "news",
-    "title": "Annex to 14-17 September 2026 CHMP minutes",
-    "excerpt": "Annex to 14-17 September 2026 CHMP minutes",
-    "source": "EMA – agendas & minutes",
-    "date": "2026-12-10",
-    "tags": [
-      "EMA – agendas & minutes"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.ema.europa.eu/en/documents/minutes/annex-14-17-september-2026-chmp-minutes_en.xlsx",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-7b7c85103434",
-    "type": "news",
-    "title": "Minutes of the CHMP meeting 14-17 September 2026",
-    "excerpt": "Minutes of the CHMP meeting 14-17 September 2026",
-    "source": "EMA – agendas & minutes",
-    "date": "2026-12-10",
-    "tags": [
-      "EMA – agendas & minutes"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.ema.europa.eu/en/documents/minutes/minutes-chmp-meeting-14-17-september-2026_en.pdf",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-03e969eb704a",
-    "type": "news",
-    "title": "Presentations and recording - EUHPP Live Webinar: EU4Health SANTE Action Grants - 1st wave AWP 2026 (9 December 2026)",
-    "excerpt": "Presentations and recording - EUHPP Live Webinar: EU4Health SANTE Action Grants - 1st wave AWP 2026 (9 December 2026)",
-    "source": "European Commission – Health",
-    "date": "2026-12-10",
-    "tags": [
-      "Directorate-General for Health and Food Safety",
-      "EU Health Policy",
-      "Funding",
-      "News announcement"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://health.ec.europa.eu/latest-updates/presentations-and-recording-euhpp-live-webinar-eu4health-sante-action-grants-1st-wave-awp-2026-9-2026-12-10_en",
-    "badge": "Policy",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-625f8f2ec6b9",
-    "type": "news",
-    "title": "‘Coherence Study’: Action in support of regulatory coherence across substances of human origin based therapies with other legal frameworks",
-    "excerpt": "‘Coherence Study’: Action in support of regulatory coherence across substances of human origin based therapies with other legal frameworks",
-    "source": "European Commission – Health",
-    "date": "2026-12-10",
-    "tags": [
-      "Directorate-General for Health and Food Safety",
-      "Blood, tissues, cells and organs",
-      "News announcement",
-      "substances of human origin"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://health.ec.europa.eu/publications/coherence-study-action-support-regulatory-coherence-across-substances-human-origin-based-therapies_en",
-    "badge": "Policy",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-a04a01f1785d",
-    "type": "news",
-    "title": "Strengthening health preparedness for heatwaves",
-    "excerpt": "Strengthening health preparedness for heatwaves",
-    "source": "European Commission – Health",
-    "date": "2026-12-10",
-    "tags": [
-      "Directorate-General for Health and Food Safety",
-      "Health security and infectious diseases",
-      "Home page",
-      "News announcement"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://ec.europa.eu/newsroom/sante/newsletter-archives/82556",
-    "badge": "Policy",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-b24db2db8a46",
-    "type": "news",
-    "title": "Video summary - Conference \"New EU Pharmaceutical Legislation in Action\" (7 December 2026)",
-    "excerpt": "Video summary - Conference \"New EU Pharmaceutical Legislation in Action\" (7 December 2026)",
-    "source": "European Commission – Health",
-    "date": "2026-12-10",
-    "tags": [
-      "Directorate-General for Health and Food Safety",
-      "Medicinal products",
-      "News announcement",
-      "medicinal product"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://health.ec.europa.eu/latest-updates/video-summary-conference-new-eu-pharmaceutical-legislation-action-7-december-2026-2026-12-10_en",
-    "badge": "Policy",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-c43b4fb2ffa0",
-    "type": "news",
-    "title": "Deadline for applications extended to 17 December 2026 - EHDS Stakeholder Forum",
-    "excerpt": "Deadline for applications extended to 17 December 2026 - EHDS Stakeholder Forum",
-    "source": "European Commission – Health",
-    "date": "2026-12-10",
-    "tags": [
-      "Directorate-General for Health and Food Safety",
-      "eHealth : Digital health and care",
-      "News announcement",
-      "e-Health"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://health.ec.europa.eu/latest-updates/deadline-applications-extended-17-december-2026-ehds-stakeholder-forum-2026-12-10_en",
-    "badge": "Policy",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-a6a8d1ce5b3b",
-    "type": "news",
-    "title": "“Made with Europe” is a model for cancer innovation",
-    "excerpt": "Developing medicine is global and collaborative by nature, and Europe's ability to contribute to that innovation is key to bringing groundbreaking treatments to patients faster.",
-    "source": "POLITICO Europe – Health Care",
-    "date": "2026-12-10",
-    "tags": [
-      "Borders",
-      "Buildings",
-      "Cancer",
-      "Clinical trials"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.politico.eu/sponsored-content/made-with-europe-is-a-model-for-cancer-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "badge": "Policy",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-0c0c97b95679",
-    "type": "news",
-    "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
-    "excerpt": "In this edition: Officials wrestle with overlapping AI regulations, a chat with FDA's new technology chief, and warning letters over GLP-1 marketing.",
-    "source": "STAT News",
-    "date": "2026-12-10",
-    "tags": [
-      "Biotech",
-      "Health tech",
-      "Health Tech Newsletter",
-      "Pharma"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "auto-fdcb2aed703a",
-    "type": "ainews",
-    "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "excerpt": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]",
-    "source": "The Verge",
-    "date": "2026-12-10",
-    "tags": [
-      "AI",
-      "Apple",
-      "Gadgets",
-      "News"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-d02666a7309a",
-    "type": "ainews",
-    "title": "Google’s new Gemini transcription models are built right into the app",
-    "excerpt": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [&#8230;]",
-    "source": "The Verge",
-    "date": "2026-12-10",
-    "tags": [
-      "AI",
-      "Google",
-      "News",
-      "Tech"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-e1242e393950",
-    "type": "ainews",
-    "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-    "excerpt": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-    "source": "Wired AI",
-    "date": "2026-12-10",
-    "tags": [
-      "Gear",
-      "Gear / Gear News and Events",
-      "design",
-      "artificial intelligence"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-8348ca2a01d6",
-    "type": "seminar",
-    "title": "Seventeenth industry stakeholder platform on research and development support, Online, European Medicines Agency, Amsterdam, the Netherlands, 26 November 2026",
-    "excerpt": "Seventeenth industry stakeholder platform on research and development support, Online, European Medicines Agency, Amsterdam, the Netherlands, 26 November 2026",
-    "source": "EMA – events",
-    "date": "2026-12-10",
-    "tags": [
-      "EMA – events"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.ema.europa.eu/en/events/seventeenth-industry-stakeholder-platform-research-development-support",
-    "badge": "Event",
-    "topic": "regulatory"
-  },
-  {
-    "id": "nws-cd42c470f970",
-    "type": "news",
-    "title": "AI uncovers hidden ozempic side effects in 400,000 reddit posts",
-    "excerpt": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills,…",
-    "source": "Science Daily",
-    "date": "2026-12-10",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-5c8a73bfee7a",
-    "type": "news",
-    "title": "Keytruda given only after surgery did not significantly cut triple-negative breast cancer recurrence in 1,108-patient trial",
-    "excerpt": "In the SWOG S1418 trial, one year of Keytruda after surgery did not significantly improve five-year invasive disease-free survival for patients with residual triple-negative breast cancer.",
-    "source": "Medical Daily",
-    "date": "2026-12-10",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medicaldaily.com/keytruda-after-surgery-triple-negative-breast-cancer-trial-482209",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-9eb140b9c8e5",
-    "type": "news",
-    "title": "Ancestry bias in variant effect predictors",
-    "excerpt": "This study finds that many missense variant effect predictors used in clinical genetics show ancestry bias. Those not trained on human clinical variants perform much more consistently across ancestry groups.",
-    "source": "Nature.com",
-    "date": "2026-12-10",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.nature.com/articles/s41588-026-02873-8",
     "badge": "Data",
     "topic": "data-governance"
   }
