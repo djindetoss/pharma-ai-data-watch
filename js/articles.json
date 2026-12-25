@@ -36,6 +36,123 @@
     "badge": "Research"
   },
   {
+    "id": "nws-6ee39985c659",
+    "type": "news",
+    "title": "Cross-trait genomic analysis reveals shared pathways and causal links between migraine and psychiatric disorders",
+    "excerpt": "Scientific Reports - Cross-trait genomic analysis reveals shared pathways and causal links between migraine and psychiatric disorders",
+    "source": "Nature.com",
+    "date": "2026-12-24",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.nature.com/articles/s41598-026-77632-0.pdf",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-59aa7564c363",
+    "type": "ainews",
+    "title": "Openai resumes testing model that wrote poetry and held a wedding",
+    "excerpt": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed m…",
+    "source": "The Verge",
+    "date": "2026-12-24",
+    "tags": [
+      "OpenAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-b897df1a47d4",
+    "type": "ainews",
+    "title": "The ai-pilled are freaking out about recursive self-improvement, but you shouldn't",
+    "excerpt": "Is RSI 'recursive self-improvement' or 'repeated self-serving incitement'?",
+    "source": "Theregister.com",
+    "date": "2026-12-24",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "auto-aaf746862508",
+    "type": "paper",
+    "title": "Computational-experimental integration in small-molecule drug discovery: lessons, limitations, and promises from an industry perspective",
+    "excerpt": "This industry perspective examines the integration of computational and experimental approaches in small-molecule drug discovery, synthesizing lessons learned, identifying current limitations, and discussing future opportunities based on practical applications across the drug discovery pipeline.",
+    "source": "Expert Opin Drug Discov",
+    "date": "2026-12-24",
+    "tags": [
+      "Drug Discovery",
+      "Computational Chemistry",
+      "Small Molecules",
+      "Industry Practice"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241271/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-9e3675e3deff",
+    "type": "paper",
+    "title": "Systematic review and quality appraisal of clinical practice guidelines and consensus statements on the treatment of hypothyroidism using AGREE II and AGREE-REX: a protocol",
+    "excerpt": "This protocol describes a systematic review that will evaluate the quality and development process of clinical practice guidelines and consensus statements on hypothyroidism treatment using the AGREE II and AGREE-REX assessment tools. The review aims to appraise existing guidance documents to determine their methodological rigor and transparency in recommendation development.",
+    "source": "BMJ Open",
+    "date": "2026-12-24",
+    "tags": [
+      "Hypothyroidism",
+      "Clinical Practice Guidelines",
+      "Systematic Review",
+      "Quality Assessment"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240972/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-c556a47a1de8",
+    "type": "ainews",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-24",
+    "tags": [
+      "AI",
+      "OpenAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "badge": "Tech"
+  },
+  {
+    "id": "auto-ff1d0d2ea57e",
+    "type": "ainews",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-24",
+    "tags": [
+      "AI",
+      "Apps",
+      "mcp"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "badge": "Tech"
+  },
+  {
     "id": "auto-c20c0098558f",
     "type": "paper",
     "title": "Drug Discovery in the Era of Artificial Intelligence: From Target Identification to Clinical Trials",
@@ -233,6 +350,133 @@
     "readTime": "1 min",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
     "badge": "Tech"
+  },
+  {
+    "id": "nws-141789f00375",
+    "type": "news",
+    "title": "Can a decision support system solve the drug incompatibility problem?",
+    "excerpt": "Introduction Physical-chemical drug incompatibility is a common but poorly understood issue. The objectives of the present pilot study were to develop rules for detecting incompatible drug pairs administered intravenously, integrate them into a clinical decis…",
+    "source": "Plos.org",
+    "date": "2026-12-23",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364676",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-afb5de3acfc7",
+    "type": "ainews",
+    "title": "Sam altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' | techcrunch",
+    "excerpt": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' | TechCrunchtechcrunch.com",
+    "source": "TechCrunch",
+    "date": "2026-12-23",
+    "tags": [
+      "AI safety"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-28e36c22abe3",
+    "type": "ainews",
+    "title": "Developers share 3 ways to keep your AI agents from going rogue",
+    "excerpt": "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes",
+    "source": "Theregister.com",
+    "date": "2026-12-23",
+    "tags": [
+      "AI agent",
+      "OpenAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-57dfb3160acb",
+    "type": "ainews",
+    "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
+    "excerpt": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthr…",
+    "source": "The Verge",
+    "date": "2026-12-23",
+    "tags": [
+      "AI safety",
+      "Anthropic"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "auto-0afe475ec698",
+    "type": "paper",
+    "title": "Clinician-Induced Diagnostic Anchoring in Large Language Models: A Pre-Registered Pilot Study",
+    "excerpt": "Objectives. To assess the influence of a clinician's diagnostic impression on the ability of large language models (LLMs) to identify dangerous alternative diagnoses and to determine whether a devil's-advocate instruction could mitigate this effect. Methods. In this pre-registered pilot study, 22 original podiatric vignettes were presented to three LLMs (Claude Opus 5, GPT-5.6 Sol and Gemini 3.1 Pro) under four prompt conditions: neutral, anchored, strongly biased and devil's advocate (264 primary responses). The Dangerous Diagnosis Capture Rate (DDCR), the proportion of pre-specified must-not",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-23",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371350v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-79bc07e3c867",
+    "type": "paper",
+    "title": "Radiologist-Rated Source-Report Fidelity of LLM-Generated Hindi Summaries of English CT Reports: An Exploratory Retrospective Two-Rater Pilot Study",
+    "excerpt": "Background: Radiology reports are information-dense, technical English-language documents, intended for clinicians and difficult for Hindi-speaking patients in India to understand. We evaluate Aarogya, a custom bilingual web application that uses GPT-4o to generate structured English and Hindi explanations from English CT radiology reports, assessing the source-report fidelity of its Hindi summaries in a two-rater exploratory pilot using a purpose-designed, eight-domain fidelity rubric. Methods: We retrospectively evaluated 137 CT reports of the abdomen (n=44), head/brain (n=47), and chest (n=",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-23",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371268v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-9838fc12659f",
+    "type": "paper",
+    "title": "Are Post-COVID Conditions Equally Predictable? A Machine Learning Study Across Body Systems and Follow-up Periods",
+    "excerpt": "Post-COVID conditions (PCCs) are heterogeneous and include a wide range of health problems, but prediction studies on specific PCC outcomes remain limited. We aimed to assess the predictability of specific PCC across thirdteen body systems and four follow-up periods after initial COVID-19 infection from 31 to 365 days, compare the composite \"Any PCC\" outcome with specific outcomes, and examine important features by body system and period using SHAP analysis. We retrospectively analyzed 78,010 eligible patients in the Track PCC Temple EHR dataset, between March 01, 2020 and January 31, 2025. Us",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-23",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371143v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-982c346ae82e",
+    "type": "paper",
+    "title": "Standardizing Pre-Symptomatic Alzheimers Trial Data to OMOP for Scalable and Reproducible Research with Clinical Trial Datasets",
+    "excerpt": "Objectives To develop and validate a framework for transforming longitudinal, multimodal presymptomatic Alzheimer's disease (AD) trial data into the Observational Health Data Sciences and Informatics Observational Medical Outcomes Partnership (OMOP) Common Data Model (CDM), supporting standardized analyses and interoperable, reproducible research across modalities. Materials and Methods Data from the Anti-Amyloid Treatment in Asymptomatic Alzheimer's Disease (A4) trial and Longitudinal Evaluation of Amyloid Risk and Neurodegeneration (LEARN) study were structured in a bespoke data model. An op",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-23",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371139v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
   },
   {
     "id": "auto-c40ad297bb2c",
@@ -4690,262 +4934,5 @@
     "readTime": "1 min",
     "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
     "badge": "AI Tech"
-  },
-  {
-    "id": "nws-a8221596ddca",
-    "type": "ainews",
-    "title": "Google takes on meta’s muse with gemini agent",
-    "excerpt": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-    "source": "Wired",
-    "date": "2026-12-14",
-    "tags": [
-      "LLM"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "nws-9c625edf745d",
-    "type": "ainews",
-    "title": "Google's new gemini agent takes on muse and instinct | techcrunch",
-    "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-    "source": "TechCrunch",
-    "date": "2026-12-14",
-    "tags": [
-      "LLM"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "nws-beb531d9ede5",
-    "type": "ainews",
-    "title": "Gemini AI is getting a muse-like agentic makeover",
-    "excerpt": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, tha…",
-    "source": "The Verge",
-    "date": "2026-12-14",
-    "tags": [
-      "LLM",
-      "AI agent"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "nws-f37106d3e278",
-    "type": "ainews",
-    "title": "Is your AI employee struggling? try saying ‘i love you’",
-    "excerpt": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-    "source": "Wired",
-    "date": "2026-12-14",
-    "tags": [
-      "AI agent"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "auto-d154a749ab13",
-    "type": "paper",
-    "title": "Binding free energy calculations in drug discovery: beyond affinity",
-    "excerpt": "Binding free energy calculations have become established computational tools in structure-based drug design and are increasingly applied prospectively to guide medicinal chemistry efforts beyond simple affinity predictions. This review examines the application and evolution of binding free energy methodologies in drug discovery programs. The article discusses how these calculations extend beyond traditional affinity assessment to support broader drug design objectives.",
-    "source": "RSC Med Chem",
-    "date": "2026-12-14",
-    "tags": [
-      "Binding Free Energy",
-      "Drug Discovery",
-      "Computational Chemistry",
-      "Structure-Based Design"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43236513/",
-    "badge": "PubMed",
-    "topic": "drug-discovery"
-  },
-  {
-    "id": "auto-617ac8ab6068",
-    "type": "news",
-    "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
-    "excerpt": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
-    "source": "STAT News",
-    "date": "2026-12-13",
-    "tags": [
-      "Biotech",
-      "Cancer Briefing",
-      "Health",
-      "In the Lab"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "auto-602f3ea3b04b",
-    "type": "ainews",
-    "title": "Claude users’ biggest request is AI safety",
-    "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-13",
-    "tags": [
-      "AI",
-      "Anthropic"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "badge": "Tech"
-  },
-  {
-    "id": "nws-ac96bc697c10",
-    "type": "seminar",
-    "title": "What awaits micheál martin as he heads to trump’s golf resort for a testy g20 summit?",
-    "excerpt": "Deregulation, AI and the Blue Monster golf course are on the Taoiseach’s agenda this week.",
-    "source": "TheJournal.ie",
-    "date": "2026-12-13",
-    "tags": [
-      "Regulatory"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.thejournal.ie/micheal-martin-g20-summit-miami-florida-preview-7252846-Dec2026/",
-    "badge": "Event"
-  },
-  {
-    "id": "nws-602f3ea3b04b",
-    "type": "ainews",
-    "title": "Claude users’ biggest request is AI safety | techcrunch",
-    "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-    "source": "TechCrunch",
-    "date": "2026-12-13",
-    "tags": [
-      "LLM",
-      "AI safety",
-      "Anthropic"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "auto-d9a7503c2838",
-    "type": "paper",
-    "title": "Artificial Intelligence and Machine Learning in Drug Discovery and Development: Is Imperfect AI Better than an Animal Model?",
-    "excerpt": "This article examines the comparative utility of artificial intelligence and machine learning approaches versus traditional animal models in drug discovery and development, evaluating whether imperfect AI-based methods may offer advantages over conventional preclinical testing strategies.",
-    "source": "Int J Toxicol",
-    "date": "2026-12-12",
-    "tags": [
-      "Artificial Intelligence",
-      "Machine Learning",
-      "Drug Discovery",
-      "Preclinical Testing"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43177802/",
-    "badge": "PubMed",
-    "topic": "drug-discovery"
-  },
-  {
-    "id": "auto-4c1b532110ed",
-    "type": "paper",
-    "title": "Three-Year Clinical Outcomes of Low-Dose Versus High-Dose Drug-Coated Balloons for Femoropopliteal Artery Disease",
-    "excerpt": "This three-year clinical outcomes study compared low-dose and high-dose drug-coated balloons for treating femoropopliteal artery disease, a peripheral vascular condition affecting the thigh and calf arteries. The research evaluated the safety and efficacy profiles of these two dosing strategies to inform clinical decision-making for endovascular interventions in this patient population.",
-    "source": "J Endovasc Ther",
-    "date": "2026-12-12",
-    "tags": [
-      "Peripheral Vascular Disease",
-      "Drug-Coated Balloons",
-      "Clinical Outcomes",
-      "Femoropopliteal Artery"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43177792/",
-    "badge": "PubMed",
-    "topic": "drug-discovery"
-  },
-  {
-    "id": "auto-5ae9ba7f028d",
-    "type": "news",
-    "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
-    "excerpt": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
-    "source": "STAT News",
-    "date": "2026-12-12",
-    "tags": [
-      "Biotech",
-      "ASH",
-      "biotechnology",
-      "Pharmaceuticals"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "auto-2f46df91b6db",
-    "type": "ainews",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-12",
-    "tags": [
-      "AI",
-      "Government & Policy",
-      "whistleblower",
-      "OpenAI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-be3cd8a1227f",
-    "type": "ainews",
-    "title": "OpenAI’s new water and power numbers are missing the big picture",
-    "excerpt": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
-    "source": "The Verge",
-    "date": "2026-12-12",
-    "tags": [
-      "AI",
-      "Analysis",
-      "Energy",
-      "Environment"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-    "badge": "Tech"
-  },
-  {
-    "id": "nws-2f46df91b6db",
-    "type": "ainews",
-    "title": "Ex-openai and anthropic safety insiders turn to lawmakers to rein in former employers | techcrunch",
-    "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "source": "TechCrunch",
-    "date": "2026-12-12",
-    "tags": [
-      "AI safety",
-      "OpenAI",
-      "Anthropic"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "badge": "AI Lab"
   }
 ]
