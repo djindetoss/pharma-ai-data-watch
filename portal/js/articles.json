@@ -1,5 +1,58 @@
 [
   {
+    "id": "auto-60617c411bea",
+    "type": "paper",
+    "title": "DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning",
+    "excerpt": "DynaAllo is a computational method combining protein language models with dynamics-enhanced graph learning to predict allosteric sites—protein regions that mediate long-range functional regulation and represent important targets for allosteric drug discovery. The tool addresses the challenge of accurately identifying these regulatory sites, which is essential for understanding protein function and enabling allosteric drug design.",
+    "source": "J Chem Inf Model",
+    "date": "2026-12-26",
+    "tags": [
+      "Allosteric drug discovery",
+      "Protein structure prediction",
+      "Machine learning",
+      "Computational biology"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242101/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-c51eb8478845",
+    "type": "paper",
+    "title": "From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench",
+    "excerpt": "On RheumBench, a rheumatology benchmark of 70 diagnostic cases and 30 management questions, DR. INFO Synapse, the current release of DR. INFO, scores 51.5 overall, second of ten AI systems. Its management score under the benchmark's concise prompt, 72.6%, is the highest of the ten systems. We argue that such a score describes performance on the benchmark, not clinical utility. RheumBench poses each management question inside an instruction template. Its longer, thorough template adds 360 words, including a role, scoring rules, a worked example and a word limit. These templates do not reflect t",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-25",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371389v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-a8120882957d",
+    "type": "ainews",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-25",
+    "tags": [
+      "AI",
+      "Government & Policy",
+      "ai safety",
+      "Anthropic"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "badge": "Tech"
+  },
+  {
     "id": "auto-b32135cae329",
     "type": "paper",
     "title": "Real-World Analysis of Italian Patients with Metastatic Triple-Negative Breast Cancer Treated with or Eligible for Sacituzumab Govitecan: A Retrospective Study Using Administrative Healthcare Databases",
@@ -151,6 +204,38 @@
     "readTime": "1 min",
     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
     "badge": "Tech"
+  },
+  {
+    "id": "nws-8e101b0cb646",
+    "type": "news",
+    "title": "Ten blood proteins linked to future pulmonary hypertension risk, but no test is ready for patients yet",
+    "excerpt": "A study linked 10 blood proteins to a higher future risk of pulmonary hypertension. Researchers caution that the findings need validation and cannot yet be used as a patient test.",
+    "source": "Medical Daily",
+    "date": "2026-12-24",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medicaldaily.com/ten-blood-proteins-pulmonary-hypertension-risk-study-482804",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-c556a47a1de8",
+    "type": "ainews",
+    "title": "In defense of openai's anti-capitalist poet AI agents | techcrunch",
+    "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "source": "TechCrunch",
+    "date": "2026-12-24",
+    "tags": [
+      "AI agent",
+      "OpenAI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "badge": "AI Lab"
   },
   {
     "id": "auto-c20c0098558f",
@@ -4858,81 +4943,5 @@
     "readTime": "1 min",
     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
     "badge": "AI Lab"
-  },
-  {
-    "id": "nws-a88f38f77d6d",
-    "type": "ainews",
-    "title": "Openai claims chatgpt will use your computer faster than you can with skydive",
-    "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new G…",
-    "source": "The Verge",
-    "date": "2026-12-14",
-    "tags": [
-      "LLM",
-      "OpenAI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-f87c9385f8d3",
-    "type": "ainews",
-    "title": "The AI clone economy",
-    "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor wh…",
-    "source": "MIT Technology Review",
-    "date": "2026-12-14",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-5edd73110b74",
-    "type": "ainews",
-    "title": "There’s a swarm of agents at work in your enterprise — who they are and what are they doing?",
-    "excerpt": "SPONSORED FEATURE: Agentic AI sprawl is the new threa",
-    "source": "Theregister.com",
-    "date": "2026-12-14",
-    "tags": [
-      "AI agent"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-f3044d45cd4b",
-    "type": "ainews",
-    "title": "The download: AI clones of doctors and not-quite-breakthroughs",
-    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars ea…",
-    "source": "MIT Technology Review",
-    "date": "2026-12-14",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-55b8958df30e",
-    "type": "ainews",
-    "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
-    "excerpt": "The play's the thing, wherein we'll catch the model thinking",
-    "source": "Theregister.com",
-    "date": "2026-12-14",
-    "tags": [
-      "AI agent"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
-    "badge": "AI Tech"
   }
 ]
