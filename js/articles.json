@@ -1,5 +1,23 @@
 [
   {
+    "id": "auto-a099ac1c82b7",
+    "type": "ainews",
+    "title": "It’s Official. I’m a Widget Guy Now",
+    "excerpt": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+    "source": "Wired AI",
+    "date": "2026-12-27",
+    "tags": [
+      "Gear",
+      "Gear / Gear News and Events",
+      "Gear / Products / Apps",
+      "Anthropic"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "badge": "Tech"
+  },
+  {
     "id": "auto-60617c411bea",
     "type": "paper",
     "title": "DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning",
@@ -15,6 +33,44 @@
     "featured": false,
     "readTime": "1 min",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43242101/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-d9df428daaa9",
+    "type": "paper",
+    "title": "Clinical Development of Anticancer Immunotoxins: A Landscape Analysis of Registered Clinical Trials",
+    "excerpt": "This landscape analysis examines registered clinical trials for anticancer immunotoxins, providing a comprehensive overview of their clinical development status and pipeline characteristics. The study synthesizes data on trial registration, design, and progression to inform understanding of this emerging therapeutic class in oncology development.",
+    "source": "Clin Ther",
+    "date": "2026-12-26",
+    "tags": [
+      "Immunotoxins",
+      "Oncology",
+      "Clinical Trials",
+      "Landscape Analysis"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243451/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-ed5ccd8699e4",
+    "type": "paper",
+    "title": "Emotional trust and intention to use non-clinical PrEP delivery models among MSM in Yunnan Province, China: a cross-sectional structural and person-centred analysis",
+    "excerpt": "This cross-sectional study examines factors influencing men who have sex with men (MSM) in Yunnan Province, China to adopt non-clinical pre-exposure prophylaxis (PrEP) delivery models, with a focus on emotional trust as a key determinant. Using structural and person-centered analytical approaches, the research identifies how trust-based mechanisms affect willingness to engage with alternative PrEP distribution channels outside traditional healthcare settings. The findings may inform strategies to expand PrEP access and uptake among MSM populations in resource-limited or stigma-affected regions.",
+    "source": "BMJ Open",
+    "date": "2026-12-26",
+    "tags": [
+      "PrEP delivery",
+      "MSM health",
+      "China",
+      "Trust and adherence"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243320/",
     "badge": "PubMed",
     "topic": "drug-discovery"
   },
@@ -51,6 +107,21 @@
     "readTime": "1 min",
     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "badge": "Tech"
+  },
+  {
+    "id": "nws-a8120882957d",
+    "type": "ainews",
+    "title": "2026 was the year AI pace-quitting became a thing | techcrunch",
+    "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "source": "TechCrunch",
+    "date": "2026-12-25",
+    "tags": [
+      "Regulatory"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "badge": "AI Lab"
   },
   {
     "id": "auto-b32135cae329",
@@ -4883,65 +4954,5 @@
     "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364292",
     "badge": "Data",
     "topic": "data-governance"
-  },
-  {
-    "id": "nws-713909fcd02b",
-    "type": "seminar",
-    "title": "What trump wants from the g20 summit",
-    "excerpt": "U.S. President Donald Trump will play host this week to the leaders of the G20, the nations that account for the vast bulk of the world's population and economic output.",
-    "source": "CBC News",
-    "date": "2026-12-14",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.cbc.ca/news/world/trump-g20-summit-preview-9.7457745",
-    "badge": "Event"
-  },
-  {
-    "id": "nws-8994ff55052e",
-    "type": "seminar",
-    "title": "G20 miami summit: who’s attending, who’s not and what’s on the agenda?",
-    "excerpt": "Trump hosts world leaders amid controversy over excluded countries and international institutions.",
-    "source": "Al Jazeera English",
-    "date": "2026-12-14",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
-    "badge": "Event"
-  },
-  {
-    "id": "nws-ecf47a04248a",
-    "type": "ainews",
-    "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
-    "excerpt": "Zuckercorp takes a page from Anthropic as it struggles to catch up",
-    "source": "Theregister.com",
-    "date": "2026-12-14",
-    "tags": [
-      "Anthropic"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-dd0a1ccf9ed9",
-    "type": "ainews",
-    "title": "Openai's skydive offers high-speed voice-controlled computer use | techcrunch",
-    "excerpt": "OpenAI's Skydive offers high-speed voice-controlled computer use | TechCrunchtechcrunch.com",
-    "source": "TechCrunch",
-    "date": "2026-12-14",
-    "tags": [
-      "OpenAI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-    "badge": "AI Lab"
   }
 ]
