@@ -1,5 +1,24 @@
 [
   {
+    "id": "auto-22a2f39c3001",
+    "type": "news",
+    "title": "Opinion: HIV prevention is being held back by American health policy",
+    "excerpt": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
+    "source": "STAT News",
+    "date": "2026-12-28",
+    "tags": [
+      "First Opinion",
+      "Health insurance",
+      "HIV/AIDS",
+      "Medicare"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
     "id": "auto-a099ac1c82b7",
     "type": "ainews",
     "title": "It’s Official. I’m a Widget Guy Now",
@@ -15,6 +34,120 @@
     "featured": false,
     "readTime": "1 min",
     "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "badge": "Tech"
+  },
+  {
+    "id": "nws-acc866fd1788",
+    "type": "news",
+    "title": "The 38 top biotech, pharma, health, and wellness startups from disrupt startup battlefield | techcrunch",
+    "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "source": "TechCrunch",
+    "date": "2026-12-27",
+    "tags": [
+      "Biotech"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-aa575453c5a5",
+    "type": "news",
+    "title": "Radiology, er wait times: how hospitals are integrating AI while trying to protect privacy",
+    "excerpt": "At Canada's largest children's hospital, locally-built AI is helping to shorten dangerous wait times for patients — something doctors say they can do while keeping patient privacy a priority, a concern that is on the rise amid a wave of AI-driven cyberattacks.",
+    "source": "CBC News",
+    "date": "2026-12-27",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
+    "badge": "Clinical AI",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "nws-b55dd9887c50",
+    "type": "news",
+    "title": "Azurity pharmaceuticals and flatiron health announce real-world evidence study leveraging AI to uncover treatment adherence drivers in chronic myeloid leukemia",
+    "excerpt": "Multi-phase study uses Large Language Models to analyze unstructured clinical notes and understand real-world switching dynamics to Danziten® (nilotinib tablets); Azurity to preview initiative during ASH 2026 Product Theater in New Orleans",
+    "source": "Bluegrasslive.com",
+    "date": "2026-12-27",
+    "tags": [
+      "LLM",
+      "RWE"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://smb.bluegrasslive.com/article/Azurity-Pharmaceuticals-and-Flatiron-Health-Announce-Real-World-Evidence-Study-Leveraging-AI-to-Uncover-Treatment-Adherence-Drivers-in-Chronic-Myeloid-Leukemia/6b1c5cf6bf22ba4892414271",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-aa71f5ce938d",
+    "type": "ainews",
+    "title": "Vibe printing is the future of manufacturing",
+    "excerpt": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+    "source": "Wired",
+    "date": "2026-12-27",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "auto-8655da7feb51",
+    "type": "paper",
+    "title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
+    "excerpt": "Accurate survival prediction in amyotrophic lateral sclerosis (ALS) remains challenging owing to substantial heterogeneity in disease progression and limited generalizability of existing prognostic models. Here we present PORTALS, a survival-adapted tabular foundation model integrating clinical features and plasma proteomics for individualized ALS survival prediction. Developed in our newly established ALS cohort and externally validated in three independent cohorts comprising 714 patients in total, PORTALS outperformed conventional prognostic models, improving the concordance index (C-index) ",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-27",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-6ea8bae2cb80",
+    "type": "paper",
+    "title": "A bounded framework for contextual interpretation of laboratory results: from clinical reasoning to patient-facing communication",
+    "excerpt": "Objective. To describe the clinical reasoning that informed HealthRadar, a rules-based prototype for explaining laboratory results to patients, and to show how the available evidence limits what a summary can say. Methods. We organized the design around three questions patients may ask about urgency, the meaning of related results, and the next step. We applied the framework to selected findings from four fictional profiles. In a paired illustration, we changed one electrolyte value while holding the other findings constant. Findings. The examples illustrate four distinct decisions. A fasting ",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-27",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371448v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-8e170930ce66",
+    "type": "ainews",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-27",
+    "tags": [
+      "AI",
+      "Security",
+      "cryptography",
+      "gemini"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
     "badge": "Tech"
   },
   {
@@ -73,6 +206,52 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43243320/",
     "badge": "PubMed",
     "topic": "drug-discovery"
+  },
+  {
+    "id": "nws-4de7594279cb",
+    "type": "news",
+    "title": "Congress considering law to illegalize AI making health insurance denials",
+    "excerpt": "Industry lobbyists have argued that \"it is essential to permit AI in prior authorization.\"\nThe post Congress Considering Law to Illegalize AI Making Health Insurance Denials appeared first on Futurism.",
+    "source": "Futurism",
+    "date": "2026-12-26",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://futurism.com/artificial-intelligence/congress-law-prohibit-ai-health-insurance-denials",
+    "badge": "Regulatory",
+    "topic": "regulatory"
+  },
+  {
+    "id": "nws-04118551fb4c",
+    "type": "seminar",
+    "title": "The hidden cyber threat: how AI is exposing weaknesses in corporate supply chains",
+    "excerpt": "As artificial intelligence makes cyberattacks faster and cheaper to execute, businesses are discovering that their greatest security vulnerabilities may lie outside their own networks. A growing reliance on third-party software and service providers is forcin…",
+    "source": "Digital Journal",
+    "date": "2026-12-26",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.digitaljournal.com/article/the-hidden-cyber-threat-how-ai-is-exposing-weaknesses-in-corporate-supply-chains/",
+    "badge": "Event"
+  },
+  {
+    "id": "nws-a2c63a5590a1",
+    "type": "ainews",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back | techcrunch",
+    "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "source": "TechCrunch",
+    "date": "2026-12-26",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "badge": "AI Lab"
   },
   {
     "id": "auto-c51eb8478845",
@@ -307,6 +486,44 @@
     "readTime": "1 min",
     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
     "badge": "AI Lab"
+  },
+  {
+    "id": "auto-bbea3bb64467",
+    "type": "paper",
+    "title": "Antibody Therapeutics in Lung Cancer: How Molecular Design Shapes Clinical Behavior",
+    "excerpt": "This review examines how the molecular design of antibody therapeutics influences their clinical performance and behavior in lung cancer treatment. The authors discuss the relationship between structural properties of antibodies and their therapeutic efficacy, providing insights for understanding antibody-based approaches in oncology.",
+    "source": "Tuberc Respir Dis (Seoul)",
+    "date": "2026-12-24",
+    "tags": [
+      "Antibody therapeutics",
+      "Lung cancer",
+      "Molecular design",
+      "Clinical pharmacology"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244419/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-28fe3e47f4e7",
+    "type": "paper",
+    "title": "Computationally Driven Nanomedicine of Phenolic Compounds in Inflammatory Disorders",
+    "excerpt": "This review examines the application of computational methods to design nanomedicine formulations of phenolic compounds for treating inflammatory disorders, which represent a significant global health burden. The article integrates computational approaches with nanotechnology to optimize phenolic compound delivery for inflammatory disease management.",
+    "source": "Curr Pharm Des",
+    "date": "2026-12-24",
+    "tags": [
+      "Nanomedicine",
+      "Phenolic compounds",
+      "Inflammatory disorders",
+      "Computational drug design"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244196/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
   },
   {
     "id": "auto-c20c0098558f",
@@ -4727,232 +4944,5 @@
     "url": "https://www.gov.uk/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
     "badge": "Regulatory",
     "topic": "regulatory"
-  },
-  {
-    "id": "auto-33432c206a76",
-    "type": "news",
-    "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
-    "excerpt": "Highlights from a hematology meeting include fresh data on a drug for a rare blood vessel disorder and Merck’s acquired treatment for chronic myeloid leukemia.",
-    "source": "STAT News",
-    "date": "2026-12-14",
-    "tags": [
-      "Biotech",
-      "Health",
-      "Pharma"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "auto-d04d13ae225b",
-    "type": "news",
-    "title": "STAT+: Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder",
-    "excerpt": "Vascular anomalies, a rare blood vessel disorder, could get a second treatment if promising data from Relay holds up in an expanded trial.",
-    "source": "STAT News",
-    "date": "2026-12-14",
-    "tags": [
-      "Biotech",
-      "Pharma",
-      "ASH",
-      "biotechnology"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "auto-9ce885eb9bd0",
-    "type": "news",
-    "title": "STAT+: Capricor Therapeutics replaces CEO following FDA rejection",
-    "excerpt": "The CEO of the embattled biotech Capricor Therapeutics is out, following last month’s rejection of the company’s Duchenne muscular dystrophy treatment by the FDA.",
-    "source": "STAT News",
-    "date": "2026-12-14",
-    "tags": [
-      "Biotech",
-      "biotechnology",
-      "Pharmaceuticals",
-      "rare diseases"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "auto-1ab15cff2087",
-    "type": "news",
-    "title": "STAT+: Cabaletta Bio pauses CAR-T trials after death in autoimmune study",
-    "excerpt": "A patient with an autoimmune disease died after receiving a CAR-T therapy made by Cabaletta Bio, the latest safety issue in studies testing the approach.",
-    "source": "STAT News",
-    "date": "2026-12-14",
-    "tags": [
-      "Biotech",
-      "autoimmune",
-      "Clinical trials",
-      "drug development"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "auto-ffb6fc45c3e7",
-    "type": "news",
-    "title": "STAT+: From two investors, a look at the future of medical data",
-    "excerpt": "Amy Abernethy and Brad Hirsch of Highlander Health are pursuing multiple ways of speeding clinical trials to keep drug development competitive with China.",
-    "source": "STAT News",
-    "date": "2026-12-14",
-    "tags": [
-      "Biotech",
-      "Business",
-      "Pharma",
-      "Artificial intelligence"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "auto-a88f38f77d6d",
-    "type": "ainews",
-    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-    "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, [&#8230;]",
-    "source": "The Verge",
-    "date": "2026-12-14",
-    "tags": [
-      "AI",
-      "Apps",
-      "News",
-      "OpenAI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-beb531d9ede5",
-    "type": "ainews",
-    "title": "Gemini AI is getting a Muse-like agentic makeover",
-    "excerpt": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and [&#8230;]",
-    "source": "The Verge",
-    "date": "2026-12-14",
-    "tags": [
-      "AI",
-      "Google",
-      "News",
-      "Tech"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-841bfb967b9d",
-    "type": "ainews",
-    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-    "excerpt": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at [&#8230;]",
-    "source": "The Verge",
-    "date": "2026-12-14",
-    "tags": [
-      "AI",
-      "Copyright",
-      "Law",
-      "Meta"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-fafd17cf53ed",
-    "type": "seminar",
-    "title": "Q&A clinic on eXtended EudraVigilance Medicinal Product Dictionary (XEVMPD) service - March 2027, Online, Broadcast, from 2 March 2027, 09:30 (CET) to 2 March 2027, 10:30 (CET)",
-    "excerpt": "Q&amp;A clinic on eXtended EudraVigilance Medicinal Product Dictionary (XEVMPD) service - March 2027, Online, Broadcast, from 2 March 2027, 09:30 (CET) to 2 March 2027, 10:30 (CET)",
-    "source": "EMA – events",
-    "date": "2026-12-14",
-    "tags": [
-      "EMA – events"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.ema.europa.eu/en/events/qa-clinic-extended-eudravigilance-medicinal-product-dictionary-xevmpd-service-march-2027",
-    "badge": "Event",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-8403e9adf574",
-    "type": "seminar",
-    "title": "Q&A clinic on eXtended EudraVigilance Medicinal Product Dictionary (XEVMPD) service - February 2027, Online, Broadcast, from 2 February 2027, 09:30 (CET) to 2 February 2027, 10:30 (CET)",
-    "excerpt": "Q&amp;A clinic on eXtended EudraVigilance Medicinal Product Dictionary (XEVMPD) service - February 2027, Online, Broadcast, from 2 February 2027, 09:30 (CET) to 2 February 2027, 10:30 (CET)",
-    "source": "EMA – events",
-    "date": "2026-12-14",
-    "tags": [
-      "EMA – events"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.ema.europa.eu/en/events/qa-clinic-extended-eudravigilance-medicinal-product-dictionary-xevmpd-service-february-2027",
-    "badge": "Event",
-    "topic": "regulatory"
-  },
-  {
-    "id": "nws-8eae3567b615",
-    "type": "seminar",
-    "title": "Daily briefing: what we learnt at the biggest AI conference in the world",
-    "excerpt": "Nature reporter Lizzie Gibney takes readers behind the curtain at NeurIPS, the biggest conference in probably the most influential field of science right now — artificial intelligence.",
-    "source": "Nature.com",
-    "date": "2026-12-14",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.nature.com/articles/d41586-026-04108-6",
-    "badge": "Event"
-  },
-  {
-    "id": "nws-b178e8d001fc",
-    "type": "news",
-    "title": "Predictive modeling of aptamer-induced modulation in drug release profile in targeted pegylated nanoliposomes: a proof-of-concept study",
-    "excerpt": "The rational design of targeted, multi-drug nanocarriers requires reliable strategies for predicting and interpreting complex drug release behavior. The aim of this study was to develop and demonstrate a proof-of-concept kinetic-informed machine-learning fram…",
-    "source": "Plos.org",
-    "date": "2026-12-14",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364507",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "nws-85c6efeec1b3",
-    "type": "news",
-    "title": "Artificial intelligence (s-detect)-assisted chinese thyroid imaging reporting and data system (c-tirads): improved diagnostic efficacy and optimized management recommendations",
-    "excerpt": "This study aimed to assess whether S‑Detect combined with the Chinese Thyroid Imaging Reporting and Data System (C‑TIRADS) improves diagnostic accuracy for thyroid nodules and reduces unnecessary fine‑needle aspiration (FNA) rates. We retrospectively enrolled…",
-    "source": "Plos.org",
-    "date": "2026-12-14",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364292",
-    "badge": "Data",
-    "topic": "data-governance"
   }
 ]
