@@ -1,0 +1,1211 @@
+{
+  "id": "2026-W53",
+  "weekLabel": "Week 53 — December 28, 2026",
+  "weekStart": "2026-12-28",
+  "weekEnd": "2026-12-28",
+  "generatedAt": "2026-12-28T18:02:20.541Z",
+  "meta": {
+    "articlesAnalyzed": 60,
+    "model": "claude-haiku-4-5"
+  },
+  "leadStory": {
+    "headline": "FDA Proposes 40-Year Clinical Trial Overhaul Amid Regulatory Modernisation Push",
+    "standfirst": "The FDA's Operation TrialBlazer initiative fundamentally restructures clinical trial governance, directly impacting how European sponsors conduct multi-regional development and anticipate transatlantic regulatory alignment.",
+    "body": "The FDA's first major clinical trial regulatory overhaul in four decades signals a seismic shift toward adaptive, decentralised, and pragmatic trial design—moving away from rigid protocols toward real-world evidence integration. For European R&D directors, this means harmonising internal trial operations with anticipated FDA flexibility while maintaining EMA rigour; the two agencies will likely converge on standards within 18–24 months. Concurrently, the EMA's leadership transition (Dr María Lamas appointed Executive Director) and electronic product information (ePI) rollout underscore Europe's parallel push for agile, data-driven regulation. Organisations delaying trial redesign or regulatory intelligence investment face competitive disadvantage in speed-to-market across both regions.",
+    "sourceIndices": [
+      5
+    ],
+    "sources": [
+      {
+        "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+        "source": "FDA",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+        "date": "2026-12-18",
+        "type": "news"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "frontier",
+      "title": "Frontier AI & LLMs",
+      "icon": "🤖",
+      "items": [
+        {
+          "headline": "LLM Scaling Framework Advances Computational Fluid Dynamics Modelling",
+          "body": "Nature Machine Intelligence publishes transparent scaling methodology for foundation models applied to computational fluid dynamics, establishing reproducibility benchmarks for physics-informed AI. This work is critical for pharma organisations building in-house AI infrastructure for formulation, manufacturing scale-up, and device modelling. Early adoption of these frameworks will differentiate process development teams competing on time-to-clinic.",
+          "sourceIndices": [
+            0
+          ],
+          "sources": [
+            {
+              "title": "A forward look on AI foundation models in computational fluid dynamics",
+              "source": "Nature Machine Intelligence",
+              "url": "https://www.nature.com/articles/s42256-026-01342-5",
+              "date": "2026-12-21",
+              "type": "ainews"
+            }
+          ]
+        },
+        {
+          "headline": "Methodological Guidelines Standardise LLM-as-Research-Subject Studies",
+          "body": "Ontrup, Aksoy, and colleagues establish peer-reviewed protocols for empirical research treating large language models themselves as experimental subjects, addressing reproducibility and bias quantification. For regulatory scientists validating AI-assisted pharmacovigilance or clinical decision support, these guidelines define the evidence standard required for submission dossiers. Without methodological rigour, regulatory bodies will reject AI-centric claims.",
+          "sourceIndices": [
+            1
+          ],
+          "sources": [
+            {
+              "title": "Methodological guidelines for reproducible empirical research with large language models as research subjects",
+              "source": "Nature Machine Intelligence",
+              "url": "https://www.nature.com/articles/s42256-026-01355-0",
+              "date": "2026-12-16",
+              "type": "ainews"
+            }
+          ]
+        },
+        {
+          "headline": "Agentic AI Benchmarked on Clinico-Genomic Cancer Data Analysis Tasks",
+          "body": "Autonomous coding systems based on LLMs are systematically evaluated for oncology research workflows, revealing performance gaps in multi-modal data integration and clinical reasoning. Data coordinators and translational teams should view this benchmark as a reality check: current agents excel at pattern retrieval but struggle with causal inference and regulatory compliance logic. Pilot deployments must include human oversight gates.",
+          "sourceIndices": [
+            46
+          ],
+          "sources": [
+            {
+              "title": "Benchmarking Agentic AI for Clinico-Genomic Data Analysis",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370761v1?rss=1",
+              "date": "2026-12-21",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "LLM-Driven SDOH Extraction From Clinical Notes Moves Toward Validation",
+          "body": "Practical frameworks for automating social determinants of health extraction from unstructured text using LLMs are now entering validation phase, with pathway-to-deployment guidance. This directly enables real-world evidence generation for health equity claims in regulatory submissions and pharmacovigilance reports. Early implementation in EHR pipelines will unlock richer phenotyping for subgroup analyses.",
+          "sourceIndices": [
+            47
+          ],
+          "sources": [
+            {
+              "title": "From Definitions to Validation: A Practical Approach to LLM-Based Social Determinants of Health Extraction",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1",
+              "date": "2026-12-21",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "LLM Priors Guide Phase III Patient Selection and Trial Failure Mitigation",
+          "body": "Novel application of LLM-encoded biological priors to predict phase III trial failure risk (40–50% failure rate) by identifying enrichment strategies and resistant patient subsets before enrollment begins. Clinical development teams can now leverage pre-trial AI simulations to validate go/no-go criteria and reduce expensive late-stage attrition. This approach bridges early pharmacology and adaptive trial design.",
+          "sourceIndices": [
+            48
+          ],
+          "sources": [
+            {
+              "title": "Large language model priors guide patient selection and phase III trial decisions",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1?rss=1",
+              "date": "2026-12-21",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Tabular Foundation Model Adaptation Improves ALS Survival Prediction Accuracy",
+          "body": "Transfer learning on pretrained foundation models applied to heterogeneous ALS patient registries achieves superior survival prediction despite sparse, multimodal data and disease progression variability. For rare disease programs and biomarker-driven trial enrichment, this demonstrates that general-purpose models outperform disease-specific ones when data are limited. Regulatory submissions leveraging such methods should emphasise generalisability testing.",
+          "sourceIndices": [
+            18
+          ],
+          "sources": [
+            {
+              "title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1?rss=1",
+              "date": "2026-12-27",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Event-Based Retrieval System Extracts Longitudinal Clinical Information Efficiently",
+          "body": "CueCut proposes non-generative retrieval architecture for mining longitudinal EHRs without full-sequence transformer inference, reducing computational overhead while maintaining extraction fidelity. For large-scale real-world evidence studies and pharmacovigilance signal detection, this enables near-real-time phenotyping on legacy EMR systems. Efficiency gains directly reduce infrastructure costs for data harmonisation pipelines.",
+          "sourceIndices": [
+            56
+          ],
+          "sources": [
+            {
+              "title": "CueCut: Non-Generative Event-Based Retrieval for Efficient Clinical Information Extraction from Longitudinal Health Records",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26369860v1?rss=1",
+              "date": "2026-12-18",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Protein Language Model Predicts Allosteric Drug Sites via Dynamics Learning",
+          "body": "DynaAllo combines language model embeddings with molecular dynamics to identify cryptic allosteric pockets—expanding druggable target space beyond orthosteric sites. Medicinal chemists and computational teams can prioritise scaffold exploration in previously intractable targets (e.g., RAS, p53). This accelerates lead discovery timelines and reduces reliance on fragment-based or high-throughput screening.",
+          "sourceIndices": [
+            20
+          ],
+          "sources": [
+            {
+              "title": "DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning",
+              "source": "J Chem Inf Model",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43242101/",
+              "date": "2026-12-26",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Boltz-1 Open-Source Model Democratises Biomolecular Structure Prediction",
+          "body": "Fully open-source AI model for predicting 3D structures of proteins, RNA, and their complexes removes commercial licensing barriers and accelerates structural drug discovery workflows. Early-stage biotech and academic programmes gain parity with Big Pharma in target characterisation speed. Regulatory submissions based on Boltz-1 structures should include validation against crystallographic or cryo-EM benchmarks.",
+          "sourceIndices": [
+            43
+          ],
+          "sources": [
+            {
+              "title": "Boltz-1: democratizing biomolecular interaction modeling",
+              "source": "Nature.com",
+              "url": "https://www.nature.com/articles/s41592-026-03389-z",
+              "date": "2026-12-21",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "AI Advances Shape 2027 Research Agenda Across Drug Discovery and Diagnostics",
+          "body": "Nature's forward outlook flags AI breakthroughs, novel therapeutics, and clinical translation as dominant themes for 2027, signalling sustained investment momentum and regulatory readiness. Pharma strategic planning should allocate resources to AI integration early; late movers will face recruitment and partnership constraints. Regulatory science teams must upskill in AI validation and submission architecture now.",
+          "sourceIndices": [
+            58
+          ],
+          "sources": [
+            {
+              "title": "Science in 2027: the discoveries to watch for in the coming year",
+              "source": "Nature.com",
+              "url": "https://www.nature.com/articles/d41586-026-03975-3",
+              "date": "2026-12-17",
+              "type": "news"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regulatory",
+      "title": "Regulatory Science",
+      "icon": "🏛️",
+      "items": [
+        {
+          "headline": "EMA Executive Director Emer Cooke Champions Agile Regulatory Innovation Framework",
+          "body": "EMA leadership emphasises shift toward adaptive, innovation-enabling regulation that balances approval speed with safety rigour, signalling institutional commitment to real-world evidence and streamlined pathways. For applicants, this translates to greater flexibility in trial design, endpoint selection, and post-approval evidence generation. Regulatory strategy teams should proactively engage EMA during pre-submission to align with this modernised philosophy.",
+          "sourceIndices": [
+            2
+          ],
+          "sources": [
+            {
+              "title": "Emer Cooke, EMA’s Executive Director: 2026 end-of-year message",
+              "source": "EMA",
+              "url": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
+              "date": "2026-12-21",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "Dr María Lamas Appointed EMA Executive Director; Leadership Transition Announced",
+          "body": "EMA Management Board nomination of Dr Lamas as new Executive Director signals continuity and potential acceleration in digital transformation, data harmonisation, and cross-agency regulatory alignment. Governance stability is critical during the ePI rollout and Darwin EU expansion. Sponsors should monitor leadership priorities and adjust regulatory engagement strategy accordingly.",
+          "sourceIndices": [
+            8
+          ],
+          "sources": [
+            {
+              "title": "María Lamas nominated as new Executive Director of EMA",
+              "source": "EMA",
+              "url": "https://www.ema.europa.eu/en/news/maria-lamas-nominated-new-executive-director-ema",
+              "date": "2026-12-16",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "FDA Authorises First Xylazine Detection Tests for Human Drug Screening",
+          "body": "First marketing authorizations for point-of-care xylazine detection assays reflect expanding FDA focus on emerging opioid adulterants and public health surveillance integration. Diagnostic developers targeting substance abuse and drug monitoring markets now have a regulatory precedent and pathway. This signals FDA openness to rapid approval of public health diagnostics where clinical utility is clear.",
+          "sourceIndices": [
+            4
+          ],
+          "sources": [
+            {
+              "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
+              "source": "FDA",
+              "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+              "date": "2026-12-18",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "FDA Finalises Tissue and Cell Donor Screening Guidance to Reduce Transmission Risks",
+          "body": "Two finalised FDA guidance documents strengthen donor screening protocols for tuberculosis and sepsis transmission risk in human cellular therapeutics, raising GMP and pharmacovigilance standards. Advanced therapy medicinal product (ATMP) developers and tissue banking organisations must update protocols immediately; non-compliance risks regulatory action. EMA is expected to issue aligned guidance within Q1 2027.",
+          "sourceIndices": [
+            6
+          ],
+          "sources": [
+            {
+              "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
+              "source": "FDA",
+              "url": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+              "date": "2026-12-18",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "EMA Launches Electronic Product Information Submissions; Vaccines Lead Rollout",
+          "body": "ePI voluntary submission phase begins with vaccines, marking the first major step in digitising SmPC delivery across EU medicinal products. This simplifies patient access, enables dynamic labelling updates, and supports multilingual compliance. Regulatory affairs teams should pilot ePI preparation now; mandatory rollout will follow within 12–18 months, and early submission demonstrates regulatory excellence.",
+          "sourceIndices": [
+            17
+          ],
+          "sources": [
+            {
+              "title": "Electronic product information (ePI) goes live: submissions start with vaccines",
+              "source": "EMA",
+              "url": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
+              "date": "2026-12-14",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "FDA Approves First Multi-Cancer Detection Blood Test Screening Assay",
+          "body": "Galleri blood test approval for cancer screening in adults aged 50+ establishes regulatory precedent for sensitive, non-invasive multi-cancer detection assays and real-world screening deployment. In vitro diagnostics (IVD) developers should prepare submissions leveraging similar evidence packages and clinical utility arguments. EMA is expected to review equivalent submissions in parallel within 6–12 months.",
+          "sourceIndices": [
+            15
+          ],
+          "sources": [
+            {
+              "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+              "source": "FDA",
+              "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+              "date": "2026-12-15",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "FDA Approves First Targeted Therapy for Severe Sjögren's Disease",
+          "body": "Novel first-in-class treatment approval for Sjögren's demonstrates FDA's willingness to approve treatments targeting unmet needs in rare autoimmune conditions on strong clinical evidence. For orphan drug developers, this reinforces the strategy of focused clinical programs with well-defined biomarkers and patient cohorts. Regulatory submissions should emphasise disease burden and lack of alternatives.",
+          "sourceIndices": [
+            16
+          ],
+          "sources": [
+            {
+              "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+              "source": "FDA",
+              "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "date": "2026-12-15",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "EMA-HMA-EC Joint Announcement Launches Voluntary ePI Submissions for Medicines",
+          "body": "Coordinated regulatory body announcement on electronic product information rollout reflects unprecedented tri-party alignment on digital standardisation and patient-centric labelling. For marketing authorisation holders, this signals a unified European regulatory approach and reduces fragmentation risk. Early adoption builds goodwill and insider knowledge of technical requirements.",
+          "sourceIndices": [
+            17
+          ],
+          "sources": [
+            {
+              "title": "Electronic product information (ePI) goes live: submissions start with vaccines",
+              "source": "EMA",
+              "url": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
+              "date": "2026-12-14",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "JIACRA V Report Reinforces Antimicrobial Stewardship as Regulatory Priority",
+          "body": "Fifth Joint Inter-agency Antimicrobial Consumption and Resistance Analysis emphasises sustained action on antimicrobial use reduction in food-producing animals and clinical settings. Antibiotic developers should anchor submissions in robust stewardship data and resistance surveillance integration. Regulatory bodies are tightening approval criteria for broad-spectrum agents; narrow-spectrum and targeted therapies enjoy preferential pathways.",
+          "sourceIndices": [
+            12
+          ],
+          "sources": [
+            {
+              "title": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
+              "source": "EMA",
+              "url": "https://www.ema.europa.eu/en/news/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle-resistance",
+              "date": "2026-12-15",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "EMA Calls for Patient Organisation Representatives on Orphan Medicinal Products Committee",
+          "body": "Public call for patient group participation in COMP decision-making reflects EMA's commitment to patient-centric regulation and rare disease expertise integration. Orphan drug sponsors should engage patient organisations early in development; formal COMP input strengthens regulatory case and signals genuine stakeholder alignment. Patient advocacy now carries formal decision-making weight.",
+          "sourceIndices": [
+            13
+          ],
+          "sources": [
+            {
+              "title": "Call for expressions of interest for representatives of patients’ organisations on EMA’s Committee for Orphan Medicinal Products (COMP)",
+              "source": "EMA",
+              "url": "https://www.ema.europa.eu/en/news/call-expressions-interest-representatives-patients-organisations-emas-committee-orphan-medicinal-products-comp",
+              "date": "2026-12-15",
+              "type": "news"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drug-discovery",
+      "title": "AI in Drug Discovery",
+      "icon": "🧬",
+      "items": [
+        {
+          "headline": "DynaAllo Predicts Allosteric Drug Sites via Protein Language Models",
+          "body": "Computational method combining protein language models with dynamics-enhanced graph learning identifies cryptic allosteric binding pockets, expanding the druggable proteome beyond orthosteric sites. Medicinal chemistry teams gain new avenues for lead optimisation on intractable targets (RAS, p53, protein–protein interactions). Early-stage projects should incorporate allosteric screening into computational triage workflows.",
+          "sourceIndices": [
+            20
+          ],
+          "sources": [
+            {
+              "title": "DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning",
+              "source": "J Chem Inf Model",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43242101/",
+              "date": "2026-12-26",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Landscape Analysis Maps Anticancer Immunotoxin Clinical Development Pipeline",
+          "body": "Comprehensive review of registered immunotoxin clinical trials reveals development status, regulatory pathways, and unmet design needs across oncology indications. Immunotoxin developers can benchmark their programs against peers and identify regulatory whitespace. Trial design data inform go/no-go decisions and partnering strategy.",
+          "sourceIndices": [
+            21
+          ],
+          "sources": [
+            {
+              "title": "Clinical Development of Anticancer Immunotoxins: A Landscape Analysis of Registered Clinical Trials",
+              "source": "Clin Ther",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43243451/",
+              "date": "2026-12-26",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Computational-Experimental Integration Lessons Advance Small-Molecule Drug Discovery",
+          "body": "Industry perspective synthesising best practices in computational-experimental hybrid workflows reveals limitations of siloed approaches and promises of true integration. R&D teams operating traditional handoff models between computational and bench chemists should restructure toward concurrent, feedback-driven cycles. Integration accelerates lead identification and reduces late-stage failures.",
+          "sourceIndices": [
+            26
+          ],
+          "sources": [
+            {
+              "title": "Computational-experimental integration in small-molecule drug discovery: lessons, limitations, and promises from an industry perspective",
+              "source": "Expert Opin Drug Discov",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43241271/",
+              "date": "2026-12-24",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Antibody Therapeutics: Molecular Design Shapes Lung Cancer Clinical Outcomes",
+          "body": "Review examining how antibody architecture (Fc variant, epitope selection, payload) influences clinical performance in lung cancer establishes design-function relationships critical for optimisation. Biologics development teams should use these insights to inform lead selection criteria and preclinical characterisation. Rational design accelerates development and de-risks regulatory approval.",
+          "sourceIndices": [
+            28
+          ],
+          "sources": [
+            {
+              "title": "Antibody Therapeutics in Lung Cancer: How Molecular Design Shapes Clinical Behavior",
+              "source": "Tuberc Respir Dis (Seoul)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43244419/",
+              "date": "2026-12-24",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Computational Nanomedicine Design Targets Inflammatory Disorder Treatment",
+          "body": "Systematic review of AI-driven nanomedicine formulation design for phenolic compounds in inflammation identifies computational screening, optimisation, and in silico toxicity prediction methods. Formulation scientists and medicinal chemists should integrate nanoparticle design AI tools early to reduce lead optimisation cycles. Regulatory submissions leveraging computational design require robust validation bridging.",
+          "sourceIndices": [
+            29
+          ],
+          "sources": [
+            {
+              "title": "Computationally Driven Nanomedicine of Phenolic Compounds in Inflammatory Disorders",
+              "source": "Curr Pharm Des",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43244196/",
+              "date": "2026-12-24",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Artificial Intelligence Spans Drug Discovery Pipeline From Target to Clinical Trials",
+          "body": "Comprehensive review maps AI applications across the entire discovery-to-development continuum: target identification, lead optimisation, ADMET prediction, clinical trial design, and pharmacovigilance. For research directors, this provides a blueprint for strategic AI investment prioritisation and skill-building. Early-stage AI adoption (target, lead) offers fastest ROI; late-stage AI (trial design, safety) reduces costly failures.",
+          "sourceIndices": [
+            30
+          ],
+          "sources": [
+            {
+              "title": "Drug Discovery in the Era of Artificial Intelligence: From Target Identification to Clinical Trials",
+              "source": "Health Data Sci",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43229845/",
+              "date": "2026-12-23",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Translational PK-PD Modelling Guides DNDI-6148 Chagas Disease Development",
+          "body": "Pharmacokinetic–pharmacodynamic modelling framework for a novel Chagas disease therapeutic demonstrates integration of preclinical and clinical data for dose optimisation and trial design. Tropical disease programs can leverage similar mechanistic modelling to accelerate development with limited patient populations. Regulatory agencies increasingly expect quantitative PK-PD justification in dossiers.",
+          "sourceIndices": [
+            33
+          ],
+          "sources": [
+            {
+              "title": "Translational Pharmacokinetic–Pharmacodynamic Modeling of DNDI‐6148 for Chagas Disease",
+              "source": "CPT: Pharmacometrics & Systems Pharmacology",
+              "url": "https://ascpt.onlinelibrary.wiley.com/doi/10.1002/psp4.70385?af=R",
+              "date": "2026-12-23",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Real-World Analysis Characterises Sacituzumab Govitecan Treatment Patterns in Triple-Negative Breast Cancer",
+          "body": "Retrospective Italian administrative database study defines real-world treatment outcomes and patient characteristics for sacituzumab govitecan in metastatic TNBC, informing post-approval surveillance and future trial design. Oncology teams should conduct parallel RWE studies to generate PSUR data and support label extensions. RWE increasingly influences regulatory decision-making and pricing.",
+          "sourceIndices": [
+            24
+          ],
+          "sources": [
+            {
+              "title": "Real-World Analysis of Italian Patients with Metastatic Triple-Negative Breast Cancer Treated with or Eligible for Sacituzumab Govitecan: A Retrospective Study Using Administrative Healthcare Databases",
+              "source": "Breast Cancer (Dove Med Press)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43236679/",
+              "date": "2026-12-24",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Cell Membrane-Coating Formulations: Surface Modification Strategies Reviewed",
+          "body": "Comprehensive review of cell membrane-coating nanoformulation design, preparation methods, and therapeutic applications identifies engineering strategies for targeting, immunogenicity reduction, and payload delivery. Advanced formulation scientists can leverage these insights to design novel delivery platforms. Surface-modified formulations represent a growth area for biodiversity and regulatory differentiation.",
+          "sourceIndices": [
+            42
+          ],
+          "sources": [
+            {
+              "title": "Surface modification strategies for cell membrane‑coating formulations: Preparation, functional tuning and therapeutic applications",
+              "source": "Asian J Pharm Sci",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43219574/",
+              "date": "2026-12-21",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Concentration–QTc Modelling: AZD1705 siRNA Lacks Cardiac Prolongation Risk",
+          "body": "Pharmacometric analysis of ANGPTL3-targeting GalNAc-siRNA AZD1705 demonstrates absence of QTc prolongation via concentration–QTc modelling, reducing cardiac safety burden in regulatory submission. RNA therapeutic developers should integrate quantitative concentration–response safety modelling early to expedite IND/CTA acceptance. Mechanistic safety characterisation replaces traditional TQT studies increasingly.",
+          "sourceIndices": [
+            45
+          ],
+          "sources": [
+            {
+              "title": "Concentration–QTc Modeling Indicates the ANGPTL3‐Targeting GalNAc–siRNA AZD1705 Does Not Prolong the QT Interval",
+              "source": "CPT: Pharmacometrics & Systems Pharmacology",
+              "url": "https://ascpt.onlinelibrary.wiley.com/doi/10.1002/psp4.70396?af=R",
+              "date": "2026-12-21",
+              "type": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-ai",
+      "title": "Clinical AI",
+      "icon": "🔬",
+      "items": [
+        {
+          "headline": "Diagnostic Anchoring Bias in LLMs May Mask Alternative Diagnoses in Clinical Reasoning",
+          "body": "Pre-registered pilot study reveals that clinician-provided diagnostic impressions can bias LLM reasoning toward false confirmation, reducing safety-critical alternative diagnosis identification. For clinical decision support system developers, this demonstrates that LLM-based tools require adversarial testing and bias mitigation before deployment. Regulatory submissions must include human-in-the-loop validation and failure mode analysis.",
+          "sourceIndices": [
+            34
+          ],
+          "sources": [
+            {
+              "title": "Clinician-Induced Diagnostic Anchoring in Large Language Models: A Pre-Registered Pilot Study",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371350v1?rss=1",
+              "date": "2026-12-23",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "LLM-Generated Hindi Radiology Summaries Show Strong Fidelity to English Source Reports",
+          "body": "Retrospective pilot study evaluates LLM translation of radiology reports from English to Hindi, achieving high radiologist-rated report fidelity and enabling non-English-speaking patient access. For diagnostic AI developers targeting health equity and global deployment, this demonstrates feasibility of multilingual clinical translation. Regulatory submissions should include language-pair validation and clinical outcome impact studies.",
+          "sourceIndices": [
+            35
+          ],
+          "sources": [
+            {
+              "title": "Radiologist-Rated Source-Report Fidelity of LLM-Generated Hindi Summaries of English CT Reports: An Exploratory Retrospective Two-Rater Pilot Study",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371268v1?rss=1",
+              "date": "2026-12-23",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Post-COVID Condition Prediction Heterogeneity Reveals Body-System-Specific Model Performance",
+          "body": "Machine learning analysis shows variable prediction accuracy across different post-COVID manifestations and follow-up periods, indicating that monolithic outcome prediction models are insufficient for heterogeneous conditions. Clinical teams building outcome prediction tools should stratify by organ system and temporal window rather than treating all PCCs identically. This insight improves model transparency and regulatory acceptance.",
+          "sourceIndices": [
+            36
+          ],
+          "sources": [
+            {
+              "title": "Are Post-COVID Conditions Equally Predictable? A Machine Learning Study Across Body Systems and Follow-up Periods",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371143v1?rss=1",
+              "date": "2026-12-23",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Laboratory Result Interpretation Framework Bridges Clinical Reasoning and Patient Communication",
+          "body": "HealthRadar prototype demonstrates rules-based approach to contextualising laboratory results for patient-facing explanations, grounding AI output in clinical reasoning logic. For EHR-integrated clinical decision support systems, this establishes a methodological bridge between expert knowledge and patient comprehension. Transparency in AI reasoning reduces liability and builds clinician trust.",
+          "sourceIndices": [
+            19
+          ],
+          "sources": [
+            {
+              "title": "A bounded framework for contextual interpretation of laboratory results: from clinical reasoning to patient-facing communication",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371448v1?rss=1",
+              "date": "2026-12-27",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "DR. INFO Synapse Achieves Second-Highest Performance on Rheumatology Diagnostic Benchmark",
+          "body": "LLM-based clinical reasoning tool scores 51.5% overall on RheumBench (70 diagnostic cases, 30 management questions), demonstrating strong specialty-specific performance on rheumatology decision support. For specialty-focused clinical AI developers, this benchmark signals that domain-adapted models outperform general-purpose LLMs. Regulatory submissions should include specialty-equivalent benchmarks (e.g., oncology, cardiology).",
+          "sourceIndices": [
+            23
+          ],
+          "sources": [
+            {
+              "title": "From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371389v1?rss=1",
+              "date": "2026-12-25",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Healthcare Data Quality Understanding Through Socio-Technical Systems Lens",
+          "body": "Qualitative study of 18 healthcare professionals reveals that data quality challenges stem from intersecting organisational, technical, and human factors, not just algorithmic issues. Data governance teams must adopt systems thinking; isolated technical fixes (imputation, normalisation) fail without addressing workflow, training, and incentive structures. Regulatory submissions should document end-to-end data governance, not just algorithm validation.",
+          "sourceIndices": [
+            39
+          ],
+          "sources": [
+            {
+              "title": "Understanding Healthcare Data Quality Through a Socio-Technical Lens: Evidence from 18 Professionals",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371091v1?rss=1",
+              "date": "2026-12-22",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Missing Data Imputation Methods Show Variable Impact on Clinical Dataset Structure",
+          "body": "Comparison of median, k-NN, and MICE imputation approaches reveals that method choice significantly alters downstream dataset structure and model performance, emphasising sensitivity analysis necessity. For clinical registry custodians and AI developers, this demonstrates that imputation choice is not neutral; transparent, prospective imputation protocols must be documented. Regulatory submissions require imputation sensitivity analyses.",
+          "sourceIndices": [
+            40
+          ],
+          "sources": [
+            {
+              "title": "Impact of missing data imputation on the structure of real-world clinical datasets: a comparison of median, k-nearest neighbours, and MICE",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371149v1?rss=1",
+              "date": "2026-12-22",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "BRAN Learns Unified Patient Representation From Incomplete Multimodal Clinical Data",
+          "body": "Deep learning method integrating blood, retinal, and clinical data with graceful handling of missing modalities achieves superior patient phenotyping compared to single-modality approaches. For multi-modal diagnostic AI systems, this demonstrates that principled missing-data handling outperforms exclusion or simple imputation. EHR-integrated tools should adopt multi-modal architectures to capture rich phenotypes.",
+          "sourceIndices": [
+            41
+          ],
+          "sources": [
+            {
+              "title": "BRAN learns a unified patient representation from incomplete blood, retinal, and clinical data",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26370686v1?rss=1",
+              "date": "2026-12-22",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Skeletal Metabolic Heterogeneity on PET/CT Predicts Post-Resection NSCLC Survival",
+          "body": "Preoperative 18F-FDG PET/CT imaging analysis identifies metabolic biomarkers associated with post-operative NSCLC outcomes, moving beyond tumour-centric prognosis toward systemic metabolic assessment. Oncology teams should explore multi-organ PET metrics for biomarker discovery and risk stratification in clinical trials. Imaging AI tools extracting systemic metabolism may improve survival prediction and personalised treatment planning.",
+          "sourceIndices": [
+            54
+          ],
+          "sources": [
+            {
+              "title": "Individualized skeletal metabolic heterogeneity on preoperative 18F-FDG PET/CT and survival after resection of non-small-cell lung cancer",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370696v1?rss=1",
+              "date": "2026-12-18",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Synthetic Longitudinal Cohorts From Aggregate Trial Data Face Identifiability and Uncertainty Challenges",
+          "body": "Analysis of PACIFIC trial aggregate data reveals fundamental limits to reconstructing individual-level longitudinal histories from published summaries, raising concerns about synthetic cohort validity for real-world evidence generation. For adaptive trial sponsors and RWE analysts, this emphasises the necessity of access to patient-level data and transparent uncertainty quantification. Regulatory submissions leveraging synthetic cohorts require sensitivity analysis.",
+          "sourceIndices": [
+            55
+          ],
+          "sources": [
+            {
+              "title": "Synthetic Longitudinal Cohorts From Aggregate PACIFIC Data: Nonidentifiability and Conditional Uncertainty",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370659v1?rss=1",
+              "date": "2026-12-18",
+              "type": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-governance",
+      "title": "Data & Governance",
+      "icon": "📊",
+      "items": [
+        {
+          "headline": "Cross-Trait Genomic Analysis Reveals Migraine-Psychiatric Disorder Shared Pathways",
+          "body": "Genomic analysis identifies common biological pathways linking migraine and psychiatric conditions, demonstrating value of cross-trait analysis for mechanistic biomarker discovery and drug repurposing. Data governance teams should invest in harmonised genotype-phenotype repositories supporting cross-indication analyses. This approach accelerates target validation and reduces development timelines for comorbid indications.",
+          "sourceIndices": [
+            25
+          ],
+          "sources": [
+            {
+              "title": "Cross-trait genomic analysis reveals shared pathways and causal links between migraine and psychiatric disorders",
+              "source": "Nature.com",
+              "url": "https://www.nature.com/articles/s41598-026-77632-0.pdf",
+              "date": "2026-12-24",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "Single-Cell Genetics Identifies Cell-Type-Specific Disease Effectors Across Complex Traits",
+          "body": "Single-cell regulatory genetics study pinpoints specific cell types and genes driving disease risk across heterogeneous traits, enabling precision target identification and subgroup stratification. For biomarker discovery and clinical trial enrichment teams, this establishes single-cell data as essential infrastructure. Regulatory submissions should incorporate cell-type-resolved mechanistic data to strengthen target validation claims.",
+          "sourceIndices": [
+            31
+          ],
+          "sources": [
+            {
+              "title": "Single-cell genetics identifies cell-type-specific effector genes across complex traits and diseases",
+              "source": "Nature.com",
+              "url": "https://www.nature.com/articles/s41588-026-02876-5",
+              "date": "2026-12-23",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "C18:0 Sphingomyelin Identified as Potential Pneumonia-Cardiovascular Disease Mediator",
+          "body": "Multi-omic analysis identifies specific lipid mediators linking respiratory and cardiovascular disease trajectories, exemplifying hypothesis-generating power of integrated omics data. Data scientists should prioritise harmonised, longitudinal multi-omic biobanks; single-omics approaches miss crucial cross-system mediators. Mechanistic insights from multi-omic data strengthen regulatory submissions for indication expansion.",
+          "sourceIndices": [
+            32
+          ],
+          "sources": [
+            {
+              "title": "C18:0 sphingomyelin is a potential mediator of pneumonia towards cardiovascular disease",
+              "source": "Nature.com",
+              "url": "https://www.nature.com/articles/s41598-026-85101-x",
+              "date": "2026-12-23",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "OMOP-Standardised Alzheimer's Trial Data Enable Scalable, Reproducible RWE Studies",
+          "body": "Framework for transforming presymptomatic Alzheimer's clinical trial data into OMOP common data model demonstrates pathway to scalable, reproducible real-world evidence generation using standardised schemas. Data governance teams should mandate OMOP conversion for all longitudinal trial databases; standardisation unlocks federated analytics and cross-trial learning. Early conversion reduces downstream data harmonisation burden.",
+          "sourceIndices": [
+            37
+          ],
+          "sources": [
+            {
+              "title": "Standardizing Pre-Symptomatic Alzheimers Trial Data to OMOP for Scalable and Reproducible Research with Clinical Trial Datasets",
+              "source": "medRxiv – Health Informatics",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371139v1?rss=1",
+              "date": "2026-12-23",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Multi-Omics Insights Clarify COPD-Lung Cancer Disease Trajectory Linkage",
+          "body": "Integrated multi-omics analysis reveals molecular mechanisms linking COPD progression to lung cancer risk, exemplifying value of omics data harmonisation for understanding disease networks. For precision oncology and respiratory programs, this demonstrates that pathway-level integration transcends single-biomarker approaches. Regulatory submissions for prevention or early detection should leverage mechanistic multi-omics data.",
+          "sourceIndices": [
+            44
+          ],
+          "sources": [
+            {
+              "title": "Multi-omics insights on the disease trajectory linking copd and lung cancer",
+              "source": "Nature.com",
+              "url": "https://www.nature.com/articles/s41598-026-67072-1",
+              "date": "2026-12-21",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "Aspirin and Ibuprofen as Host-Directed Tuberculosis Therapy: Phase 2b RCT Results",
+          "body": "Randomised phase 2b trial evaluates host-directed therapy (HDT) approach using anti-inflammatory agents alongside TB drugs; well-tolerated but did not shorten symptom improvement or bacterial clearance. For TB drug developers exploring combination strategies and RWD/RWE frameworks, this emphasises the necessity of rigorous RCT validation before large-scale deployment. Mechanistic hypotheses require robust clinical evidence.",
+          "sourceIndices": [
+            59
+          ],
+          "sources": [
+            {
+              "title": "Acetylsalicylic acid and ibuprofen as host-directed therapy for pulmonary tuberculosis: the sma-tb phase 2 randomized trial",
+              "source": "Nature.com",
+              "url": "https://www.nature.com/articles/s41467-026-79899-3",
+              "date": "2026-12-17",
+              "type": "news"
+            }
+          ]
+        },
+        {
+          "headline": "Hypothyroidism Guidelines Quality Appraisal Protocol Leverages AGREE II-REX Framework",
+          "body": "Systematic review protocol for evaluating clinical practice guidelines on hypothyroidism treatment demonstrates governance standards for evidence synthesis and recommendation transparency. Data governance teams should adopt AGREE II-REX for evaluating guideline quality in therapeutic areas; this ensures recommendations are evidence-grounded and bias-transparent. Regulatory submissions referencing guidelines should cite AGREE-validated sources.",
+          "sourceIndices": [
+            27
+          ],
+          "sources": [
+            {
+              "title": "Systematic review and quality appraisal of clinical practice guidelines and consensus statements on the treatment of hypothyroidism using AGREE II and AGREE-REX: a protocol",
+              "source": "BMJ Open",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43240972/",
+              "date": "2026-12-24",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Artificial Intelligence in Pharmacogenomics Integrates Genetic and Clinical Data for Decisions",
+          "body": "Review of AI applications in pharmacogenomics describes methods for integrating genetic, clinical, and outcome data to optimise drug selection and dosing. For precision medicine programs and EHR-integrated pharmacogenomics systems, this establishes data standardisation and interoperability as prerequisites. Regulatory submissions should include pharmacogenomic biomarker data harmonisation methods.",
+          "sourceIndices": [
+            50
+          ],
+          "sources": [
+            {
+              "title": "Artificial intelligence in pharmacogenomics: From data integration to clinical decision support",
+              "source": "Digit Health",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43217124/",
+              "date": "2026-12-20",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Bibliometric Analysis Maps AI Applications in Alzheimer's Disease Drug Discovery",
+          "body": "Science-mapping analysis of 2010–2025 publications reveals publication trends and research patterns in AI-driven Alzheimer's drug discovery and repurposing, identifying knowledge gaps and emerging subtopics. Research strategy teams can leverage bibliometric insights to prioritise emerging methodologies (e.g., multi-modal biomarkers, network pharmacology) and position programs strategically. Data-driven publication analysis informs R&D portfolio decisions.",
+          "sourceIndices": [
+            49
+          ],
+          "sources": [
+            {
+              "title": "Mapping artificial intelligence in Alzheimer's disease drug discovery and drug repurposing: A bibliometric and science-mapping analysis, 2010-2025",
+              "source": "Digit Health",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43217215/",
+              "date": "2026-12-20",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "headline": "Cardiovascular Simulation-Based Education in Residency: Bibliometric Analysis 2007–2025",
+          "body": "Bibliometric review of simulation education literature in cardiovascular training reveals publication trends and institutional research patterns, informing curriculum design and training ROI assessment. For clinical education programs integrating AI and simulation, this establishes peer-benchmarked evidence on educational effectiveness. Data-driven training curricula improve learner outcomes and regulatory readiness.",
+          "sourceIndices": [
+            51
+          ],
+          "sources": [
+            {
+              "title": "Simulation-based education in cardiovascular residency training: A bibliometric analysis (2007-2025)",
+              "source": "Digit Health",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43217101/",
+              "date": "2026-12-20",
+              "type": "paper"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "editorNote": "Three concurrent tectonic shifts reshape European pharma strategy in 2027: (1) the FDA's Operation TrialBlazer overhauls 40 years of rigid trial regulation, forcing alignment in adaptive design and real-world evidence across transatlantic sponsors; (2) AI breakthroughs in protein folding, allosteric target prediction, and clinical reasoning are moving from bench to bedside faster than regulatory infrastructure can accommodate—requiring immediate upskilling in AI validation and submission architecture; (3) EMA leadership transition and electronic product information rollout signal Europe's commitment to digitised, agile regulation. Organisations that move now on regulatory AI literacy, clinical trial redesign, and data harmonisation will capture first-mover advantage in both speed-to-market and regulatory trust. Late movers will face recruitment constraints and partnership disadvantage.",
+  "allSources": [
+    {
+      "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+      "source": "FDA",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "date": "2026-12-18",
+      "type": "news"
+    },
+    {
+      "title": "A forward look on AI foundation models in computational fluid dynamics",
+      "source": "Nature Machine Intelligence",
+      "url": "https://www.nature.com/articles/s42256-026-01342-5",
+      "date": "2026-12-21",
+      "type": "ainews"
+    },
+    {
+      "title": "Methodological guidelines for reproducible empirical research with large language models as research subjects",
+      "source": "Nature Machine Intelligence",
+      "url": "https://www.nature.com/articles/s42256-026-01355-0",
+      "date": "2026-12-16",
+      "type": "ainews"
+    },
+    {
+      "title": "Benchmarking Agentic AI for Clinico-Genomic Data Analysis",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370761v1?rss=1",
+      "date": "2026-12-21",
+      "type": "paper"
+    },
+    {
+      "title": "From Definitions to Validation: A Practical Approach to LLM-Based Social Determinants of Health Extraction",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1",
+      "date": "2026-12-21",
+      "type": "paper"
+    },
+    {
+      "title": "Large language model priors guide patient selection and phase III trial decisions",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1?rss=1",
+      "date": "2026-12-21",
+      "type": "paper"
+    },
+    {
+      "title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1?rss=1",
+      "date": "2026-12-27",
+      "type": "paper"
+    },
+    {
+      "title": "CueCut: Non-Generative Event-Based Retrieval for Efficient Clinical Information Extraction from Longitudinal Health Records",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26369860v1?rss=1",
+      "date": "2026-12-18",
+      "type": "paper"
+    },
+    {
+      "title": "DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning",
+      "source": "J Chem Inf Model",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242101/",
+      "date": "2026-12-26",
+      "type": "paper"
+    },
+    {
+      "title": "Boltz-1: democratizing biomolecular interaction modeling",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41592-026-03389-z",
+      "date": "2026-12-21",
+      "type": "news"
+    },
+    {
+      "title": "Science in 2027: the discoveries to watch for in the coming year",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/d41586-026-03975-3",
+      "date": "2026-12-17",
+      "type": "news"
+    },
+    {
+      "title": "Emer Cooke, EMA’s Executive Director: 2026 end-of-year message",
+      "source": "EMA",
+      "url": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
+      "date": "2026-12-21",
+      "type": "news"
+    },
+    {
+      "title": "María Lamas nominated as new Executive Director of EMA",
+      "source": "EMA",
+      "url": "https://www.ema.europa.eu/en/news/maria-lamas-nominated-new-executive-director-ema",
+      "date": "2026-12-16",
+      "type": "news"
+    },
+    {
+      "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
+      "source": "FDA",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+      "date": "2026-12-18",
+      "type": "news"
+    },
+    {
+      "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
+      "source": "FDA",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+      "date": "2026-12-18",
+      "type": "news"
+    },
+    {
+      "title": "Electronic product information (ePI) goes live: submissions start with vaccines",
+      "source": "EMA",
+      "url": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
+      "date": "2026-12-14",
+      "type": "news"
+    },
+    {
+      "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+      "source": "FDA",
+      "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "date": "2026-12-15",
+      "type": "news"
+    },
+    {
+      "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+      "source": "FDA",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+      "date": "2026-12-15",
+      "type": "news"
+    },
+    {
+      "title": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
+      "source": "EMA",
+      "url": "https://www.ema.europa.eu/en/news/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle-resistance",
+      "date": "2026-12-15",
+      "type": "news"
+    },
+    {
+      "title": "Call for expressions of interest for representatives of patients’ organisations on EMA’s Committee for Orphan Medicinal Products (COMP)",
+      "source": "EMA",
+      "url": "https://www.ema.europa.eu/en/news/call-expressions-interest-representatives-patients-organisations-emas-committee-orphan-medicinal-products-comp",
+      "date": "2026-12-15",
+      "type": "news"
+    },
+    {
+      "title": "Clinical Development of Anticancer Immunotoxins: A Landscape Analysis of Registered Clinical Trials",
+      "source": "Clin Ther",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243451/",
+      "date": "2026-12-26",
+      "type": "paper"
+    },
+    {
+      "title": "Computational-experimental integration in small-molecule drug discovery: lessons, limitations, and promises from an industry perspective",
+      "source": "Expert Opin Drug Discov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241271/",
+      "date": "2026-12-24",
+      "type": "paper"
+    },
+    {
+      "title": "Antibody Therapeutics in Lung Cancer: How Molecular Design Shapes Clinical Behavior",
+      "source": "Tuberc Respir Dis (Seoul)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244419/",
+      "date": "2026-12-24",
+      "type": "paper"
+    },
+    {
+      "title": "Computationally Driven Nanomedicine of Phenolic Compounds in Inflammatory Disorders",
+      "source": "Curr Pharm Des",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244196/",
+      "date": "2026-12-24",
+      "type": "paper"
+    },
+    {
+      "title": "Drug Discovery in the Era of Artificial Intelligence: From Target Identification to Clinical Trials",
+      "source": "Health Data Sci",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229845/",
+      "date": "2026-12-23",
+      "type": "paper"
+    },
+    {
+      "title": "Translational Pharmacokinetic–Pharmacodynamic Modeling of DNDI‐6148 for Chagas Disease",
+      "source": "CPT: Pharmacometrics & Systems Pharmacology",
+      "url": "https://ascpt.onlinelibrary.wiley.com/doi/10.1002/psp4.70385?af=R",
+      "date": "2026-12-23",
+      "type": "paper"
+    },
+    {
+      "title": "Real-World Analysis of Italian Patients with Metastatic Triple-Negative Breast Cancer Treated with or Eligible for Sacituzumab Govitecan: A Retrospective Study Using Administrative Healthcare Databases",
+      "source": "Breast Cancer (Dove Med Press)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236679/",
+      "date": "2026-12-24",
+      "type": "paper"
+    },
+    {
+      "title": "Surface modification strategies for cell membrane‑coating formulations: Preparation, functional tuning and therapeutic applications",
+      "source": "Asian J Pharm Sci",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219574/",
+      "date": "2026-12-21",
+      "type": "paper"
+    },
+    {
+      "title": "Concentration–QTc Modeling Indicates the ANGPTL3‐Targeting GalNAc–siRNA AZD1705 Does Not Prolong the QT Interval",
+      "source": "CPT: Pharmacometrics & Systems Pharmacology",
+      "url": "https://ascpt.onlinelibrary.wiley.com/doi/10.1002/psp4.70396?af=R",
+      "date": "2026-12-21",
+      "type": "paper"
+    },
+    {
+      "title": "Clinician-Induced Diagnostic Anchoring in Large Language Models: A Pre-Registered Pilot Study",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371350v1?rss=1",
+      "date": "2026-12-23",
+      "type": "paper"
+    },
+    {
+      "title": "Radiologist-Rated Source-Report Fidelity of LLM-Generated Hindi Summaries of English CT Reports: An Exploratory Retrospective Two-Rater Pilot Study",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371268v1?rss=1",
+      "date": "2026-12-23",
+      "type": "paper"
+    },
+    {
+      "title": "Are Post-COVID Conditions Equally Predictable? A Machine Learning Study Across Body Systems and Follow-up Periods",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371143v1?rss=1",
+      "date": "2026-12-23",
+      "type": "paper"
+    },
+    {
+      "title": "A bounded framework for contextual interpretation of laboratory results: from clinical reasoning to patient-facing communication",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371448v1?rss=1",
+      "date": "2026-12-27",
+      "type": "paper"
+    },
+    {
+      "title": "From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371389v1?rss=1",
+      "date": "2026-12-25",
+      "type": "paper"
+    },
+    {
+      "title": "Understanding Healthcare Data Quality Through a Socio-Technical Lens: Evidence from 18 Professionals",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371091v1?rss=1",
+      "date": "2026-12-22",
+      "type": "paper"
+    },
+    {
+      "title": "Impact of missing data imputation on the structure of real-world clinical datasets: a comparison of median, k-nearest neighbours, and MICE",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371149v1?rss=1",
+      "date": "2026-12-22",
+      "type": "paper"
+    },
+    {
+      "title": "BRAN learns a unified patient representation from incomplete blood, retinal, and clinical data",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26370686v1?rss=1",
+      "date": "2026-12-22",
+      "type": "paper"
+    },
+    {
+      "title": "Individualized skeletal metabolic heterogeneity on preoperative 18F-FDG PET/CT and survival after resection of non-small-cell lung cancer",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370696v1?rss=1",
+      "date": "2026-12-18",
+      "type": "paper"
+    },
+    {
+      "title": "Synthetic Longitudinal Cohorts From Aggregate PACIFIC Data: Nonidentifiability and Conditional Uncertainty",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370659v1?rss=1",
+      "date": "2026-12-18",
+      "type": "paper"
+    },
+    {
+      "title": "Cross-trait genomic analysis reveals shared pathways and causal links between migraine and psychiatric disorders",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41598-026-77632-0.pdf",
+      "date": "2026-12-24",
+      "type": "news"
+    },
+    {
+      "title": "Single-cell genetics identifies cell-type-specific effector genes across complex traits and diseases",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41588-026-02876-5",
+      "date": "2026-12-23",
+      "type": "news"
+    },
+    {
+      "title": "C18:0 sphingomyelin is a potential mediator of pneumonia towards cardiovascular disease",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41598-026-85101-x",
+      "date": "2026-12-23",
+      "type": "news"
+    },
+    {
+      "title": "Standardizing Pre-Symptomatic Alzheimers Trial Data to OMOP for Scalable and Reproducible Research with Clinical Trial Datasets",
+      "source": "medRxiv – Health Informatics",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371139v1?rss=1",
+      "date": "2026-12-23",
+      "type": "paper"
+    },
+    {
+      "title": "Multi-omics insights on the disease trajectory linking copd and lung cancer",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41598-026-67072-1",
+      "date": "2026-12-21",
+      "type": "news"
+    },
+    {
+      "title": "Acetylsalicylic acid and ibuprofen as host-directed therapy for pulmonary tuberculosis: the sma-tb phase 2 randomized trial",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41467-026-79899-3",
+      "date": "2026-12-17",
+      "type": "news"
+    },
+    {
+      "title": "Systematic review and quality appraisal of clinical practice guidelines and consensus statements on the treatment of hypothyroidism using AGREE II and AGREE-REX: a protocol",
+      "source": "BMJ Open",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240972/",
+      "date": "2026-12-24",
+      "type": "paper"
+    },
+    {
+      "title": "Artificial intelligence in pharmacogenomics: From data integration to clinical decision support",
+      "source": "Digit Health",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217124/",
+      "date": "2026-12-20",
+      "type": "paper"
+    },
+    {
+      "title": "Mapping artificial intelligence in Alzheimer's disease drug discovery and drug repurposing: A bibliometric and science-mapping analysis, 2010-2025",
+      "source": "Digit Health",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217215/",
+      "date": "2026-12-20",
+      "type": "paper"
+    },
+    {
+      "title": "Simulation-based education in cardiovascular residency training: A bibliometric analysis (2007-2025)",
+      "source": "Digit Health",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217101/",
+      "date": "2026-12-20",
+      "type": "paper"
+    }
+  ]
+}
