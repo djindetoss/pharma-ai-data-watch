@@ -1,5 +1,80 @@
 [
   {
+    "id": "auto-a547715490f0",
+    "type": "paper",
+    "title": "Understanding and improving care with medicines provided by pharmacist prescribers for people with mental illness in the community: A sequential multi-method study",
+    "excerpt": "This sequential multi-method study examines how pharmacist prescribers deliver mental health medicines to community patients and identifies strategies to improve this care model. The research, conducted across UK academic health centres, evaluates the effectiveness and implementation of pharmacist-led prescribing for mental illness in primary care settings.",
+    "source": "PLoS One",
+    "date": "2026-12-29",
+    "tags": [
+      "Mental Health",
+      "Pharmacist Prescribing",
+      "Community Care",
+      "Implementation Science"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250099/",
+    "badge": "Open Access",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-a374099ee191",
+    "type": "paper",
+    "title": "Chronic hepatitis B functional cure in the post-approval era: from bepirovirsen to the road ahead",
+    "excerpt": "This review examines the development of bepirovirsen and emerging therapeutic approaches for achieving functional cure in chronic hepatitis B infection in the post-approval period. The article discusses advances in immunological strategies and novel treatment pathways designed to achieve sustained virological and serological responses in hepatitis B patients. The work represents current progress toward functional cure goals following regulatory approval of new agents in this therapeutic area.",
+    "source": "Front Immunol",
+    "date": "2026-12-29",
+    "tags": [
+      "Hepatitis B",
+      "Bepirovirsen",
+      "Functional Cure",
+      "Antiviral Therapy"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249924/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-0bb56fbf152c",
+    "type": "paper",
+    "title": "Digital health support needs and barriers to acceptance for long-term medication adherence among patients with coronary heart disease: a qualitative study",
+    "excerpt": "This qualitative study identifies the digital health support needs and acceptance barriers related to long-term medication adherence in patients with coronary heart disease. The research explores patient perspectives on digital health interventions to inform the design of tools that could improve adherence to cardiovascular medications. Findings provide insights into implementation strategies for digital health solutions in this patient population.",
+    "source": "Front Public Health",
+    "date": "2026-12-29",
+    "tags": [
+      "Digital Health",
+      "Medication Adherence",
+      "Coronary Heart Disease",
+      "Qualitative Research"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249746/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-711573dcb633",
+    "type": "ainews",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [&#8230;]",
+    "source": "The Verge",
+    "date": "2026-12-29",
+    "tags": [
+      "AI",
+      "Anthropic",
+      "News",
+      "Security"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "badge": "Tech"
+  },
+  {
     "id": "auto-22a2f39c3001",
     "type": "news",
     "title": "Opinion: HIV prevention is being held back by American health policy",
@@ -17,6 +92,134 @@
     "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
     "badge": "Data",
     "topic": "data-governance"
+  },
+  {
+    "id": "nws-7e7751bb8872",
+    "type": "news",
+    "title": "Artificial intelligence in antibiotic stewardship: a protocol for a systematic review and meta-analysis of clinical outcomes, algorithmic accuracy, and implementation in resource-limited settings",
+    "excerpt": "Background Antimicrobial resistance (AMR) is a leading global health threat, driven largely by the misuse and overuse of antibiotics. Traditional antibiotic stewardship programs (ASPs) rely on manual audit and feedback, which is labor-intensive and often retr…",
+    "source": "Plos.org",
+    "date": "2026-12-28",
+    "tags": [
+      "EMA"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364950",
+    "badge": "Pharma AI",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "nws-2c44f746e537",
+    "type": "news",
+    "title": "Personal, cultural, and religious determinants of medication adherence among older adults with chronic diseases in addis ababa, ethiopia",
+    "excerpt": "Background Global population ageing and the rising burden of chronic non-communicable diseases have made medication adherence a major public health challenge, particularly in low- and middle-income countries. Older adults are especially vulnerable to non-adhe…",
+    "source": "Plos.org",
+    "date": "2026-12-28",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364956",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-8f9a05d85285",
+    "type": "news",
+    "title": "Magnitude of tuberculosis and its associated factors among war affected under-five children with severe acute malnutrition in general hospitals of tigray region, ethiopia, 2021- 2024: retrospective cross-sectional study",
+    "excerpt": "Introduction Tuberculosis (TB) is the leading cause of death among infectious disease and it associated with increased mortality among children with severe acute malnutrition (SAM). An estimated 26% of global tuberculosis incident in children is attributed to…",
+    "source": "Plos.org",
+    "date": "2026-12-28",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365006",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-7acc3a7aa5f0",
+    "type": "ainews",
+    "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+    "excerpt": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg",
+    "source": "Theregister.com",
+    "date": "2026-12-28",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-dd583b7b18be",
+    "type": "ainews",
+    "title": "What evil lurks in the hearts of llms? AI forensics is on the case",
+    "excerpt": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
+    "source": "Theregister.com",
+    "date": "2026-12-28",
+    "tags": [
+      "LLM"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "auto-2d5196f89a11",
+    "type": "paper",
+    "title": "Exposure‐Efficacy Analyses of Talazoparib in Combination With Enzalutamide in Patients With Metastatic Castration‐Resistant Prostate Cancer",
+    "excerpt": "CPT: Pharmacometrics &amp;Systems Pharmacology, Volume 16, Issue 1, January 2027.",
+    "source": "CPT: Pharmacometrics & Systems Pharmacology",
+    "date": "2026-12-28",
+    "tags": [
+      "ARTICLE"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://ascpt.onlinelibrary.wiley.com/doi/10.1002/psp4.70394?af=R",
+    "badge": "Research",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-fd5d4e18046e",
+    "type": "paper",
+    "title": "Extracting what patients need from portal messages across cardiovascular-kidney-metabolic stages",
+    "excerpt": "Patient portal messages connect patients with their care teams between visits for help with prevention and chronic disease care. Understanding the needs patients express in their own words can guide the design of patient-facing AI tools. To identify these needs at scale, we developed HEARD, a physician-validated large language model pipeline that reconstructs conversations, extracts individual needs and groups similar ones into themes. Our ANCHOR algorithm applies the 2026 cardiovascular-kidney-metabolic (CKM) guideline to link each need to the patient's stage in the year of writing, from stag",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-28",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371356v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-c7432ebaf234",
+    "type": "ainews",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-28",
+    "tags": [
+      "AI",
+      "Startups",
+      "OpenAI",
+      "TechCrunch Disrupt"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "badge": "Tech"
   },
   {
     "id": "auto-a099ac1c82b7",
@@ -149,6 +352,22 @@
     "readTime": "1 min",
     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
     "badge": "Tech"
+  },
+  {
+    "id": "nws-0a1d38320507",
+    "type": "news",
+    "title": "Nobel prize-winning ‘godfather of ai’ warns artificial intelligence could lead to total catastrophe",
+    "excerpt": "Hinton outlined two possible scenarios ranging from a ‘bleak future’ to a ‘wonderful future’ and called for a regulatory framework modelled on the approval process for medicines\nThe post Nobel Prize-winning ‘godfather of AI’ warns artificial intelligence coul…",
+    "source": "Protothema.gr",
+    "date": "2026-12-27",
+    "tags": [
+      "Regulatory"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://en.protothema.gr/2026/12/27/nobel-prize-winning-godfather-of-ai-warns-artificial-intelligence-could-lead-to-total-catastrophe/",
+    "badge": "Regulatory",
+    "topic": "regulatory"
   },
   {
     "id": "auto-60617c411bea",
@@ -4735,214 +4954,5 @@
     "readTime": "1 min",
     "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
     "badge": "AI Lab"
-  },
-  {
-    "id": "nws-35bc7d34baf4",
-    "type": "ainews",
-    "title": "AI agents: be prepared to fail",
-    "excerpt": "SPONSORED FEATURE: Getting the business process up and running again takes clear leadership, a coordinated team and a rehearsed recovery plan",
-    "source": "Theregister.com",
-    "date": "2026-12-15",
-    "tags": [
-      "AI agent"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "nws-809a3077f821",
-    "type": "ainews",
-    "title": "Nvidia reportedly pauses AI chip shipments to china | techcrunch",
-    "excerpt": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
-    "source": "TechCrunch",
-    "date": "2026-12-15",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "nws-48117c5d8d92",
-    "type": "ainews",
-    "title": "UK pm warns dangerous AI incident could be weeks away, still wants tech in every public service",
-    "excerpt": "Burnham promises human oversight as government pitches cancer screening, tailored tuition, and faster planning decisions",
-    "source": "Theregister.com",
-    "date": "2026-12-15",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "nws-940236a6ee9b",
-    "type": "ainews",
-    "title": "Gemini’s computer use is now free on mac",
-    "excerpt": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling…",
-    "source": "The Verge",
-    "date": "2026-12-15",
-    "tags": [
-      "LLM"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-98c6b87180fc",
-    "type": "ainews",
-    "title": "AI agents are running into a busywork problem | techcrunch",
-    "excerpt": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-    "source": "TechCrunch",
-    "date": "2026-12-15",
-    "tags": [
-      "AI agent"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-3765540da7d1",
-    "type": "ainews",
-    "title": "Muse AI now has a windows app",
-    "excerpt": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta release…",
-    "source": "The Verge",
-    "date": "2026-12-15",
-    "tags": [
-      "AI agent"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-581ba0cf82fd",
-    "type": "ainews",
-    "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
-    "excerpt": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
-    "source": "Theregister.com",
-    "date": "2026-12-15",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
-    "badge": "AI Lab"
-  },
-  {
-    "id": "nws-42b72d9d6075",
-    "type": "ainews",
-    "title": "I spy with my little AI",
-    "excerpt": "Bots are faster and cheaper than private investigators",
-    "source": "Theregister.com",
-    "date": "2026-12-15",
-    "tags": [
-      "AI news"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
-    "badge": "AI Tech"
-  },
-  {
-    "id": "auto-887e1411cada",
-    "type": "paper",
-    "title": "Sulfonamide pK (a) Estimation Using Machine Learning and Semiempirical Quantum Chemistry Descriptors",
-    "excerpt": "Researchers developed a machine learning approach combined with semiempirical quantum chemistry descriptors to estimate the pKa values of sulfonamides, which are known as high-affinity inhibitors of human carbonic anhydrase. This computational method enables more accurate prediction of sulfonamide ionization properties, which is important for understanding their biological activity and drug design applications.",
-    "source": "ACS Omega",
-    "date": "2026-12-15",
-    "tags": [
-      "Machine Learning",
-      "Quantum Chemistry",
-      "Sulfonamides",
-      "pKa Prediction"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43208549/",
-    "badge": "PubMed",
-    "topic": "drug-discovery"
-  },
-  {
-    "id": "auto-c5c9fdd47862",
-    "type": "paper",
-    "title": "Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer: A Randomized Clinical Trial",
-    "excerpt": "This randomized clinical trial investigates the impact of different Bacille Calmette-Guérin (BCG) strains and priming strategies on the efficacy of BCG immunotherapy for non-muscle-invasive bladder cancer treatment. The study was conducted across multiple academic medical centers and coordinated through the SWOG Statistical Center. The research aims to optimize BCG-based treatment outcomes by evaluating whether strain selection and preparatory priming protocols influence therapeutic response in bladder cancer patients.",
-    "source": "JAMA",
-    "date": "2026-12-14",
-    "tags": [
-      "Bladder cancer",
-      "BCG immunotherapy",
-      "Clinical trial design",
-      "Non-muscle-invasive disease"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43185215/",
-    "badge": "PubMed",
-    "topic": "drug-discovery"
-  },
-  {
-    "id": "auto-b396510c1aa4",
-    "type": "news",
-    "title": "Electronic product information (ePI) goes live: submissions start with vaccines",
-    "excerpt": "EMA, the Heads of Medicines Agencies (HMA) and the European Commission (EC) jointly announce the opening of voluntary submissions of electronic product information (ePI) for…, ePI will bring many public health benefits, including significantly shortening the time it takes to provide patients across the EU with updates to information about…, Today’s launch comes ahead of the phased implementation of ePI provisions under the new EU pharmaceutical legislation, expected over the coming years. The new legislation…",
-    "source": "EMA",
-    "date": "2026-12-14",
-    "tags": [
-      "EMA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-195fe25bbbbc",
-    "type": "news",
-    "title": "Summary record - 105th meeting of the Pharmaceutical Committee (9 November 2026)",
-    "excerpt": "Summary record - 105th meeting of the Pharmaceutical Committee (9 November 2026)",
-    "source": "European Commission – Health",
-    "date": "2026-12-14",
-    "tags": [
-      "Directorate-General for Health and Food Safety",
-      "Medicinal products",
-      "News announcement",
-      "medicinal product"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://health.ec.europa.eu/latest-updates/summary-record-105th-meeting-pharmaceutical-committee-9-november-2026-2026-12-14_en",
-    "badge": "Policy",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-63ec893ef515",
-    "type": "news",
-    "title": "UK leads world towards personalised mRNA cancer therapies with new framework",
-    "excerpt": "New regulatory guidance for individualised mRNA cancer immunotherapies will help to get innovative treatments to patients more quickly.",
-    "source": "MHRA",
-    "date": "2026-12-14",
-    "tags": [
-      "MHRA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.gov.uk/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
-    "badge": "Regulatory",
-    "topic": "regulatory"
   }
 ]
