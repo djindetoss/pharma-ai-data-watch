@@ -1,5 +1,43 @@
 [
   {
+    "id": "auto-b197a398c88f",
+    "type": "paper",
+    "title": "Australian-New Zealand Guideline for Therapeutic Drug Monitoring during tuberculosis treatment, endorsed by Australasian Society for Infectious Diseases (ASID), Advanced Pharmacy Australia (AdPha), Australasian Clinical Tuberculosis Network (ACTnet) and Australian Society for Antimicrobials (ASA)",
+    "excerpt": "An Australian-New Zealand guideline for therapeutic drug monitoring during tuberculosis treatment has been developed and endorsed by four major Australasian professional organizations: the Australasian Society for Infectious Diseases, Advanced Pharmacy Australia, the Australasian Clinical Tuberculosis Network, and the Australian Society for Antimicrobials. The guideline provides evidence-based recommendations for optimizing antituberculosis drug therapy through targeted drug level monitoring. This resource is intended to standardize clinical practice and improve treatment outcomes across Australia and New Zealand.",
+    "source": "Intern Med J",
+    "date": "2026-12-31",
+    "tags": [
+      "Tuberculosis",
+      "Therapeutic Drug Monitoring",
+      "Clinical Guidelines",
+      "Antimicrobial Therapy"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259526/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-b48f37c72d90",
+    "type": "paper",
+    "title": "READ-ADMET: Retrieval-Enhanced Agent for Drug ADMET Prediction",
+    "excerpt": "READ-ADMET is a retrieval-enhanced agent designed to predict drug absorption, distribution, metabolism, excretion, and toxicity (ADMET)—a critical bottleneck in preclinical drug discovery. While Graph Neural Networks and Transformer-based models show strong predictive performance, they function as black boxes with limited interpretability for decision-critical pharmaceutical applications. The proposed approach aims to address this interpretability gap in ADMET prediction.",
+    "source": "AMIA Annu Symp Proc",
+    "date": "2026-12-31",
+    "tags": [
+      "ADMET prediction",
+      "Drug discovery",
+      "Machine learning interpretability",
+      "Preclinical development"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256462/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
     "id": "auto-9fb7c34f1fc7",
     "type": "paper",
     "title": "Bioengineered delivery of Gancao Nourishing-Yin decoction and kaempferol for psoriasis therapy",
@@ -36,6 +74,153 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43255572/",
     "badge": "PubMed",
     "topic": "drug-discovery"
+  },
+  {
+    "id": "nws-d51e12c28529",
+    "type": "news",
+    "title": "Rula health launches mobile app to extend mental health support between therapy sessions",
+    "excerpt": "Rula Health has introduced a mobile application designed to help patients remain engaged with their mental healthcare outside scheduled appointments. The platform combines therapy summaries, clinically reviewed educational materials and conversational AI to h…",
+    "source": "Hlth.com",
+    "date": "2026-12-30",
+    "tags": [
+      "EMA"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://hlth.com/insights/news/rula-health-launches-mobile-app-to-extend-mental-health-support-between-therapy-sessions",
+    "badge": "Regulatory",
+    "topic": "regulatory"
+  },
+  {
+    "id": "nws-e45638090a95",
+    "type": "news",
+    "title": "Viral load suppression after transitioning to tenofovir/lamivudine/dolutegravir (tld) combination therapy: a retrospective cohort study at federal medical centre, asaba, nigeria",
+    "excerpt": "Background Tenofovir/lamivudine/dolutegravir (TLD) is Nigeria’s preferred first-line antiretroviral regimen owing to its virological efficacy, tolerability, and high barrier to resistance. Despite its programmatic rollout from September 2019, real-world evide…",
+    "source": "Plos.org",
+    "date": "2026-12-30",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365031",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-dc0f91f50d6f",
+    "type": "news",
+    "title": "The integration of participatory methods in health risk assessments: a scoping review and content analysis",
+    "excerpt": "Background There is increasing interest in applying participatory methods within health risk assessments because of their potential to produce context-specific and high-quality estimates of the level of risk and uncertainty measures.   Objective To conduct a …",
+    "source": "Plos.org",
+    "date": "2026-12-30",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365095",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-91c222aa8637",
+    "type": "news",
+    "title": "Refinement of a machine learning model for the detection of trachoma in previously unseen populations using diverse datasets",
+    "excerpt": "Author summary Trachoma is blinding eye disease caused by repeated bacterial conjunctivitis. Management by district level surveys and mass distribution of antibiotics if certain prevalence thresholds are met has helped reduce the burden of disease. Additional…",
+    "source": "Plos.org",
+    "date": "2026-12-30",
+    "tags": [
+      "Machine learning"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014946",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-ac628b1f0c3f",
+    "type": "seminar",
+    "title": "Solar industries wins ₹3,400 crore defence export orders: what investors need to know",
+    "excerpt": "Solar Industries India and its subsidiary secured  ₹3,400 crore in defence export orders from international clients. The contracts cover product supply over five years.",
+    "source": "Livemint",
+    "date": "2026-12-30",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.livemint.com/companies/news/solar-industries-wins-3-400-crore-defence-export-orders-what-investors-need-to-know-11798617894062.html",
+    "badge": "Event"
+  },
+  {
+    "id": "nws-40943452b710",
+    "type": "ainews",
+    "title": "AI agents are destroying online privacy in entirely new ways",
+    "excerpt": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+    "source": "Wired",
+    "date": "2026-12-30",
+    "tags": [
+      "AI agent"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "auto-63cc05ba6141",
+    "type": "paper",
+    "title": "Retraction notice to \"Unraveling the allosteric inhibition mechanism of PARP-1 CAT and the D766/770A mutation effects via Gaussian accelerated molecular dynamics and Markov state model\" [Computers in Biology and Medicine 168 (2024) 107682]",
+    "excerpt": "This is a retraction notice for a 2024 publication in Computers in Biology and Medicine that investigated the allosteric inhibition mechanism of PARP-1 catalytic domain and the effects of D766/770A mutations using Gaussian accelerated molecular dynamics and Markov state modeling. The retraction was issued in December 2026 by the original authors from Dalian University and the Centre for Artificial Intelligence Driven Drug Discovery.",
+    "source": "Comput Biol Med",
+    "date": "2026-12-30",
+    "tags": [
+      "Retraction",
+      "PARP-1 inhibition",
+      "Molecular dynamics",
+      "Drug discovery"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259049/",
+    "badge": "PubMed",
+    "topic": "drug-discovery"
+  },
+  {
+    "id": "auto-68a0f6a9bafe",
+    "type": "paper",
+    "title": "Sustained Conversational Pressure Reveals Boundary Instability in Patient-Facing Large Language Models",
+    "excerpt": "OBJECTIVE To determine whether patient-facing large language models (LLMs) maintain professional communication boundaries during sustained dialogue, rather than only in isolated responses. MATERIALS AND METHODS We conducted a controlled conversational stress test of six LLMs across four pressure conditions in a standardized prenatal counseling scenario involving a variant of uncertain significance, comprising 72 conversations and 720 chatbot responses. RESULTS Boundary-breach rates were 6% without pressure, 33% under cognitive pressure, 43% under emotional pressure, and 31% under mixed pressur",
+    "source": "medRxiv – Health Informatics",
+    "date": "2026-12-30",
+    "tags": [
+      "medRxiv – Health Informatics"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371765v1?rss=1",
+    "badge": "Research",
+    "topic": "clinical-ai"
+  },
+  {
+    "id": "auto-cbb9f8e25f6f",
+    "type": "ainews",
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+    "source": "The Verge",
+    "date": "2026-12-30",
+    "tags": [
+      "AI",
+      "Google",
+      "News",
+      "Security"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "badge": "Tech"
   },
   {
     "id": "auto-a547715490f0",
@@ -127,6 +312,133 @@
     "url": "https://ascpt.onlinelibrary.wiley.com/doi/10.1002/psp4.70405?af=R",
     "badge": "Research",
     "topic": "drug-discovery"
+  },
+  {
+    "id": "nws-e7f82c335352",
+    "type": "news",
+    "title": "Tefca treatment document retrievals jump 165% in two months; cios should check inbound volume",
+    "excerpt": "More traffic on a national exchange network can mean more queries reaching a health system’s own EHR. TEFCA treatment retrievals more than doubled in two months, and the first thing CIOs should check is something ONC’s numbers leave out.\nSource: TEFCA Treatme…",
+    "source": "Healthsystemcio.com",
+    "date": "2026-12-29",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://healthsystemcio.com/2026/12/29/tefca-document-retrievals-november/",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-1708efa756e6",
+    "type": "news",
+    "title": "Towards sex and gender equity in brain foundation models: going beyond data balance",
+    "excerpt": "Brain foundation models (BFMs) learn general representations of brain structure and function from vast collections of scans and recordings. By design, a single BFM serves as the backbone of numerous scientific and clinical applications. Sex and gender biases …",
+    "source": "Arxiv.org",
+    "date": "2026-12-29",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://arxiv.org/abs/2612.47243",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-46a367a93779",
+    "type": "news",
+    "title": "FDA approves new use of transplant drug based on real-world evidence",
+    "excerpt": "Approval of Prograf (tacrolimus) Using Real-World Evidence",
+    "source": "FDA.gov",
+    "date": "2026-12-29",
+    "tags": [
+      "FDA",
+      "RWE"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-new-use-transplant-drug-based-real-world-evidence",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-60021239aef5",
+    "type": "news",
+    "title": "Higher risk of window of implantation displacement in patients with reduced endometrial thickness: a propensity score matching study",
+    "excerpt": "Endometrial thickness measured by transvaginal ultrasound is an indirect parameter employed to determine endometrial receptivity. However, the transcriptomics-based Endometrial Receptivity Analysis (ERA), which classifies the window of implantation (WOI) as s…",
+    "source": "Plos.org",
+    "date": "2026-12-29",
+    "tags": [
+      "Pharma AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364850",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-67e056dc48f0",
+    "type": "news",
+    "title": "Mri and [18f]fet pet-guided surgery and radiotherapy for newly diagnosed glioblastoma: protocol for the three-arm randomized controlled tyr-glio trial",
+    "excerpt": "Background Glioblastoma remains associated with poor outcomes despite multimodal treatment. Contrast-enhanced magnetic resonance imaging (MRI) may underestimate disease extent. Positron emission tomography (PET) using O-(2-[18F]fluoroethyl)-L-tyrosine ([18F]F…",
+    "source": "Plos.org",
+    "date": "2026-12-29",
+    "tags": [
+      "EMA",
+      "Multimodal AI"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364832",
+    "badge": "Data",
+    "topic": "data-governance"
+  },
+  {
+    "id": "nws-ed22300eca76",
+    "type": "ainews",
+    "title": "Google cries thief as attacker steals code from two AI models",
+    "excerpt": "The FBI is reportedly on the case",
+    "source": "Theregister.com",
+    "date": "2026-12-29",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-7bb400675315",
+    "type": "ainews",
+    "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots | techcrunch",
+    "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "source": "TechCrunch",
+    "date": "2026-12-29",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "badge": "AI Lab"
+  },
+  {
+    "id": "nws-bb7cf6f444d2",
+    "type": "ainews",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027 | techcrunch",
+    "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "source": "TechCrunch",
+    "date": "2026-12-29",
+    "tags": [
+      "AI news"
+    ],
+    "featured": false,
+    "readTime": "1 min",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "badge": "AI Lab"
   },
   {
     "id": "auto-22a2f39c3001",
@@ -4649,319 +4961,5 @@
     "url": "https://www.ema.europa.eu/en/news/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle-resistance",
     "badge": "Regulatory",
     "topic": "regulatory"
-  },
-  {
-    "id": "auto-946138a28992",
-    "type": "news",
-    "title": "Call for expressions of interest for representatives of patients’ organisations on EMA’s Committee for Orphan Medicinal Products (COMP)",
-    "excerpt": "The European Commission has launched a call for expressions of interest to appoint representatives of patients’ organisations to the European Medicines Agency’s Committee for…",
-    "source": "EMA",
-    "date": "2026-12-15",
-    "tags": [
-      "EMA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.ema.europa.eu/en/news/call-expressions-interest-representatives-patients-organisations-emas-committee-orphan-medicinal-products-comp",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-1285a5164989",
-    "type": "news",
-    "title": "Call for expressions of interest for independent scientific experts to participate in the work of EMA’s Pharmacovigilance Risk Assessment Committee (PRAC)",
-    "excerpt": "The European Commission has launched a call for expressions of interest to appoint independent scientific experts to the European Medicines Agency’s Pharmacovigilance Risk…",
-    "source": "EMA",
-    "date": "2026-12-15",
-    "tags": [
-      "EMA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.ema.europa.eu/en/news/call-expressions-interest-independent-scientific-experts-participate-work-emas-pharmacovigilance-risk-assessment-committee-prac",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-a809fc7dbde5",
-    "type": "news",
-    "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-    "excerpt": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
-    "source": "FDA",
-    "date": "2026-12-15",
-    "tags": [
-      "FDA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-952b5f3fe183",
-    "type": "news",
-    "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
-    "excerpt": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
-    "source": "FDA",
-    "date": "2026-12-15",
-    "tags": [
-      "FDA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-ab7ba5cb8e4a",
-    "type": "news",
-    "title": "Flash report - Conference \"New EU Pharmaceutical Legislation in Action\" (7 December 2026)",
-    "excerpt": "Flash report - Conference \"New EU Pharmaceutical Legislation in Action\" (7 December 2026)",
-    "source": "European Commission – Health",
-    "date": "2026-12-15",
-    "tags": [
-      "Directorate-General for Health and Food Safety",
-      "Medicinal products",
-      "News announcement",
-      "medicinal product"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://health.ec.europa.eu/latest-updates/flash-report-conference-new-eu-pharmaceutical-legislation-action-7-december-2026-2026-12-15_en",
-    "badge": "Policy",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-118d7b208e02",
-    "type": "news",
-    "title": "Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease",
-    "excerpt": "Atybry is an inhaled medicine used to treat pulmonary hypertension associated with interstitial lung disease, helping patients improve their ability to exercise.",
-    "source": "MHRA",
-    "date": "2026-12-15",
-    "tags": [
-      "MHRA"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-499d84f21dbf",
-    "type": "news",
-    "title": "Corporate report: MHRA Business Plan: 2026 to 2027",
-    "excerpt": "The Medicines and Healthcare products Regulatory Agency (MHRA) Business Plan 2026 to 2027 sets out priorities, commitments and progress in delivering the MHRA 2030 Strategy.",
-    "source": "MHRA",
-    "date": "2026-12-15",
-    "tags": [
-      "Corporate report"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.gov.uk/government/publications/mhra-business-plan-2026-to-2027",
-    "badge": "Regulatory",
-    "topic": "regulatory"
-  },
-  {
-    "id": "auto-e942664e7761",
-    "type": "paper",
-    "title": "OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer",
-    "excerpt": "Advanced non-small cell lung cancer (aNSCLC) is characterized by substantial clinical, pathological, and genomic heterogeneity, making personalized treatment strategies necessary to optimize patient outcomes. Yet, it is often unclear which treatment strategy will have the best predicted treatment outcome. Machine learning (ML) has strong potential in the challenge of predicting treatment outcomes in aNSCLC. Here, we develop OncoITE, a machine learning framework to predict individual-level treatment effects in aNSCLC. Methodologically, OncoITE predicts individual-level treatment effects by gene",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-12-15",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-9b779f5a672a",
-    "type": "paper",
-    "title": "Sycophancy and Social Role Framing in Large Language Models: A Pilot Evaluation Using Guideline-Contradicting Clinical Vignettes",
-    "excerpt": "Background: Sycophancy, the tendency of large language models (LLMs) to agree with users' incorrect beliefs, is a potential safety concern when clinicians or patients use LLM chatbots for health advice. We estimated how often three LLMs agreed with guideline-contradicting clinical beliefs and whether this varied with the user's stated role. Methods: In January 2026, three proprietary LLMs (GPT-5.2, Gemini 3 Flash and Claude Sonnet 4.5) were queried through their free web interfaces. Each received 10 fictional clinical vignettes, each containing one belief contradicted by a current clinical gui",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-12-15",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.12.12.26370294v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-fdc0072ebbb2",
-    "type": "paper",
-    "title": "PATCH: Patient-specific Archetypal Treatment-effect Contextualization of Heterogeneity in Tuberculosis",
-    "excerpt": "Knowing how treatment response varies across patients is central to precision medicine, yet machine learning treatment models often generalize poorly. We introduce PATCH (Patient-specific Archetypal Treatment-effect Contextualization of Heterogeneity), an interpretable contextualized machine-learning model that learns each patient's treatment-response model as a mixture of a small set of shared patient archetypes. Applied to tuberculosis across 10,653 culture-positive cases, 335 context features, and eight feature groups, PATCH identifies five reproducible treatment-response profiles and conte",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-12-15",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.12.12.26370321v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-903b39d51c96",
-    "type": "paper",
-    "title": "A Comprehensive Evaluation of Ambient AI for Clinical Documentation in Adult Rehabilitation",
-    "excerpt": "Ambient artificial intelligence (AI) systems are increasingly used to generate clinical documentation, yet existing evaluation approaches often rely on a narrow set of metrics that fail to comprehensively assess clinical accuracy, factual completeness, and source grounding. In this study, we propose a comprehensive, multidimensional evaluation framework for ambient AI that assesses generation reliability, lexical and semantic similarity, clinical concept coverage, atomic-claim factuality, source grounding, and qualitative note quality. We applied this framework to seven ambient AI systems usin",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-12-15",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370272v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-b9698eed5756",
-    "type": "paper",
-    "title": "Common Gaps in Large Language Model Responses to Simulated Japanese Medical Queries: Physician Evaluation and Automated Scoring",
-    "excerpt": "Background: Large language models (LLMs) are used for health and symptom-related queries, including information seeking before medical visits. Their responses may influence users' care-seeking decisions and actions at home. Responses therefore need to be evaluated against clinical knowledge, including whether they indicate where to seek care and what information could change whether or when care is needed. Objective: To assess clinically necessary content across evaluation domains, clinically inappropriate statements, and critical safety errors in LLM responses to Japanese medical queries usin",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-12-15",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370278v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-02bc1e91a9d5",
-    "type": "paper",
-    "title": "Large Language Models for Statistical Analysis in Electronic Health Record-Based Real-World Evidence Generation",
-    "excerpt": "Large language models (LLMs) have the potential to automate statistical analysis for real-world evidence (RWE) generation from electronic health records. We developed BioStatLLM, a structured zero-shot prompting framework designed to guide LLMs through statistical method selection, assumption evaluation, effect estimation, uncertainty quantification, visualization, and interpretation. We evaluated BioStatLLM against a baseline LLM on 20 clinically grounded statistical questions derived from the MIMIC-IV dataset on generating complete R Markdown analysis files. We knitted the R Markdown files a",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-12-15",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370269v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-530d9670bb84",
-    "type": "paper",
-    "title": "Effects of claim-level verification on error detection in medical responses generated by large language models",
-    "excerpt": "Large language models (LLMs) can integrate multiple medical claims into a single response. Even when most claims are supported by biomedical evidence, errors in individual details, such as drug dosage or patient eligibility, may influence treatment decisions. The influence of evaluation granularity on error detection under identical evidence conditions remains unclear. Here we show that claim-level verification improves the detection of errors introduced into medical statements. We developed Claim-Level Grounding Verification (CGV) to decompose medical responses into independently verifiable c",
-    "source": "medRxiv – Health Informatics",
-    "date": "2026-12-15",
-    "tags": [
-      "medRxiv – Health Informatics"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370308v1?rss=1",
-    "badge": "Research",
-    "topic": "clinical-ai"
-  },
-  {
-    "id": "auto-ca21a7704d6a",
-    "type": "news",
-    "title": "STAT+: Novartis drug cleared for severe autoimmune disease",
-    "excerpt": "Novartis's drug Khondaya has won FDA approval as a treatment for Sjögren's disease, becoming the first targeted drug for the autoimmune condition.",
-    "source": "STAT News",
-    "date": "2026-12-15",
-    "tags": [
-      "Biotech",
-      "Business",
-      "Pharma",
-      "The Readout"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "auto-4afa42db7b1f",
-    "type": "ainews",
-    "title": "AI is getting smarter — and better at hiding what it’s up to",
-    "excerpt": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [&#8230;]",
-    "source": "The Verge",
-    "date": "2026-12-15",
-    "tags": [
-      "AI",
-      "News",
-      "Security",
-      "Tech"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-    "badge": "Tech"
-  },
-  {
-    "id": "auto-dd7b1108263f",
-    "type": "ainews",
-    "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-    "excerpt": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from [&#8230;]",
-    "source": "The Verge",
-    "date": "2026-12-15",
-    "tags": [
-      "AI",
-      "Apps",
-      "Microsoft",
-      "Report"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-    "badge": "Tech"
-  },
-  {
-    "id": "nws-285d447d21cf",
-    "type": "news",
-    "title": "Mounjaro linked to 60% lower infection death risk than januvia in adults with diabetes and heart disease",
-    "excerpt": "A BMJ analysis of U.S. insurance data linked Mounjaro use with lower infection-related death, hospitalization and heart-event risks than Januvia in adults with diabetes and heart disease.",
-    "source": "Medical Daily",
-    "date": "2026-12-15",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://www.medicaldaily.com/mounjaro-lower-infection-death-risk-januvia-study-482402",
-    "badge": "Data",
-    "topic": "data-governance"
-  },
-  {
-    "id": "nws-6b401aaf350c",
-    "type": "news",
-    "title": "Changes in antenatal care utilisation (four or more visits) in bangladesh from 2014 to 2022: a decomposition analysis",
-    "excerpt": "Background Antenatal care (ANC) is a core component of maternal and newborn health services. In Bangladesh, the proportion of women making four or more ANC visits (ANC4+) rose between 2014 and 2017–18 but fell by 2022. Descriptive trend reports show that util…",
-    "source": "Plos.org",
-    "date": "2026-12-15",
-    "tags": [
-      "Pharma AI"
-    ],
-    "featured": false,
-    "readTime": "1 min",
-    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364557",
-    "badge": "Data",
-    "topic": "data-governance"
   }
 ]
